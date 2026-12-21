@@ -412,23 +412,32 @@
       for (const item of list) {
         const d = item.data || {};
         const s = d.stats || {};
-        const statusBadge = item.ok
-          ? `<span class="badge badge-ok">200 OK</span> <span class="muted">${item.latency_ms}ms</span>`
-          : `<span class="badge badge-err">${escapeHtml(item.error || 'Error')}</span>`;
+        const statusBadge = item.upstream_only
+          ? `<span class="badge badge-tag">upstream</span>`
+          : item.ok
+            ? `<span class="badge badge-ok">200 OK</span> <span class="muted">${item.latency_ms}ms</span>`
+            : `<span class="badge badge-err">${escapeHtml(item.error || 'Error')}</span>`;
 
-        const buildInfo = d.build_type
-          ? `<span class="badge badge-tag">${escapeHtml(d.build_type)}</span> <span class="muted">${escapeHtml(d.branch || '')}:${escapeHtml(d.source_path || '')}</span>`
-          : `<span class="muted">${escapeHtml(item.csv_build_type || 'workflow')} (${escapeHtml(item.source_branch_or_path || '')})</span>`;
+        const buildInfo = item.upstream_only
+          ? `<span class="muted">${escapeHtml(item.upstream_repo || '')}</span>`
+          : d.build_type
+            ? `<span class="badge badge-tag">${escapeHtml(d.build_type)}</span> <span class="muted">${escapeHtml(d.branch || '')}:${escapeHtml(d.source_path || '')}</span>`
+            : `<span class="muted">${escapeHtml(item.csv_build_type || 'workflow')} (${escapeHtml(item.source_branch_or_path || '')})</span>`;
 
         const filesSummary = item.ok
           ? `${s.file_count ?? '—'} / ${s.html_count ?? '—'} / ${s.image_count ?? '—'}`
           : '—';
+
+        const versionCell = item.upstream_only && item.upstream_version
+          ? `<a href="${escapeHtml(item.upstream_release_url || item.status_url)}" target="_blank" rel="noopener"><code>${escapeHtml(item.upstream_version)}</code></a>`
+          : d.version ? `<code>${escapeHtml(d.version)}</code>` : '<span class="muted">—</span>';
 
         const repoUrl = d.repo_url || `https://github.com/kreier/${encodeURIComponent(item.repo)}`;
         const runLink = d.run_url ? ` &middot; <a href="${escapeHtml(d.run_url)}" target="_blank" rel="noopener">Run</a>` : '';
         const jsonBtn = item.ok
           ? `<button class="btn-json" data-repo="${escapeHtml(item.repo)}">${state.expanded.has(item.repo) ? 'Hide' : 'JSON'}</button> `
           : '';
+        const rawLabel = item.upstream_only ? 'Releases' : 'Raw';
 
         rows.push(`
           <tr>
@@ -442,10 +451,10 @@
             <td class="num">${d.commit_count ?? '—'}</td>
             <td class="num">${formatBytes(s.total_size_bytes)}</td>
             <td class="num">${filesSummary}</td>
-            <td>${d.version ? `<code>${escapeHtml(d.version)}</code>` : '<span class="muted">—</span>'}</td>
+            <td>${versionCell}</td>
             <td class="muted">${escapeHtml(d.last_built || '—')}</td>
             <td>
-              ${jsonBtn}<a href="${escapeHtml(item.status_url)}" target="_blank" rel="noopener">Raw</a>${runLink}
+              ${jsonBtn}<a href="${escapeHtml(item.status_url)}" target="_blank" rel="noopener">${rawLabel}</a>${runLink}
             </td>
           </tr>
         `);

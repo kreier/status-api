@@ -15,6 +15,31 @@ OUT_PATH = Path("docs/data/status_cache.json")
 MAX_WORKERS = 16
 TIMEOUT_SECONDS = 10
 
+# Upstream-hosted forks whose official site lives outside kreier.github.io
+UPSTREAM_OVERRIDES = {
+    "micro-repl": {
+        "site_url": "https://micro-repl.github.io/",
+        "upstream_repo": "micro-repl/micro-repl",
+    },
+}
+
+
+def fetch_upstream_release(upstream_repo: str) -> tuple[str | None, str | None]:
+    url = f"https://api.github.com/repos/{upstream_repo}/releases/latest"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": f"{OWNER}-status-api-collector/1.0",
+            "Accept": "application/vnd.github+json",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS) as resp:
+            rel = json.loads(resp.read().decode("utf-8"))
+            return rel.get("tag_name"), rel.get("html_url")
+    except Exception:
+        return None, None
+
 
 def load_excluded_forks() -> set[str]:
     if not EXCLUDED_FORKS_PATH.exists():
@@ -29,6 +54,27 @@ def load_excluded_forks() -> set[str]:
 
 def fetch_repo_status(row: dict[str, str]) -> dict:
     repo = row["repo"]
+    if repo in UPSTREAM_OVERRIDES:
+        ov = UPSTREAM_OVERRIDES[repo]
+        site_url = ov["site_url"]
+        upstream_repo = ov["upstream_repo"]
+        tag, rel_url = fetch_upstream_release(upstream_repo)
+        return {
+            "repo": repo,
+            "site_url": site_url,
+            "status_url": rel_url or f"https://github.com/{upstream_repo}/releases",
+            "csv_build_type": row.get("build_type", ""),
+            "source_branch_or_path": row.get("source_branch_or_path", ""),
+            "http_status": None,
+            "ok": False,
+            "upstream_only": True,
+            "upstream_repo": upstream_repo,
+            "upstream_version": tag,
+            "upstream_release_url": rel_url,
+            "latency_ms": None,
+            "error": None,
+            "data": None,
+        }
     if repo.lower() == f"{OWNER.lower()}.github.io":
         site_url = f"https://{OWNER}.github.io/"
     else:
