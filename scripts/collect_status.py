@@ -16,12 +16,7 @@ MAX_WORKERS = 16
 TIMEOUT_SECONDS = 10
 
 # Upstream-hosted forks whose official site lives outside kreier.github.io
-UPSTREAM_OVERRIDES = {
-    "micro-repl": {
-        "site_url": "https://micro-repl.github.io/",
-        "upstream_repo": "micro-repl/micro-repl",
-    },
-}
+UPSTREAM_OVERRIDES: dict[str, dict[str, str]] = {}
 
 
 def fetch_upstream_release(upstream_repo: str) -> tuple[str | None, str | None]:
