@@ -33,3 +33,8 @@ With 207 GitHub Pages repositories live (`195` main + `12` excluded forks) and `
 
 - **Positive:** Zero horizontal scrolling in Overview on laptop screens, sortable External Forks, clean wrapping on Skipped Forks, and language statistics produced centrally on the next build of every repo.
 - **Negative:** Existing repositories populate `languages` gradually as they rebuild (or after a batch re-run).
+
+## Revision (`v1.1.1` — 2026-12-21)
+
+- Excluded data, config, and prose extensions (`.json`, `.yml`, `.yaml`, `.toml`, `.xml`, `.md`, `.markdown`, `.mdx`) from `compute_top_languages()` so cached JSON datasets and docs don't drown out real source code (matching GitHub Linguist's convention).
+- **API versioning policy:** All backwards-compatible / additive changes remain on `/api/v1/status.json` (`"schema_version": 1`). Only breaking changes (removing/renaming fields or changing types) will introduce `/api/v2/status.json` (`"schema_version": 2`).
