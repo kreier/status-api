@@ -39,6 +39,10 @@ jobs:
           source: ${{ inputs.source_path }}
           destination: ./_site
 
+      - name: Fix _site permissions after Docker build
+        if: ${{ inputs.use_jekyll }}
+        run: sudo chown -R "$(id -u):$(id -g)" ./_site
+
       - name: Copy static site
         if: ${{ !inputs.use_jekyll }}
         env:
