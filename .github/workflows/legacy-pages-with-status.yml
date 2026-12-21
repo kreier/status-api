@@ -115,6 +115,71 @@ jobs:
           )
           version = tag_res.stdout.strip() if tag_res.returncode == 0 and tag_res.stdout.strip() else None
 
+          def compute_top_languages(limit: int = 3) -> list[dict]:
+              ext_map = {
+                  ".py": "Python", ".pyw": "Python",
+                  ".js": "JavaScript", ".mjs": "JavaScript", ".cjs": "JavaScript", ".jsx": "JavaScript",
+                  ".ts": "TypeScript", ".mts": "TypeScript", ".cts": "TypeScript", ".tsx": "TypeScript",
+                  ".html": "HTML", ".htm": "HTML",
+                  ".css": "CSS", ".scss": "SCSS", ".sass": "Sass", ".less": "Less",
+                  ".c": "C", ".h": "C",
+                  ".cpp": "C++", ".cc": "C++", ".cxx": "C++", ".hpp": "C++", ".hh": "C++",
+                  ".ino": "Arduino",
+                  ".java": "Java", ".kt": "Kotlin", ".swift": "Swift", ".go": "Go", ".rs": "Rust",
+                  ".rb": "Ruby", ".php": "PHP", ".cs": "C#", ".m": "Objective-C",
+                  ".sh": "Shell", ".bash": "Shell", ".zsh": "Shell", ".ps1": "PowerShell",
+                  ".md": "Markdown", ".markdown": "Markdown", ".mdx": "MDX",
+                  ".yml": "YAML", ".yaml": "YAML", ".toml": "TOML", ".json": "JSON",
+                  ".xml": "XML", ".sql": "SQL", ".r": "R", ".jl": "Julia", ".lua": "Lua",
+                  ".vue": "Vue", ".svelte": "Svelte", ".astro": "Astro",
+                  ".makefile": "Makefile", ".cmake": "CMake", ".tex": "TeX",
+                  ".asm": "Assembly", ".s": "Assembly", ".v": "Verilog",
+              }
+              skip_names = {"package-lock.json", "yarn.lock", "pnpm-lock.yaml", "poetry.lock", "uv.lock", "gemfile.lock"}
+              totals: dict[str, dict[str, int]] = {}
+              grand_bytes = 0
+              try:
+                  tracked = subprocess.check_output(["git", "ls-files", "-z"], stderr=subprocess.DEVNULL).split(b"\x00")
+              except Exception:
+                  return []
+              for raw in tracked:
+                  if not raw:
+                      continue
+                  rel = raw.decode("utf-8", errors="ignore")
+                  p = Path(rel)
+                  name_low = p.name.lower()
+                  if name_low in skip_names or name_low.endswith(".min.js") or name_low.endswith(".min.css"):
+                      continue
+                  ext = p.suffix.lower()
+                  lang = ext_map.get(ext) or ("Makefile" if name_low == "makefile" else "Dockerfile" if name_low == "dockerfile" else None)
+                  if not lang or not p.is_file():
+                      continue
+                  try:
+                      data = p.read_bytes()
+                  except Exception:
+                      continue
+                  bsize = len(data)
+                  if bsize == 0 or b"\x00" in data[:2048]:
+                      continue
+                  loc = sum(1 for ln in data.splitlines() if ln.strip())
+                  entry = totals.setdefault(lang, {"loc": 0, "bytes": 0})
+                  entry["loc"] += loc
+                  entry["bytes"] += bsize
+                  grand_bytes += bsize
+              if grand_bytes == 0:
+                  return []
+              ranked = sorted(totals.items(), key=lambda kv: (-kv[1]["bytes"], -kv[1]["loc"], kv[0]))[:limit]
+              return [
+                  {
+                      "name": lang,
+                      "loc": vals["loc"],
+                      "bytes": vals["bytes"],
+                      "kb": round(vals["bytes"] / 1024, 1),
+                      "percent": round((vals["bytes"] / grand_bytes) * 100, 1),
+                  }
+                  for lang, vals in ranked
+              ]
+
           build_type = "jekyll" if os.environ.get("USE_JEKYLL", "").lower() == "true" else "static"
           full_repo = os.environ["FULL_REPO"]
           run_id = int(os.environ["RUN_ID"])
@@ -135,6 +200,7 @@ jobs:
               "commit_sha": os.environ["COMMIT_SHA"],
               "commit_count": commit_count,
               "version": version,
+              "languages": compute_top_languages(3),
               "stats": {
                   "total_size_bytes": total_size,
                   "file_count": file_count,

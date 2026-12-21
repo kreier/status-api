@@ -32,9 +32,9 @@
     }
 
     .container {
-      max-width: 1280px;
+      max-width: 1520px;
       margin: 0 auto;
-      padding: 24px 20px 48px;
+      padding: 20px 24px 48px;
     }
 
     header {
@@ -43,15 +43,35 @@
       justify-content: space-between;
       align-items: flex-end;
       gap: 16px;
-      margin-bottom: 24px;
+      margin-bottom: 18px;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 16px;
+      padding-bottom: 14px;
     }
 
     h1 {
       margin: 0;
       font-size: 1.5rem;
       font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .version-pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--tag-fg);
+      border: 1px solid rgba(88, 166, 255, 0.3);
+      text-decoration: none;
+    }
+
+    .version-pill:hover {
+      background: rgba(88, 166, 255, 0.2);
+      text-decoration: none;
     }
 
     .subtitle {
@@ -66,45 +86,92 @@
       color: var(--muted);
     }
 
-    .meta a {
+    .meta a, a {
       color: var(--accent);
       text-decoration: none;
     }
 
-    .meta a:hover { text-decoration: underline; }
+    .meta a:hover, a:hover { text-decoration: underline; }
 
     .kpis {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .kpi {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 14px 16px;
+      padding: 12px 16px;
     }
 
     .kpi-label {
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--muted);
     }
 
     .kpi-value {
-      margin-top: 4px;
-      font-size: 1.45rem;
+      margin-top: 2px;
+      font-size: 1.4rem;
       font-weight: 600;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid transparent;
+      border-radius: 6px;
+      padding: 7px 13px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      background: var(--surface-hover);
+    }
+
+    .tab-btn.active {
+      color: var(--text);
+      background: var(--surface);
+      border-color: var(--border);
+    }
+
+    .tab-count {
+      font-size: 0.74rem;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: rgba(139, 148, 158, 0.16);
+      color: var(--muted);
+    }
+
+    .tab-btn.active .tab-count {
+      background: var(--tag-bg);
+      color: var(--tag-fg);
     }
 
     .controls {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       align-items: center;
     }
 
@@ -113,18 +180,18 @@
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 6px;
-      padding: 8px 12px;
-      font-size: 0.9rem;
+      padding: 7px 12px;
+      font-size: 0.88rem;
     }
 
     input[type="search"] {
-      flex: 1 1 240px;
+      flex: 1 1 260px;
       min-width: 200px;
     }
 
     .count-pill {
       margin-left: auto;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--muted);
     }
 
@@ -138,33 +205,53 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     th, td {
-      padding: 10px 12px;
+      padding: 9px 11px;
       border-bottom: 1px solid var(--border);
       text-align: left;
       white-space: nowrap;
+      vertical-align: top;
     }
 
     th {
       background: #131820;
       color: var(--muted);
       font-weight: 600;
-      cursor: pointer;
       user-select: none;
     }
 
-    th:hover { color: var(--text); }
+    th[data-sort] { cursor: pointer; }
+    th[data-sort]:hover { color: var(--text); }
+
+    th.sorted { color: var(--text); }
 
     tbody tr:hover { background: var(--surface-hover); }
 
+    .wrap {
+      white-space: normal;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .skipped-table td.col-repo { min-width: 180px; max-width: 300px; }
+    .skipped-table td.col-parent { min-width: 160px; max-width: 260px; }
+    .skipped-table td.col-reason { min-width: 170px; max-width: 260px; }
+
+    .repo-desc {
+      margin-top: 2px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
     .badge {
       display: inline-block;
-      padding: 2px 8px;
+      padding: 1px 7px;
       border-radius: 999px;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 600;
     }
 
@@ -172,19 +259,50 @@
     .badge-err { background: var(--err-bg); color: var(--err-fg); }
     .badge-tag { background: var(--tag-bg); color: var(--tag-fg); }
 
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
     .muted { color: var(--muted); }
     .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+    .lang-cell {
+      min-width: 190px;
+      white-space: normal;
+    }
+
+    .lang-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+
+    .lang-meta {
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lang-bar {
+      height: 5px;
+      width: 100%;
+      background: rgba(139, 148, 158, 0.18);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .lang-bar > span {
+      display: block;
+      height: 100%;
+      background: var(--accent);
+      border-radius: 999px;
+    }
 
     .btn-json {
       background: transparent;
       color: var(--accent);
       border: 1px solid var(--border);
       border-radius: 5px;
-      padding: 2px 8px;
-      font-size: 0.78rem;
+      padding: 2px 7px;
+      font-size: 0.76rem;
       cursor: pointer;
     }
 
@@ -205,13 +323,19 @@
       font-size: 0.8rem;
       color: #c9d1d9;
     }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
       <div>
-        <h1>kreier.github.io — Status API Dashboard</h1>
+        <h1>
+          kreier.github.io — Status API Dashboard
+          <a class="version-pill" href="https://github.com/kreier/status-api/releases/tag/v1.1.0" target="_blank" rel="noopener">v1.1.0</a>
+        </h1>
         <p class="subtitle">Cached snapshot of <code>/api/v1/status.json</code> endpoints across GitHub Pages repositories.</p>
       </div>
       <div class="meta">
@@ -220,6 +344,8 @@
           <a href="./data/status_cache.json" target="_blank" rel="noopener">Raw cache JSON</a>
           &middot;
           <a href="https://github.com/kreier/status-api/actions/workflows/collect-status.yml" target="_blank" rel="noopener">Refresh via Actions</a>
+          &middot;
+          <a href="https://github.com/kreier/status-api/releases/tag/v1.1.0" target="_blank" rel="noopener">Release notes</a>
         </div>
       </div>
     </header>
@@ -234,7 +360,7 @@
         <div class="kpi-value" id="kpi-active">—</div>
       </div>
       <div class="kpi">
-        <div class="kpi-label">Not Migrated / Error</div>
+        <div class="kpi-label">Missing / Error</div>
         <div class="kpi-value" id="kpi-missing">—</div>
       </div>
       <div class="kpi">
@@ -246,6 +372,14 @@
         <div class="kpi-value" id="kpi-size">—</div>
       </div>
     </section>
+
+    <nav class="tabs" role="tablist" aria-label="Dashboard categories">
+      <button class="tab-btn active" data-tab="overview">Overview <span class="tab-count" id="tab-count-overview">0</span></button>
+      <button class="tab-btn" data-tab="languages">Languages <span class="tab-count" id="tab-count-languages">0</span></button>
+      <button class="tab-btn" data-tab="details">Build Details <span class="tab-count" id="tab-count-details">0</span></button>
+      <button class="tab-btn" data-tab="forks">External Forks <span class="tab-count" id="tab-count-forks">0</span></button>
+      <button class="tab-btn" data-tab="skipped">Skipped Forks <span class="tab-count" id="tab-count-skipped">0</span></button>
+    </nav>
 
     <section class="controls">
       <input type="search" id="search" placeholder="Filter by repository name...">
@@ -267,77 +401,108 @@
       <span class="count-pill" id="visible-count"></span>
     </section>
 
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th data-sort="repo">Repository</th>
-            <th data-sort="ok">Endpoint</th>
-            <th data-sort="build_type">Build</th>
-            <th data-sort="commit_count" class="num">Commits</th>
-            <th data-sort="total_size_bytes" class="num">Size</th>
-            <th data-sort="file_count" class="num">Files / HTML / Img</th>
-            <th data-sort="version">Version</th>
-            <th data-sort="last_built">Last Built (UTC)</th>
-            <th>Inspect</th>
-          </tr>
-        </thead>
-        <tbody id="tbody">
-          <tr><td colspan="9" class="muted">Loading cached status data...</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <section id="forks-section" style="margin-top: 2.5rem; display: none;">
-      <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
-        <div>
-          <h2 style="margin: 0; font-size: 1.25rem;">External Forks (Excluded from Summary)</h2>
-          <p class="subtitle" style="margin: 0.25rem 0 0;">Upstream or reference forks listed in <code>data/excluded_forks.txt</code>. Excluded from KPI totals above.</p>
-        </div>
-        <span class="count-pill" id="forks-count"></span>
-      </div>
+    <section class="panel active" id="panel-overview">
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Repository</th>
-              <th>Endpoint</th>
-              <th>Build</th>
-              <th class="num">Commits</th>
-              <th class="num">Size</th>
-              <th class="num">Files / HTML / Img</th>
-              <th>Version</th>
-              <th>Last Built (UTC)</th>
+              <th data-table="overview" data-sort="repo">Repository</th>
+              <th data-table="overview" data-sort="ok">Endpoint</th>
+              <th data-table="overview" data-sort="build_type">Build</th>
+              <th data-table="overview" data-sort="commit_count" class="num">Commits</th>
+              <th data-table="overview" data-sort="total_size_bytes" class="num">Size</th>
+              <th data-table="overview" data-sort="file_count" class="num">Files / HTML / Img</th>
+              <th data-table="overview" data-sort="version">Version</th>
               <th>Inspect</th>
             </tr>
           </thead>
-          <tbody id="forks-tbody"></tbody>
+          <tbody id="tbody-overview">
+            <tr><td colspan="8" class="muted">Loading cached status data...</td></tr>
+          </tbody>
         </table>
       </div>
     </section>
 
-    <section id="skipped-forks-section" style="margin-top: 2.5rem; display: none;">
-      <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
-        <div>
-          <h2 style="margin: 0; font-size: 1.25rem;">Skipped Forks (No GitHub Pages)</h2>
-          <p class="subtitle" style="margin: 0.25rem 0 0;">Public forked repositories without GitHub Pages enabled (<a href="https://github.com/kreier/status-api/blob/main/docs/skipped_forks.md" target="_blank" rel="noopener">full notes</a>).</p>
-        </div>
-        <span class="count-pill" id="skipped-forks-count"></span>
-      </div>
+    <section class="panel" id="panel-languages">
+      <p class="subtitle" style="margin: 0 0 12px;">Top 3 tracked source languages per repository by byte share, LOC, and KB. Repositories populate this automatically on their next build after <code>v1.1.0</code>.</p>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Repository</th>
-              <th>Upstream Parent</th>
-              <th class="num">Size</th>
-              <th class="num">Commits</th>
-              <th>Last Push</th>
-              <th>Lang</th>
-              <th>Why Skipped</th>
+              <th data-table="languages" data-sort="repo">Repository</th>
+              <th data-table="languages" data-sort="lang1">Top 1</th>
+              <th data-table="languages" data-sort="lang2">Top 2</th>
+              <th data-table="languages" data-sort="lang3">Top 3</th>
+              <th data-table="languages" data-sort="lang_kb" class="num">Top-3 KB</th>
+              <th>Inspect</th>
             </tr>
           </thead>
-          <tbody id="skipped-forks-tbody"></tbody>
+          <tbody id="tbody-languages">
+            <tr><td colspan="6" class="muted">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-details">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-table="details" data-sort="repo">Repository</th>
+              <th data-table="details" data-sort="build_type">Branch : Path</th>
+              <th data-table="details" data-sort="created_at">Created (UTC)</th>
+              <th data-table="details" data-sort="last_commit">Last Commit (UTC)</th>
+              <th data-table="details" data-sort="last_built">Last Built (UTC)</th>
+              <th data-table="details" data-sort="largest_file_bytes" class="num">Largest File</th>
+              <th>SHA</th>
+              <th>Inspect</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-details">
+            <tr><td colspan="8" class="muted">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-forks">
+      <p class="subtitle" style="margin: 0 0 12px;">Upstream or reference forks listed in <code>data/excluded_forks.txt</code>. Excluded from the KPI summary totals above. Click any column header to sort.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-table="forks" data-sort="repo">Repository</th>
+              <th data-table="forks" data-sort="ok">Endpoint</th>
+              <th data-table="forks" data-sort="build_type">Build</th>
+              <th data-table="forks" data-sort="commit_count" class="num">Commits</th>
+              <th data-table="forks" data-sort="total_size_bytes" class="num">Size</th>
+              <th data-table="forks" data-sort="file_count" class="num">Files / HTML / Img</th>
+              <th data-table="forks" data-sort="version">Version</th>
+              <th>Inspect</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-forks"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-skipped">
+      <p class="subtitle" style="margin: 0 0 12px;">Public forked repositories without GitHub Pages enabled (<a href="https://github.com/kreier/status-api/blob/main/docs/skipped_forks.md" target="_blank" rel="noopener">full notes</a>).</p>
+      <div class="table-wrap">
+        <table class="skipped-table">
+          <thead>
+            <tr>
+              <th data-table="skipped" data-sort="repo">Repository</th>
+              <th data-table="skipped" data-sort="parent">Upstream Parent</th>
+              <th data-table="skipped" data-sort="size_kb" class="num">Size</th>
+              <th data-table="skipped" data-sort="commits" class="num">Commits</th>
+              <th data-table="skipped" data-sort="pushed_at">Last Push</th>
+              <th data-table="skipped" data-sort="language">Lang</th>
+              <th data-table="skipped" data-sort="reason">Why Skipped</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-skipped"></tbody>
         </table>
       </div>
     </section>
@@ -345,11 +510,43 @@
 
   <script>
     const state = {
+      activeTab: 'overview',
       items: [],
       forks: [],
-      sortKey: 'ok',
-      sortAsc: false,
+      skipped: [],
       expanded: new Set(),
+      sorts: {
+        overview: { key: 'repo', asc: true },
+        languages: { key: 'lang_kb', asc: false },
+        details: { key: 'last_built', asc: false },
+        forks: { key: 'repo', asc: true },
+        skipped: { key: 'size_kb', asc: false },
+      },
+    };
+
+    const LANG_COLORS = {
+      Python: '#3572A5',
+      JavaScript: '#f1e05a',
+      TypeScript: '#3178c6',
+      HTML: '#e34c26',
+      CSS: '#563d7c',
+      SCSS: '#c6538c',
+      C: '#8b949e',
+      'C++': '#f34b7d',
+      Arduino: '#00979d',
+      Markdown: '#58a6ff',
+      Shell: '#89e051',
+      YAML: '#cb171e',
+      JSON: '#d29922',
+      Ruby: '#cc342d',
+      Kotlin: '#a97bff',
+      Swift: '#f05138',
+      Java: '#b07219',
+      Go: '#00add8',
+      Rust: '#dea584',
+      Julia: '#a270ba',
+      Vue: '#41b883',
+      Svelte: '#ff3e00',
     };
 
     function formatBytes(bytes) {
@@ -373,9 +570,27 @@
         .replaceAll('"', '&quot;');
     }
 
-    function getSortValue(item, key) {
+    function sortArrow(table, key) {
+      const s = state.sorts[table];
+      if (!s || s.key !== key) return '';
+      return s.asc ? ' ▲' : ' ▼';
+    }
+
+    function updateSortHeaders() {
+      for (const th of document.querySelectorAll('th[data-sort]')) {
+        const table = th.dataset.table;
+        const key = th.dataset.sort;
+        if (!th.dataset.label) th.dataset.label = th.textContent.trim();
+        const isSorted = state.sorts[table] && state.sorts[table].key === key;
+        th.classList.toggle('sorted', Boolean(isSorted));
+        th.textContent = th.dataset.label + sortArrow(table, key);
+      }
+    }
+
+    function getRepoSortValue(item, key) {
       const d = item.data || {};
       const s = d.stats || {};
+      const langs = d.languages || [];
       switch (key) {
         case 'repo': return item.repo.toLowerCase();
         case 'ok': return item.ok ? 1 : 0;
@@ -383,18 +598,37 @@
         case 'commit_count': return d.commit_count ?? -1;
         case 'total_size_bytes': return s.total_size_bytes ?? -1;
         case 'file_count': return s.file_count ?? -1;
+        case 'largest_file_bytes': return s.largest_file_bytes ?? -1;
         case 'version': return d.version || '';
+        case 'created_at': return d.created_at || '';
+        case 'last_commit': return d.last_commit || '';
         case 'last_built': return d.last_built || '';
+        case 'lang1': return (langs[0] && langs[0].name.toLowerCase()) || 'zzz';
+        case 'lang2': return (langs[1] && langs[1].name.toLowerCase()) || 'zzz';
+        case 'lang3': return (langs[2] && langs[2].name.toLowerCase()) || 'zzz';
+        case 'lang_kb': return langs.reduce((acc, l) => acc + (l.kb || 0), 0);
         default: return '';
       }
     }
 
-    function render() {
+    function getSkippedSortValue(item, key) {
+      switch (key) {
+        case 'repo': return (item.repo || '').toLowerCase();
+        case 'parent': return (item.parent || '').toLowerCase();
+        case 'size_kb': return item.size_kb ?? -1;
+        case 'commits': return item.commits ?? -1;
+        case 'pushed_at': return item.pushed_at || '';
+        case 'language': return (item.language || '').toLowerCase();
+        case 'reason': return (item.reason || '').toLowerCase();
+        default: return '';
+      }
+    }
+
+    function filterRepos(list) {
       const q = document.getElementById('search').value.trim().toLowerCase();
       const statusFilter = document.getElementById('status-filter').value;
       const buildFilter = document.getElementById('build-filter').value;
-
-      const filtered = state.items.filter(item => {
+      return list.filter(item => {
         if (q && !item.repo.toLowerCase().includes(q)) return false;
         if (statusFilter === 'ok' && !item.ok) return false;
         if (statusFilter === 'error' && item.ok) return false;
@@ -402,38 +636,24 @@
         if (buildFilter !== 'all' && bt !== buildFilter) return false;
         return true;
       });
-
-      filtered.sort((a, b) => {
-        const va = getSortValue(a, state.sortKey);
-        const vb = getSortValue(b, state.sortKey);
-        if (va < vb) return state.sortAsc ? -1 : 1;
-        if (va > vb) return state.sortAsc ? 1 : -1;
-        return a.repo.localeCompare(b.repo);
-      });
-
-      document.getElementById('visible-count').textContent =
-        `Showing ${filtered.length} of ${state.items.length} repositories`;
-
-      const tbody = document.getElementById('tbody');
-      if (!filtered.length) {
-        tbody.innerHTML = '<tr><td colspan="9" class="muted">No matching repositories.</td></tr>';
-      } else {
-        tbody.innerHTML = buildRowsHtml(filtered);
-      }
-
-      const forksSection = document.getElementById('forks-section');
-      const forksTbody = document.getElementById('forks-tbody');
-      if (state.forks.length) {
-        forksSection.style.display = '';
-        document.getElementById('forks-count').textContent =
-          `${state.forks.length} excluded forks`;
-        forksTbody.innerHTML = buildRowsHtml(state.forks);
-      } else {
-        forksSection.style.display = 'none';
-      }
     }
 
-    function buildRowsHtml(list) {
+    function sortList(list, sortCfg, getter) {
+      return [...list].sort((a, b) => {
+        const va = getter(a, sortCfg.key);
+        const vb = getter(b, sortCfg.key);
+        if (va < vb) return sortCfg.asc ? -1 : 1;
+        if (va > vb) return sortCfg.asc ? 1 : -1;
+        return (a.repo || '').localeCompare(b.repo || '');
+      });
+    }
+
+    function renderOverviewRows(list, tbodyId, tableKey) {
+      const tbody = document.getElementById(tbodyId);
+      if (!list.length) {
+        tbody.innerHTML = '<tr><td colspan="8" class="muted">No matching repositories.</td></tr>';
+        return;
+      }
       const rows = [];
       for (const item of list) {
         const d = item.data || {};
@@ -448,7 +668,7 @@
           ? `<span class="muted">${escapeHtml(item.upstream_repo || '')}</span>`
           : d.build_type
             ? `<span class="badge badge-tag">${escapeHtml(d.build_type)}</span> <span class="muted">${escapeHtml(d.branch || '')}:${escapeHtml(d.source_path || '')}</span>`
-            : `<span class="muted">${escapeHtml(item.csv_build_type || 'workflow')} (${escapeHtml(item.source_branch_or_path || '')})</span>`;
+            : `<span class="muted">${escapeHtml(item.csv_build_type || 'workflow')}</span>`;
 
         const filesSummary = item.ok
           ? `${s.file_count ?? '—'} / ${s.html_count ?? '—'} / ${s.image_count ?? '—'}`
@@ -460,8 +680,9 @@
 
         const repoUrl = d.repo_url || `https://github.com/kreier/${encodeURIComponent(item.repo)}`;
         const runLink = d.run_url ? ` &middot; <a href="${escapeHtml(d.run_url)}" target="_blank" rel="noopener">Run</a>` : '';
+        const expandKey = `${tableKey}:${item.repo}`;
         const jsonBtn = item.ok
-          ? `<button class="btn-json" data-repo="${escapeHtml(item.repo)}">${state.expanded.has(item.repo) ? 'Hide' : 'JSON'}</button> `
+          ? `<button class="btn-json" data-expand="${escapeHtml(expandKey)}">${state.expanded.has(expandKey) ? 'Hide' : 'JSON'}</button> `
           : '';
         const rawLabel = item.upstream_only ? 'Releases' : 'Raw';
 
@@ -478,43 +699,204 @@
             <td class="num">${formatBytes(s.total_size_bytes)}</td>
             <td class="num">${filesSummary}</td>
             <td>${versionCell}</td>
-            <td class="muted">${escapeHtml(d.last_built || '—')}</td>
-            <td>
-              ${jsonBtn}<a href="${escapeHtml(item.status_url)}" target="_blank" rel="noopener">${rawLabel}</a>${runLink}
-            </td>
+            <td>${jsonBtn}<a href="${escapeHtml(item.status_url)}" target="_blank" rel="noopener">${rawLabel}</a>${runLink}</td>
           </tr>
         `);
 
-        if (state.expanded.has(item.repo) && item.ok) {
-          rows.push(`
-            <tr class="json-row">
-              <td colspan="9"><pre>${escapeHtml(JSON.stringify(d, null, 2))}</pre></td>
-            </tr>
-          `);
+        if (state.expanded.has(expandKey) && item.ok) {
+          rows.push(`<tr class="json-row"><td colspan="8"><pre>${escapeHtml(JSON.stringify(d, null, 2))}</pre></td></tr>`);
         }
       }
-      return rows.join('');
+      tbody.innerHTML = rows.join('');
     }
 
-    function handleJsonToggle(e) {
-      const btn = e.target.closest('.btn-json');
-      if (!btn) return;
-      const repo = btn.dataset.repo;
-      if (state.expanded.has(repo)) state.expanded.delete(repo);
-      else state.expanded.add(repo);
+    function renderLangCell(lang) {
+      if (!lang) return '<span class="muted">—</span>';
+      const color = LANG_COLORS[lang.name] || '#58a6ff';
+      const pct = Math.max(0, Math.min(100, Number(lang.percent) || 0));
+      return `
+        <div class="lang-head">
+          <span class="badge badge-tag" style="border-left: 3px solid ${color};">${escapeHtml(lang.name)}</span>
+          <span class="lang-meta">${pct.toFixed(1)}%</span>
+        </div>
+        <div class="lang-bar"><span style="width:${pct}%; background:${color};"></span></div>
+        <div class="lang-meta" style="margin-top:3px;">${Number(lang.loc || 0).toLocaleString()} LOC &middot; ${Number(lang.kb || 0).toFixed(1)} KB</div>
+      `;
+    }
+
+    function renderLanguages(list) {
+      const tbody = document.getElementById('tbody-languages');
+      if (!list.length) {
+        tbody.innerHTML = '<tr><td colspan="6" class="muted">No matching repositories.</td></tr>';
+        return;
+      }
+      const rows = [];
+      for (const item of list) {
+        const d = item.data || {};
+        const langs = d.languages || [];
+        const totalKb = langs.reduce((acc, l) => acc + (Number(l.kb) || 0), 0);
+        const repoUrl = d.repo_url || `https://github.com/kreier/${encodeURIComponent(item.repo)}`;
+        const expandKey = `languages:${item.repo}`;
+        const jsonBtn = item.ok
+          ? `<button class="btn-json" data-expand="${escapeHtml(expandKey)}">${state.expanded.has(expandKey) ? 'Hide' : 'JSON'}</button> `
+          : '';
+        rows.push(`
+          <tr>
+            <td>
+              <a href="${escapeHtml(item.site_url)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>
+              <span class="muted">&middot;</span>
+              <a href="${escapeHtml(repoUrl)}" target="_blank" rel="noopener" class="muted">repo</a>
+            </td>
+            <td class="lang-cell">${renderLangCell(langs[0])}</td>
+            <td class="lang-cell">${renderLangCell(langs[1])}</td>
+            <td class="lang-cell">${renderLangCell(langs[2])}</td>
+            <td class="num">${langs.length ? `${totalKb.toFixed(1)} KB` : '—'}</td>
+            <td>${jsonBtn}<a href="${escapeHtml(item.status_url)}" target="_blank" rel="noopener">Raw</a></td>
+          </tr>
+        `);
+        if (state.expanded.has(expandKey) && item.ok) {
+          rows.push(`<tr class="json-row"><td colspan="6"><pre>${escapeHtml(JSON.stringify(d, null, 2))}</pre></td></tr>`);
+        }
+      }
+      tbody.innerHTML = rows.join('');
+    }
+
+    function renderDetails(list) {
+      const tbody = document.getElementById('tbody-details');
+      if (!list.length) {
+        tbody.innerHTML = '<tr><td colspan="8" class="muted">No matching repositories.</td></tr>';
+        return;
+      }
+      const rows = [];
+      for (const item of list) {
+        const d = item.data || {};
+        const s = d.stats || {};
+        const repoUrl = d.repo_url || `https://github.com/kreier/${encodeURIComponent(item.repo)}`;
+        const shortSha = d.commit_sha ? d.commit_sha.slice(0, 7) : '—';
+        const expandKey = `details:${item.repo}`;
+        const jsonBtn = item.ok
+          ? `<button class="btn-json" data-expand="${escapeHtml(expandKey)}">${state.expanded.has(expandKey) ? 'Hide' : 'JSON'}</button> `
+          : '';
+        rows.push(`
+          <tr>
+            <td>
+              <a href="${escapeHtml(item.site_url)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>
+              <span class="muted">&middot;</span>
+              <a href="${escapeHtml(repoUrl)}" target="_blank" rel="noopener" class="muted">repo</a>
+            </td>
+            <td class="muted">${escapeHtml(d.branch || '—')}:${escapeHtml(d.source_path || '—')}</td>
+            <td class="muted">${escapeHtml((d.created_at || '—').replace('T', ' ').replace('Z', ''))}</td>
+            <td class="muted">${escapeHtml((d.last_commit || '—').replace('T', ' ').replace('Z', ''))}</td>
+            <td class="muted">${escapeHtml((d.last_built || '—').replace('T', ' ').replace('Z', ''))}</td>
+            <td class="num">${formatBytes(s.largest_file_bytes)}</td>
+            <td><code>${escapeHtml(shortSha)}</code></td>
+            <td>${jsonBtn}<a href="${escapeHtml(item.status_url)}" target="_blank" rel="noopener">Raw</a></td>
+          </tr>
+        `);
+        if (state.expanded.has(expandKey) && item.ok) {
+          rows.push(`<tr class="json-row"><td colspan="8"><pre>${escapeHtml(JSON.stringify(d, null, 2))}</pre></td></tr>`);
+        }
+      }
+      tbody.innerHTML = rows.join('');
+    }
+
+    function renderSkipped() {
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      const filtered = state.skipped.filter(item => {
+        if (!q) return true;
+        return (
+          (item.repo || '').toLowerCase().includes(q) ||
+          (item.parent || '').toLowerCase().includes(q) ||
+          (item.description || '').toLowerCase().includes(q) ||
+          (item.reason || '').toLowerCase().includes(q)
+        );
+      });
+      const sorted = sortList(filtered, state.sorts.skipped, getSkippedSortValue);
+      document.getElementById('tbody-skipped').innerHTML = sorted.length
+        ? sorted.map(item => `
+            <tr>
+              <td class="wrap col-repo">
+                <a href="https://github.com/kreier/${encodeURIComponent(item.repo)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>
+                ${item.description ? `<div class="repo-desc">${escapeHtml(item.description)}</div>` : ''}
+              </td>
+              <td class="wrap col-parent"><a href="${escapeHtml(item.parent_url || '#')}" target="_blank" rel="noopener" class="muted">${escapeHtml(item.parent || '—')}</a></td>
+              <td class="num">${formatBytes((item.size_kb || 0) * 1024)}</td>
+              <td class="num">${Number(item.commits ?? 0).toLocaleString()}</td>
+              <td class="muted">${escapeHtml(item.pushed_at || '—')}</td>
+              <td><span class="badge badge-tag">${escapeHtml(item.language || '—')}</span></td>
+              <td class="wrap col-reason muted">${escapeHtml(item.reason || '')}</td>
+            </tr>
+          `).join('')
+        : '<tr><td colspan="7" class="muted">No matching skipped forks.</td></tr>';
+      return { shown: sorted.length, total: state.skipped.length };
+    }
+
+    function render() {
+      updateSortHeaders();
+      const statusSel = document.getElementById('status-filter');
+      const buildSel = document.getElementById('build-filter');
+      const isSkipped = state.activeTab === 'skipped';
+      statusSel.style.display = isSkipped ? 'none' : '';
+      buildSel.style.display = isSkipped ? 'none' : '';
+
+      const filteredMain = filterRepos(state.items);
+      const filteredForks = filterRepos(state.forks);
+
+      let countText = '';
+      if (state.activeTab === 'overview') {
+        renderOverviewRows(sortList(filteredMain, state.sorts.overview, getRepoSortValue), 'tbody-overview', 'overview');
+        countText = `Showing ${filteredMain.length} of ${state.items.length} repositories`;
+      } else if (state.activeTab === 'languages') {
+        renderLanguages(sortList(filteredMain, state.sorts.languages, getRepoSortValue));
+        const withLang = filteredMain.filter(i => i.data && Array.isArray(i.data.languages) && i.data.languages.length).length;
+        countText = `Showing ${filteredMain.length} repositories (${withLang} with language stats)`;
+      } else if (state.activeTab === 'details') {
+        renderDetails(sortList(filteredMain, state.sorts.details, getRepoSortValue));
+        countText = `Showing ${filteredMain.length} of ${state.items.length} repositories`;
+      } else if (state.activeTab === 'forks') {
+        renderOverviewRows(sortList(filteredForks, state.sorts.forks, getRepoSortValue), 'tbody-forks', 'forks');
+        countText = `Showing ${filteredForks.length} of ${state.forks.length} external forks`;
+      } else if (state.activeTab === 'skipped') {
+        const res = renderSkipped();
+        countText = `Showing ${res.shown} of ${res.total} skipped forks`;
+      }
+
+      document.getElementById('visible-count').textContent = countText;
+    }
+
+    function setTab(tab) {
+      state.activeTab = tab;
+      for (const btn of document.querySelectorAll('.tab-btn')) {
+        btn.classList.toggle('active', btn.dataset.tab === tab);
+      }
+      for (const panel of document.querySelectorAll('.panel')) {
+        panel.classList.toggle('active', panel.id === `panel-${tab}`);
+      }
       render();
     }
 
-    document.getElementById('tbody').addEventListener('click', handleJsonToggle);
-    document.getElementById('forks-tbody').addEventListener('click', handleJsonToggle);
+    for (const btn of document.querySelectorAll('.tab-btn')) {
+      btn.addEventListener('click', () => setTab(btn.dataset.tab));
+    }
+
+    document.addEventListener('click', e => {
+      const btn = e.target.closest('.btn-json');
+      if (!btn) return;
+      const key = btn.dataset.expand;
+      if (state.expanded.has(key)) state.expanded.delete(key);
+      else state.expanded.add(key);
+      render();
+    });
 
     for (const th of document.querySelectorAll('th[data-sort]')) {
       th.addEventListener('click', () => {
+        const table = th.dataset.table;
         const key = th.dataset.sort;
-        if (state.sortKey === key) state.sortAsc = !state.sortAsc;
+        const cur = state.sorts[table];
+        if (cur.key === key) cur.asc = !cur.asc;
         else {
-          state.sortKey = key;
-          state.sortAsc = key === 'repo';
+          cur.key = key;
+          cur.asc = ['repo', 'parent', 'language', 'reason', 'build_type'].includes(key);
         }
         render();
       });
@@ -525,51 +907,39 @@
       document.getElementById(id).addEventListener('change', render);
     }
 
-    fetch('./data/status_cache.json')
-      .then(r => {
+    Promise.all([
+      fetch('./data/status_cache.json').then(r => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json();
-      })
-      .then(cache => {
+      }),
+      fetch('./data/skipped_forks.json').then(r => (r.ok ? r.json() : { repositories: [] })).catch(() => ({ repositories: [] })),
+    ])
+      .then(([cache, skipped]) => {
         const sum = cache.summary || {};
         document.getElementById('generated-at').textContent = cache.generated_at || 'Unknown';
         document.getElementById('kpi-total').textContent = sum.total_pages_repos ?? '—';
         document.getElementById('kpi-active').textContent = sum.active_endpoints ?? '—';
         document.getElementById('kpi-missing').textContent = sum.missing_or_error ?? '—';
-        document.getElementById('kpi-commits').textContent = sum.total_commits_reported ?? '—';
+        document.getElementById('kpi-commits').textContent = Number(sum.total_commits_reported ?? 0).toLocaleString();
         document.getElementById('kpi-size').textContent = formatBytes(sum.total_size_bytes_reported);
+
         state.items = cache.repositories || [];
         state.forks = cache.excluded_forks || [];
+        state.skipped = (skipped && skipped.repositories) || [];
+
+        const withLang = state.items.filter(i => i.data && Array.isArray(i.data.languages) && i.data.languages.length).length;
+        document.getElementById('tab-count-overview').textContent = state.items.length;
+        document.getElementById('tab-count-languages').textContent = `${withLang}/${state.items.length}`;
+        document.getElementById('tab-count-details').textContent = state.items.length;
+        document.getElementById('tab-count-forks').textContent = state.forks.length;
+        document.getElementById('tab-count-skipped').textContent = state.skipped.length;
+
         render();
       })
       .catch(err => {
-        document.getElementById('tbody').innerHTML =
-          `<tr><td colspan="9" class="muted">Failed to load status_cache.json: ${escapeHtml(err.message)}</td></tr>`;
+        document.getElementById('tbody-overview').innerHTML =
+          `<tr><td colspan="8" class="muted">Failed to load status_cache.json: ${escapeHtml(err.message)}</td></tr>`;
       });
-
-    fetch('./data/skipped_forks.json')
-      .then(r => r.ok ? r.json() : null)
-      .then(skipped => {
-        const list = (skipped && skipped.repositories) || [];
-        if (!list.length) return;
-        document.getElementById('skipped-forks-section').style.display = '';
-        document.getElementById('skipped-forks-count').textContent = `${list.length} skipped forks`;
-        document.getElementById('skipped-forks-tbody').innerHTML = list.map(item => `
-          <tr>
-            <td>
-              <a href="https://github.com/kreier/${encodeURIComponent(item.repo)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>
-              ${item.description ? `<div class="muted" style="font-size:0.78rem; max-width:340px;">${escapeHtml(item.description)}</div>` : ''}
-            </td>
-            <td><a href="${escapeHtml(item.parent_url || '#')}" target="_blank" rel="noopener" class="muted">${escapeHtml(item.parent || '—')}</a></td>
-            <td class="num">${formatBytes((item.size_kb || 0) * 1024)}</td>
-            <td class="num">${item.commits ?? '—'}</td>
-            <td class="muted">${escapeHtml(item.pushed_at || '—')}</td>
-            <td><span class="badge badge-tag">${escapeHtml(item.language || '—')}</span></td>
-            <td class="muted">${escapeHtml(item.reason || '')}</td>
-          </tr>
-        `).join('');
-      })
-      .catch(() => {});
   </script>
 </body>
 </html>
