@@ -56,7 +56,11 @@ jobs:
       - name: Generate /api/v1/status.json
         env:
           REPO_NAME: ${{ github.event.repository.name }}
+          FULL_REPO: ${{ github.repository }}
+          REF_NAME: ${{ github.ref_name }}
+          SOURCE_PATH: ${{ inputs.source_path }}
           COMMIT_SHA: ${{ github.sha }}
+          RUN_ID: ${{ github.run_id }}
           USE_JEKYLL: ${{ inputs.use_jekyll }}
         run: |
           python3 - <<'EOF'
@@ -75,15 +79,24 @@ jobs:
           site_dir = Path("./_site")
           site_dir.mkdir(parents=True, exist_ok=True)
 
+          image_exts = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".ico"}
           total_size = 0
           file_count = 0
           html_count = 0
+          image_count = 0
+          largest_file_bytes = 0
           for p in site_dir.rglob("*"):
               if p.is_file():
                   file_count += 1
-                  total_size += p.stat().st_size
-                  if p.suffix.lower() == ".html":
+                  size = p.stat().st_size
+                  total_size += size
+                  if size > largest_file_bytes:
+                      largest_file_bytes = size
+                  ext = p.suffix.lower()
+                  if ext == ".html":
                       html_count += 1
+                  elif ext in image_exts:
+                      image_count += 1
 
           first_commit_epoch = git_output(["log", "--reverse", "--format=%ct", "HEAD"]).splitlines()[0]
           last_commit_epoch = git_output(["log", "-1", "--format=%ct", "HEAD"])
@@ -97,12 +110,19 @@ jobs:
           version = tag_res.stdout.strip() if tag_res.returncode == 0 and tag_res.stdout.strip() else None
 
           build_type = "jekyll" if os.environ.get("USE_JEKYLL", "").lower() == "true" else "static"
+          full_repo = os.environ["FULL_REPO"]
+          run_id = int(os.environ["RUN_ID"])
 
           payload = {
               "schema_version": 1,
               "project": os.environ["REPO_NAME"],
               "status": "ok",
               "build_type": build_type,
+              "branch": os.environ["REF_NAME"],
+              "source_path": os.environ["SOURCE_PATH"],
+              "repo_url": f"https://github.com/{full_repo}",
+              "run_id": run_id,
+              "run_url": f"https://github.com/{full_repo}/actions/runs/{run_id}",
               "created_at": to_utc_iso(first_commit_epoch),
               "last_commit": to_utc_iso(last_commit_epoch),
               "last_built": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -113,6 +133,8 @@ jobs:
                   "total_size_bytes": total_size,
                   "file_count": file_count,
                   "html_count": html_count,
+                  "image_count": image_count,
+                  "largest_file_bytes": largest_file_bytes,
               },
           }
 
