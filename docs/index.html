@@ -315,6 +315,32 @@
         </table>
       </div>
     </section>
+
+    <section id="skipped-forks-section" style="margin-top: 2.5rem; display: none;">
+      <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+        <div>
+          <h2 style="margin: 0; font-size: 1.25rem;">Skipped Forks (No GitHub Pages)</h2>
+          <p class="subtitle" style="margin: 0.25rem 0 0;">Public forked repositories without GitHub Pages enabled (<a href="https://github.com/kreier/status-api/blob/main/docs/skipped_forks.md" target="_blank" rel="noopener">full notes</a>).</p>
+        </div>
+        <span class="count-pill" id="skipped-forks-count"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Repository</th>
+              <th>Upstream Parent</th>
+              <th class="num">Size</th>
+              <th class="num">Commits</th>
+              <th>Last Push</th>
+              <th>Lang</th>
+              <th>Why Skipped</th>
+            </tr>
+          </thead>
+          <tbody id="skipped-forks-tbody"></tbody>
+        </table>
+      </div>
+    </section>
   </div>
 
   <script>
@@ -520,6 +546,30 @@
         document.getElementById('tbody').innerHTML =
           `<tr><td colspan="9" class="muted">Failed to load status_cache.json: ${escapeHtml(err.message)}</td></tr>`;
       });
+
+    fetch('./data/skipped_forks.json')
+      .then(r => r.ok ? r.json() : null)
+      .then(skipped => {
+        const list = (skipped && skipped.repositories) || [];
+        if (!list.length) return;
+        document.getElementById('skipped-forks-section').style.display = '';
+        document.getElementById('skipped-forks-count').textContent = `${list.length} skipped forks`;
+        document.getElementById('skipped-forks-tbody').innerHTML = list.map(item => `
+          <tr>
+            <td>
+              <a href="https://github.com/kreier/${encodeURIComponent(item.repo)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>
+              ${item.description ? `<div class="muted" style="font-size:0.78rem; max-width:340px;">${escapeHtml(item.description)}</div>` : ''}
+            </td>
+            <td><a href="${escapeHtml(item.parent_url || '#')}" target="_blank" rel="noopener" class="muted">${escapeHtml(item.parent || '—')}</a></td>
+            <td class="num">${formatBytes((item.size_kb || 0) * 1024)}</td>
+            <td class="num">${item.commits ?? '—'}</td>
+            <td class="muted">${escapeHtml(item.pushed_at || '—')}</td>
+            <td><span class="badge badge-tag">${escapeHtml(item.language || '—')}</span></td>
+            <td class="muted">${escapeHtml(item.reason || '')}</td>
+          </tr>
+        `).join('');
+      })
+      .catch(() => {});
   </script>
 </body>
 </html>
