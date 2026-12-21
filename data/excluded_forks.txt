@@ -1,0 +1,15 @@
+# External/upstream forked repositories excluded from status-api summary totals.
+# One repository name per line. Active/own forks (aisvn-solarpower, solardata,
+# googletrans-test, KLZ, reactivate23, reset23) remain in the main list.
+coremark
+force-curves
+jetson_nano_overclock
+jwlibrary-merge-web
+MeshCommander
+micro-repl
+nbench
+open-3d-viewer
+OpenTPU-Benchmark
+ps3car
+Scratch-Marie-Curie
+yolo-uno

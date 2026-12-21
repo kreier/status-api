@@ -10,9 +10,21 @@ from pathlib import Path
 
 OWNER = "kreier"
 CSV_PATH = Path("data/pages_workflows.csv")
+EXCLUDED_FORKS_PATH = Path("data/excluded_forks.txt")
 OUT_PATH = Path("docs/data/status_cache.json")
 MAX_WORKERS = 16
 TIMEOUT_SECONDS = 10
+
+
+def load_excluded_forks() -> set[str]:
+    if not EXCLUDED_FORKS_PATH.exists():
+        return set()
+    excluded = set()
+    for raw in EXCLUDED_FORKS_PATH.read_text(encoding="utf-8").splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if line:
+            excluded.add(line)
+    return excluded
 
 
 def fetch_repo_status(row: dict[str, str]) -> dict:
@@ -78,7 +90,11 @@ def main() -> None:
 
     results.sort(key=lambda item: (not item["ok"], item["repo"].lower()))
 
-    ok_items = [r for r in results if r["ok"] and isinstance(r["data"], dict)]
+    excluded_names = load_excluded_forks()
+    main_results = [r for r in results if r["repo"] not in excluded_names]
+    excluded_results = [r for r in results if r["repo"] in excluded_names]
+
+    ok_items = [r for r in main_results if r["ok"] and isinstance(r["data"], dict)]
     total_size_bytes = sum(
         (r["data"].get("stats") or {}).get("total_size_bytes", 0)
         for r in ok_items
@@ -89,19 +105,22 @@ def main() -> None:
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "owner": OWNER,
         "summary": {
-            "total_pages_repos": len(results),
+            "total_pages_repos": len(main_results),
             "active_endpoints": len(ok_items),
-            "missing_or_error": len(results) - len(ok_items),
+            "missing_or_error": len(main_results) - len(ok_items),
+            "excluded_forks": len(excluded_results),
             "total_commits_reported": total_commits,
             "total_size_bytes_reported": total_size_bytes,
         },
-        "repositories": results,
+        "repositories": main_results,
+        "excluded_forks": excluded_results,
     }
 
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     print(
-        f"Collected {len(ok_items)}/{len(results)} active endpoints -> {OUT_PATH}"
+        f"Collected {len(ok_items)}/{len(main_results)} active endpoints "
+        f"(+{len(excluded_results)} excluded forks) -> {OUT_PATH}"
     )
 
 

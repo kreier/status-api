@@ -258,6 +258,11 @@
         <option value="all">All build types</option>
         <option value="jekyll">Jekyll</option>
         <option value="static">Static</option>
+        <option value="node">Node</option>
+        <option value="vite">Vite</option>
+        <option value="python">Python</option>
+        <option value="mkdocs">MkDocs</option>
+        <option value="quartz">Quartz</option>
       </select>
       <span class="count-pill" id="visible-count"></span>
     </section>
@@ -282,11 +287,40 @@
         </tbody>
       </table>
     </div>
+
+    <section id="forks-section" style="margin-top: 2.5rem; display: none;">
+      <div style="display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem;">
+        <div>
+          <h2 style="margin: 0; font-size: 1.25rem;">External Forks (Excluded from Summary)</h2>
+          <p class="subtitle" style="margin: 0.25rem 0 0;">Upstream or reference forks listed in <code>data/excluded_forks.txt</code>. Excluded from KPI totals above.</p>
+        </div>
+        <span class="count-pill" id="forks-count"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Repository</th>
+              <th>Endpoint</th>
+              <th>Build</th>
+              <th class="num">Commits</th>
+              <th class="num">Size</th>
+              <th class="num">Files / HTML / Img</th>
+              <th>Version</th>
+              <th>Last Built (UTC)</th>
+              <th>Inspect</th>
+            </tr>
+          </thead>
+          <tbody id="forks-tbody"></tbody>
+        </table>
+      </div>
+    </section>
   </div>
 
   <script>
     const state = {
       items: [],
+      forks: [],
       sortKey: 'ok',
       sortAsc: false,
       expanded: new Set(),
@@ -357,11 +391,25 @@
       const tbody = document.getElementById('tbody');
       if (!filtered.length) {
         tbody.innerHTML = '<tr><td colspan="9" class="muted">No matching repositories.</td></tr>';
-        return;
+      } else {
+        tbody.innerHTML = buildRowsHtml(filtered);
       }
 
+      const forksSection = document.getElementById('forks-section');
+      const forksTbody = document.getElementById('forks-tbody');
+      if (state.forks.length) {
+        forksSection.style.display = '';
+        document.getElementById('forks-count').textContent =
+          `${state.forks.length} excluded forks`;
+        forksTbody.innerHTML = buildRowsHtml(state.forks);
+      } else {
+        forksSection.style.display = 'none';
+      }
+    }
+
+    function buildRowsHtml(list) {
       const rows = [];
-      for (const item of filtered) {
+      for (const item of list) {
         const d = item.data || {};
         const s = d.stats || {};
         const statusBadge = item.ok
@@ -370,7 +418,7 @@
 
         const buildInfo = d.build_type
           ? `<span class="badge badge-tag">${escapeHtml(d.build_type)}</span> <span class="muted">${escapeHtml(d.branch || '')}:${escapeHtml(d.source_path || '')}</span>`
-          : `<span class="muted">${escapeHtml(item.csv_build_type || 'legacy')} (${escapeHtml(item.source_branch_or_path || '')})</span>`;
+          : `<span class="muted">${escapeHtml(item.csv_build_type || 'workflow')} (${escapeHtml(item.source_branch_or_path || '')})</span>`;
 
         const filesSummary = item.ok
           ? `${s.file_count ?? '—'} / ${s.html_count ?? '—'} / ${s.image_count ?? '—'}`
@@ -410,18 +458,20 @@
           `);
         }
       }
-
-      tbody.innerHTML = rows.join('');
+      return rows.join('');
     }
 
-    document.getElementById('tbody').addEventListener('click', e => {
+    function handleJsonToggle(e) {
       const btn = e.target.closest('.btn-json');
       if (!btn) return;
       const repo = btn.dataset.repo;
       if (state.expanded.has(repo)) state.expanded.delete(repo);
       else state.expanded.add(repo);
       render();
-    });
+    }
+
+    document.getElementById('tbody').addEventListener('click', handleJsonToggle);
+    document.getElementById('forks-tbody').addEventListener('click', handleJsonToggle);
 
     for (const th of document.querySelectorAll('th[data-sort]')) {
       th.addEventListener('click', () => {
@@ -454,6 +504,7 @@
         document.getElementById('kpi-commits').textContent = sum.total_commits_reported ?? '—';
         document.getElementById('kpi-size').textContent = formatBytes(sum.total_size_bytes_reported);
         state.items = cache.repositories || [];
+        state.forks = cache.excluded_forks || [];
         render();
       })
       .catch(err => {
