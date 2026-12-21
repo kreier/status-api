@@ -17,7 +17,10 @@ TIMEOUT_SECONDS = 10
 
 def fetch_repo_status(row: dict[str, str]) -> dict:
     repo = row["repo"]
-    site_url = f"https://{OWNER}.github.io/{repo}/"
+    if repo.lower() == f"{OWNER.lower()}.github.io":
+        site_url = f"https://{OWNER}.github.io/"
+    else:
+        site_url = f"https://{OWNER}.github.io/{repo}/"
     status_url = f"{site_url}api/v1/status.json"
     start = time.monotonic()
 
