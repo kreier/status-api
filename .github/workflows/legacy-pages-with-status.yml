@@ -57,6 +57,7 @@ jobs:
         env:
           REPO_NAME: ${{ github.event.repository.name }}
           COMMIT_SHA: ${{ github.sha }}
+          USE_JEKYLL: ${{ inputs.use_jekyll }}
         run: |
           python3 - <<'EOF'
           import json
@@ -65,31 +66,53 @@ jobs:
           from datetime import datetime, timezone
           from pathlib import Path
 
+          def git_output(args: list[str]) -> str:
+              return subprocess.check_output(["git", *args], text=True).strip()
+
+          def to_utc_iso(epoch_str: str) -> str:
+              return datetime.fromtimestamp(int(epoch_str), tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
           site_dir = Path("./_site")
           site_dir.mkdir(parents=True, exist_ok=True)
 
           total_size = 0
           file_count = 0
+          html_count = 0
           for p in site_dir.rglob("*"):
               if p.is_file():
                   file_count += 1
                   total_size += p.stat().st_size
+                  if p.suffix.lower() == ".html":
+                      html_count += 1
 
-          commit_count_raw = subprocess.check_output(
-              ["git", "rev-list", "--count", "HEAD"],
+          first_commit_epoch = git_output(["log", "--reverse", "--format=%ct", "HEAD"]).splitlines()[0]
+          last_commit_epoch = git_output(["log", "-1", "--format=%ct", "HEAD"])
+          commit_count = int(git_output(["rev-list", "--count", "HEAD"]))
+
+          tag_res = subprocess.run(
+              ["git", "describe", "--tags", "--abbrev=0"],
+              capture_output=True,
               text=True,
-          ).strip()
+          )
+          version = tag_res.stdout.strip() if tag_res.returncode == 0 and tag_res.stdout.strip() else None
+
+          build_type = "jekyll" if os.environ.get("USE_JEKYLL", "").lower() == "true" else "static"
 
           payload = {
               "schema_version": 1,
               "project": os.environ["REPO_NAME"],
               "status": "ok",
+              "build_type": build_type,
+              "created_at": to_utc_iso(first_commit_epoch),
+              "last_commit": to_utc_iso(last_commit_epoch),
               "last_built": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
               "commit_sha": os.environ["COMMIT_SHA"],
-              "commit_count": int(commit_count_raw),
+              "commit_count": commit_count,
+              "version": version,
               "stats": {
                   "total_size_bytes": total_size,
                   "file_count": file_count,
+                  "html_count": html_count,
               },
           }
 
