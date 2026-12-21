@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T08:45:03Z",
+  "generated_at": "2026-12-21T09:02:03Z",
   "owner": "kreier",
   "summary": {
-    "total_pages_repos": 148,
-    "active_endpoints": 148,
+    "total_pages_repos": 188,
+    "active_endpoints": 188,
     "missing_or_error": 0,
     "excluded_forks": 12,
-    "total_commits_reported": 8237,
-    "total_size_bytes_reported": 1814825618
+    "total_commits_reported": 8699,
+    "total_size_bytes_reported": 1947935669
   },
   "repositories": [
     {
@@ -18,7 +18,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 801,
+      "latency_ms": 516,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -53,7 +53,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 644,
+      "latency_ms": 540,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -88,7 +88,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 646,
+      "latency_ms": 504,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -116,6 +116,41 @@
       }
     },
     {
+      "repo": "aa2023",
+      "site_url": "https://kreier.github.io/aa2023/",
+      "status_url": "https://kreier.github.io/aa2023/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 438,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "aa2023",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/aa2023",
+        "run_id": 50763715703,
+        "run_url": "https://github.com/kreier/aa2023/actions/runs/50763715703",
+        "created_at": "2023-03-01T12:39:36Z",
+        "last_commit": "2026-12-21T08:49:48Z",
+        "last_built": "2026-12-21T08:50:20Z",
+        "commit_sha": "da9b24f78d8c67408b6f4434a6c17661165f0636",
+        "commit_count": 6,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 607313,
+          "file_count": 13,
+          "html_count": 2,
+          "image_count": 2,
+          "largest_file_bytes": 272920
+        }
+      }
+    },
+    {
       "repo": "account",
       "site_url": "https://kreier.github.io/account/",
       "status_url": "https://kreier.github.io/account/api/v1/status.json",
@@ -123,7 +158,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 605,
+      "latency_ms": 515,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -158,7 +193,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 606,
+      "latency_ms": 516,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -193,7 +228,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 606,
+      "latency_ms": 654,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -221,6 +256,41 @@
       }
     },
     {
+      "repo": "AI-C3",
+      "site_url": "https://kreier.github.io/AI-C3/",
+      "status_url": "https://kreier.github.io/AI-C3/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 438,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "AI-C3",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/AI-C3",
+        "run_id": 50763716741,
+        "run_url": "https://github.com/kreier/AI-C3/actions/runs/50763716741",
+        "created_at": "2024-01-09T16:22:37Z",
+        "last_commit": "2026-12-21T08:49:48Z",
+        "last_built": "2026-12-21T08:50:18Z",
+        "commit_sha": "0498a1df596a4109115015d419000b2b1fbd0ac7",
+        "commit_count": 10,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 18285351,
+          "file_count": 43,
+          "html_count": 2,
+          "image_count": 25,
+          "largest_file_bytes": 8063378
+        }
+      }
+    },
+    {
       "repo": "ai-project-template",
       "site_url": "https://kreier.github.io/ai-project-template/",
       "status_url": "https://kreier.github.io/ai-project-template/api/v1/status.json",
@@ -228,7 +298,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 607,
+      "latency_ms": 504,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -263,7 +333,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 642,
+      "latency_ms": 504,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -298,7 +368,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 644,
+      "latency_ms": 565,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -333,7 +403,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 641,
+      "latency_ms": 503,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -368,7 +438,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 644,
+      "latency_ms": 610,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -403,7 +473,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 603,
+      "latency_ms": 520,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -438,7 +508,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 602,
+      "latency_ms": 610,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -473,7 +543,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 641,
+      "latency_ms": 513,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -508,7 +578,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 645,
+      "latency_ms": 448,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -543,7 +613,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 644,
+      "latency_ms": 447,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -578,7 +648,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 476,
+      "latency_ms": 500,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -606,6 +676,41 @@
       }
     },
     {
+      "repo": "badge",
+      "site_url": "https://kreier.github.io/badge/",
+      "status_url": "https://kreier.github.io/badge/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 180,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "badge",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/badge",
+        "run_id": 50763715706,
+        "run_url": "https://github.com/kreier/badge/actions/runs/50763715706",
+        "created_at": "2022-11-11T13:13:34Z",
+        "last_commit": "2026-12-21T08:49:48Z",
+        "last_built": "2026-12-21T08:50:21Z",
+        "commit_sha": "5f61f440cf42e300470799747a1c7f1b140e395d",
+        "commit_count": 19,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 841315,
+          "file_count": 38,
+          "html_count": 1,
+          "image_count": 16,
+          "largest_file_bytes": 358920
+        }
+      }
+    },
+    {
       "repo": "bank",
       "site_url": "https://kreier.github.io/bank/",
       "status_url": "https://kreier.github.io/bank/api/v1/status.json",
@@ -613,7 +718,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 510,
+      "latency_ms": 496,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -676,6 +781,41 @@
       }
     },
     {
+      "repo": "benfords_law",
+      "site_url": "https://kreier.github.io/benfords_law/",
+      "status_url": "https://kreier.github.io/benfords_law/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 198,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "benfords_law",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/benfords_law",
+        "run_id": 50763716517,
+        "run_url": "https://github.com/kreier/benfords_law/actions/runs/50763716517",
+        "created_at": "2023-10-31T09:08:24Z",
+        "last_commit": "2026-12-21T08:49:48Z",
+        "last_built": "2026-12-21T08:50:22Z",
+        "commit_sha": "77853ee10d0a2350226b6f49e0220d6ebe7a5f05",
+        "commit_count": 7,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 211919,
+          "file_count": 8,
+          "html_count": 1,
+          "image_count": 2,
+          "largest_file_bytes": 115765
+        }
+      }
+    },
+    {
       "repo": "beschleunigungssensor",
       "site_url": "https://kreier.github.io/beschleunigungssensor/",
       "status_url": "https://kreier.github.io/beschleunigungssensor/api/v1/status.json",
@@ -683,7 +823,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 464,
+      "latency_ms": 485,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -718,7 +858,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 548,
+      "latency_ms": 488,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -753,7 +893,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 496,
+      "latency_ms": 482,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -781,6 +921,41 @@
       }
     },
     {
+      "repo": "bluefruit",
+      "site_url": "https://kreier.github.io/bluefruit/",
+      "status_url": "https://kreier.github.io/bluefruit/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 163,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "bluefruit",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/bluefruit",
+        "run_id": 50763722661,
+        "run_url": "https://github.com/kreier/bluefruit/actions/runs/50763722661",
+        "created_at": "2022-12-13T02:25:52Z",
+        "last_commit": "2026-12-21T08:49:50Z",
+        "last_built": "2026-12-21T08:50:19Z",
+        "commit_sha": "df28c4dcee76bc4cffb3b9edcf16afde73af114e",
+        "commit_count": 11,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 444869,
+          "file_count": 69,
+          "html_count": 2,
+          "image_count": 2,
+          "largest_file_bytes": 158955
+        }
+      }
+    },
+    {
       "repo": "brain-structure",
       "site_url": "https://kreier.github.io/brain-structure/",
       "status_url": "https://kreier.github.io/brain-structure/api/v1/status.json",
@@ -788,7 +963,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1364,
+      "latency_ms": 461,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -823,7 +998,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 544,
+      "latency_ms": 437,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -858,7 +1033,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 451,
+      "latency_ms": 580,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -893,7 +1068,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 519,
+      "latency_ms": 447,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -921,6 +1096,111 @@
       }
     },
     {
+      "repo": "circuit-playground-express",
+      "site_url": "https://kreier.github.io/circuit-playground-express/",
+      "status_url": "https://kreier.github.io/circuit-playground-express/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 348,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "circuit-playground-express",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/circuit-playground-express",
+        "run_id": 50763721886,
+        "run_url": "https://github.com/kreier/circuit-playground-express/actions/runs/50763721886",
+        "created_at": "2022-10-31T08:14:51Z",
+        "last_commit": "2026-12-21T08:49:50Z",
+        "last_built": "2026-12-21T08:50:18Z",
+        "commit_sha": "39ae03d5333329067ef48388a8a8c127f4ffded7",
+        "commit_count": 33,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 329020,
+          "file_count": 56,
+          "html_count": 2,
+          "image_count": 1,
+          "largest_file_bytes": 180782
+        }
+      }
+    },
+    {
+      "repo": "circuitpython_vid_pid",
+      "site_url": "https://kreier.github.io/circuitpython_vid_pid/",
+      "status_url": "https://kreier.github.io/circuitpython_vid_pid/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 374,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "circuitpython_vid_pid",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/circuitpython_vid_pid",
+        "run_id": 50763725759,
+        "run_url": "https://github.com/kreier/circuitpython_vid_pid/actions/runs/50763725759",
+        "created_at": "2023-03-09T01:39:21Z",
+        "last_commit": "2026-12-21T08:49:50Z",
+        "last_built": "2026-12-21T08:50:21Z",
+        "commit_sha": "233e73511413f6cbec2c8986579651658ef03646",
+        "commit_count": 9,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 86367,
+          "file_count": 5,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
+      "repo": "circular_art_2022",
+      "site_url": "https://kreier.github.io/circular_art_2022/",
+      "status_url": "https://kreier.github.io/circular_art_2022/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 315,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "circular_art_2022",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/circular_art_2022",
+        "run_id": 50763722612,
+        "run_url": "https://github.com/kreier/circular_art_2022/actions/runs/50763722612",
+        "created_at": "2022-11-15T03:15:31Z",
+        "last_commit": "2026-12-21T08:49:50Z",
+        "last_built": "2026-12-21T08:50:20Z",
+        "commit_sha": "3a241c79cf80b86bb9980a39879bf35cc9a64210",
+        "commit_count": 3,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 81348,
+          "file_count": 5,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "click-classifier",
       "site_url": "https://kreier.github.io/click-classifier/",
       "status_url": "https://kreier.github.io/click-classifier/api/v1/status.json",
@@ -928,7 +1208,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 468,
+      "latency_ms": 660,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -956,6 +1236,111 @@
       }
     },
     {
+      "repo": "clue",
+      "site_url": "https://kreier.github.io/clue/",
+      "status_url": "https://kreier.github.io/clue/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 228,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "clue",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/clue",
+        "run_id": 50763730014,
+        "run_url": "https://github.com/kreier/clue/actions/runs/50763730014",
+        "created_at": "2022-10-20T11:51:36Z",
+        "last_commit": "2026-12-21T08:49:52Z",
+        "last_built": "2026-12-21T08:50:27Z",
+        "commit_sha": "91533fba143ee63bd14f051261a87e022af02d5f",
+        "commit_count": 30,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 3533101,
+          "file_count": 175,
+          "html_count": 2,
+          "image_count": 6,
+          "largest_file_bytes": 631580
+        }
+      }
+    },
+    {
+      "repo": "codespaces-jupyter",
+      "site_url": "https://kreier.github.io/codespaces-jupyter/",
+      "status_url": "https://kreier.github.io/codespaces-jupyter/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 227,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "codespaces-jupyter",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/codespaces-jupyter",
+        "run_id": 50763728256,
+        "run_url": "https://github.com/kreier/codespaces-jupyter/actions/runs/50763728256",
+        "created_at": "2024-04-01T17:04:55Z",
+        "last_commit": "2026-12-21T08:49:53Z",
+        "last_built": "2026-12-21T08:50:23Z",
+        "commit_sha": "e09dc335559e655de33afde9a873fee1ed86a750",
+        "commit_count": 4,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 54719628,
+          "file_count": 117,
+          "html_count": 1,
+          "image_count": 50,
+          "largest_file_bytes": 10560380
+        }
+      }
+    },
+    {
+      "repo": "collatz",
+      "site_url": "https://kreier.github.io/collatz/",
+      "status_url": "https://kreier.github.io/collatz/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 160,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "collatz",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/collatz",
+        "run_id": 50763729287,
+        "run_url": "https://github.com/kreier/collatz/actions/runs/50763729287",
+        "created_at": "2023-11-04T01:17:41Z",
+        "last_commit": "2026-12-21T08:49:53Z",
+        "last_built": "2026-12-21T08:50:21Z",
+        "commit_sha": "28439e481d8eb7bd651ea202608a52145b1dc41c",
+        "commit_count": 6,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 82713,
+          "file_count": 5,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "communicationspeed",
       "site_url": "https://kreier.github.io/communicationspeed/",
       "status_url": "https://kreier.github.io/communicationspeed/api/v1/status.json",
@@ -963,7 +1348,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 430,
+      "latency_ms": 480,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -998,7 +1383,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 506,
+      "latency_ms": 420,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1026,6 +1411,146 @@
       }
     },
     {
+      "repo": "csp2022",
+      "site_url": "https://kreier.github.io/csp2022/",
+      "status_url": "https://kreier.github.io/csp2022/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 157,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "csp2022",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/csp2022",
+        "run_id": 50763729114,
+        "run_url": "https://github.com/kreier/csp2022/actions/runs/50763729114",
+        "created_at": "2022-06-28T13:41:17Z",
+        "last_commit": "2026-12-21T08:49:52Z",
+        "last_built": "2026-12-21T08:50:19Z",
+        "commit_sha": "1ebb9a925cb36cea67c21e553389d8d2ec717918",
+        "commit_count": 24,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 520201,
+          "file_count": 29,
+          "html_count": 5,
+          "image_count": 2,
+          "largest_file_bytes": 248086
+        }
+      }
+    },
+    {
+      "repo": "csv-reader-pressures",
+      "site_url": "https://kreier.github.io/csv-reader-pressures/",
+      "status_url": "https://kreier.github.io/csv-reader-pressures/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 188,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "csv-reader-pressures",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/csv-reader-pressures",
+        "run_id": 50763734683,
+        "run_url": "https://github.com/kreier/csv-reader-pressures/actions/runs/50763734683",
+        "created_at": "2022-05-05T13:22:31Z",
+        "last_commit": "2026-12-21T08:49:55Z",
+        "last_built": "2026-12-21T08:50:34Z",
+        "commit_sha": "50eeac51093057b26cc9ad609daf0718ce404184",
+        "commit_count": 6,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 1372699,
+          "file_count": 7,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 1163353
+        }
+      }
+    },
+    {
+      "repo": "cuda",
+      "site_url": "https://kreier.github.io/cuda/",
+      "status_url": "https://kreier.github.io/cuda/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 154,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "cuda",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/cuda",
+        "run_id": 50763734206,
+        "run_url": "https://github.com/kreier/cuda/actions/runs/50763734206",
+        "created_at": "2025-04-26T01:16:55Z",
+        "last_commit": "2026-12-21T08:49:55Z",
+        "last_built": "2026-12-21T08:50:26Z",
+        "commit_sha": "81f78dade2583e89258fd9a2ebd4eddd19e9d8eb",
+        "commit_count": 4,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 101239,
+          "file_count": 7,
+          "html_count": 2,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
+      "repo": "curator",
+      "site_url": "https://kreier.github.io/curator/",
+      "status_url": "https://kreier.github.io/curator/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 154,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "curator",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/curator",
+        "run_id": 50763736166,
+        "run_url": "https://github.com/kreier/curator/actions/runs/50763736166",
+        "created_at": "2026-10-07T04:03:59Z",
+        "last_commit": "2026-12-21T08:49:55Z",
+        "last_built": "2026-12-21T08:50:26Z",
+        "commit_sha": "a7c3302d4fdf3dc4e1b95c922eb01fb96ae116a7",
+        "commit_count": 2,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 90386,
+          "file_count": 4,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "daniel2",
       "site_url": "https://kreier.github.io/daniel2/",
       "status_url": "https://kreier.github.io/daniel2/api/v1/status.json",
@@ -1033,7 +1558,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 507,
+      "latency_ms": 419,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1068,7 +1593,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 552,
+      "latency_ms": 475,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1103,7 +1628,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 420,
+      "latency_ms": 441,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1138,7 +1663,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 417,
+      "latency_ms": 584,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1173,7 +1698,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 413,
+      "latency_ms": 429,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1201,6 +1726,41 @@
       }
     },
     {
+      "repo": "dragoncoin",
+      "site_url": "https://kreier.github.io/dragoncoin/",
+      "status_url": "https://kreier.github.io/dragoncoin/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 260,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "dragoncoin",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/dragoncoin",
+        "run_id": 50763735673,
+        "run_url": "https://github.com/kreier/dragoncoin/actions/runs/50763735673",
+        "created_at": "2022-06-14T00:36:37Z",
+        "last_commit": "2026-12-21T08:49:55Z",
+        "last_built": "2026-12-21T08:50:27Z",
+        "commit_sha": "eddbc1e612a9eb3836ca9e859e4061ba90cec219",
+        "commit_count": 12,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 2512476,
+          "file_count": 17,
+          "html_count": 5,
+          "image_count": 0,
+          "largest_file_bytes": 2380622
+        }
+      }
+    },
+    {
       "repo": "esp32",
       "site_url": "https://kreier.github.io/esp32/",
       "status_url": "https://kreier.github.io/esp32/api/v1/status.json",
@@ -1208,7 +1768,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 399,
+      "latency_ms": 562,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1243,7 +1803,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 390,
+      "latency_ms": 543,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1278,7 +1838,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 766,
+      "latency_ms": 574,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1313,7 +1873,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 425,
+      "latency_ms": 555,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1348,7 +1908,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 424,
+      "latency_ms": 717,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1383,7 +1943,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 518,
+      "latency_ms": 564,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1418,7 +1978,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 505,
+      "latency_ms": 533,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1446,6 +2006,41 @@
       }
     },
     {
+      "repo": "fan_tachometer",
+      "site_url": "https://kreier.github.io/fan_tachometer/",
+      "status_url": "https://kreier.github.io/fan_tachometer/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 178,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "fan_tachometer",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/fan_tachometer",
+        "run_id": 50763741065,
+        "run_url": "https://github.com/kreier/fan_tachometer/actions/runs/50763741065",
+        "created_at": "2022-06-01T04:56:04Z",
+        "last_commit": "2026-12-21T08:49:57Z",
+        "last_built": "2026-12-21T08:50:29Z",
+        "commit_sha": "70c136c8a29274af04ac7917c65fd36417a8d5ca",
+        "commit_count": 11,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 761459,
+          "file_count": 16,
+          "html_count": 1,
+          "image_count": 3,
+          "largest_file_bytes": 248150
+        }
+      }
+    },
+    {
       "repo": "floatwheel",
       "site_url": "https://kreier.github.io/floatwheel/",
       "status_url": "https://kreier.github.io/floatwheel/api/v1/status.json",
@@ -1453,7 +2048,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 529,
+      "latency_ms": 503,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1481,6 +2076,76 @@
       }
     },
     {
+      "repo": "Food-PMH",
+      "site_url": "https://kreier.github.io/Food-PMH/",
+      "status_url": "https://kreier.github.io/Food-PMH/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 203,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "Food-PMH",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/Food-PMH",
+        "run_id": 50763739903,
+        "run_url": "https://github.com/kreier/Food-PMH/actions/runs/50763739903",
+        "created_at": "2022-11-26T14:56:43Z",
+        "last_commit": "2026-12-21T08:49:57Z",
+        "last_built": "2026-12-21T08:50:34Z",
+        "commit_sha": "0dfbd41947d20f73920e8406af670721516078b3",
+        "commit_count": 7,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 3169459,
+          "file_count": 34,
+          "html_count": 3,
+          "image_count": 8,
+          "largest_file_bytes": 946258
+        }
+      }
+    },
+    {
+      "repo": "frc",
+      "site_url": "https://kreier.github.io/frc/",
+      "status_url": "https://kreier.github.io/frc/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 202,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "frc",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/frc",
+        "run_id": 50763744099,
+        "run_url": "https://github.com/kreier/frc/actions/runs/50763744099",
+        "created_at": "2022-05-12T19:40:27Z",
+        "last_commit": "2026-12-21T08:49:57Z",
+        "last_built": "2026-12-21T08:50:31Z",
+        "commit_sha": "d2a586fbfa7fc0268455c846b3964f8dfc9b684e",
+        "commit_count": 7,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 194492,
+          "file_count": 17,
+          "html_count": 1,
+          "image_count": 1,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "freetrans",
       "site_url": "https://kreier.github.io/freetrans/",
       "status_url": "https://kreier.github.io/freetrans/api/v1/status.json",
@@ -1488,7 +2153,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 505,
+      "latency_ms": 481,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1523,7 +2188,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 485,
+      "latency_ms": 462,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1551,6 +2216,41 @@
       }
     },
     {
+      "repo": "gocart23",
+      "site_url": "https://kreier.github.io/gocart23/",
+      "status_url": "https://kreier.github.io/gocart23/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 172,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "gocart23",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/gocart23",
+        "run_id": 50763743029,
+        "run_url": "https://github.com/kreier/gocart23/actions/runs/50763743029",
+        "created_at": "2022-12-23T09:48:48Z",
+        "last_commit": "2026-12-21T08:49:58Z",
+        "last_built": "2026-12-21T08:50:32Z",
+        "commit_sha": "6de037a0cd63832bdc2903bfbb3cc18d93a8cc9c",
+        "commit_count": 17,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 1105007,
+          "file_count": 17,
+          "html_count": 4,
+          "image_count": 5,
+          "largest_file_bytes": 287894
+        }
+      }
+    },
+    {
       "repo": "googletrans-test",
       "site_url": "https://kreier.github.io/googletrans-test/",
       "status_url": "https://kreier.github.io/googletrans-test/api/v1/status.json",
@@ -1558,7 +2258,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 368,
+      "latency_ms": 400,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1593,7 +2293,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 423,
+      "latency_ms": 387,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1628,7 +2328,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 469,
+      "latency_ms": 413,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1663,7 +2363,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 433,
+      "latency_ms": 500,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1698,7 +2398,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 462,
+      "latency_ms": 349,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1726,6 +2426,41 @@
       }
     },
     {
+      "repo": "hello_world",
+      "site_url": "https://kreier.github.io/hello_world/",
+      "status_url": "https://kreier.github.io/hello_world/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 239,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "hello_world",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/hello_world",
+        "run_id": 50763750262,
+        "run_url": "https://github.com/kreier/hello_world/actions/runs/50763750262",
+        "created_at": "2022-08-17T03:16:41Z",
+        "last_commit": "2026-12-21T08:50:00Z",
+        "last_built": "2026-12-21T08:51:03Z",
+        "commit_sha": "1f600e1f4ba8c528ac39b78e2d5beae6093db8e8",
+        "commit_count": 6,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 81613,
+          "file_count": 6,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "history",
       "site_url": "https://kreier.github.io/history/",
       "status_url": "https://kreier.github.io/history/api/v1/status.json",
@@ -1733,7 +2468,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 485,
+      "latency_ms": 525,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1768,7 +2503,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 466,
+      "latency_ms": 547,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1803,7 +2538,7 @@
       "source_branch_or_path": "gh-pages:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 434,
+      "latency_ms": 506,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1831,6 +2566,41 @@
       }
     },
     {
+      "repo": "huidu_hd-wf4",
+      "site_url": "https://kreier.github.io/huidu_hd-wf4/",
+      "status_url": "https://kreier.github.io/huidu_hd-wf4/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 256,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "huidu_hd-wf4",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/huidu_hd-wf4",
+        "run_id": 50763749728,
+        "run_url": "https://github.com/kreier/huidu_hd-wf4/actions/runs/50763749728",
+        "created_at": "2024-01-20T04:39:07Z",
+        "last_commit": "2026-12-21T08:50:00Z",
+        "last_built": "2026-12-21T08:51:15Z",
+        "commit_sha": "fd4c450c877d8e3e4c1852e7f94d706de8c6f4ee",
+        "commit_count": 4,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 90793,
+          "file_count": 4,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "hv.io.vn",
       "site_url": "https://kreier.github.io/hv.io.vn/",
       "status_url": "https://kreier.github.io/hv.io.vn/api/v1/status.json",
@@ -1838,7 +2608,7 @@
       "source_branch_or_path": "gh-pages:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 845,
+      "latency_ms": 902,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1873,7 +2643,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1228,
+      "latency_ms": 1037,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1908,7 +2678,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 588,
+      "latency_ms": 519,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1936,6 +2706,41 @@
       }
     },
     {
+      "repo": "java23",
+      "site_url": "https://kreier.github.io/java23/",
+      "status_url": "https://kreier.github.io/java23/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 157,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "java23",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/java23",
+        "run_id": 50763749402,
+        "run_url": "https://github.com/kreier/java23/actions/runs/50763749402",
+        "created_at": "2023-03-24T09:04:46Z",
+        "last_commit": "2026-12-21T08:50:00Z",
+        "last_built": "2026-12-21T08:51:00Z",
+        "commit_sha": "4aaa79fba379aa6713e92c6ae00cd26a0ccb0f53",
+        "commit_count": 10,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 88044,
+          "file_count": 16,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "jetson",
       "site_url": "https://kreier.github.io/jetson/",
       "status_url": "https://kreier.github.io/jetson/api/v1/status.json",
@@ -1943,7 +2748,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 508,
+      "latency_ms": 476,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1978,7 +2783,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 586,
+      "latency_ms": 475,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2006,6 +2811,41 @@
       }
     },
     {
+      "repo": "julia-start",
+      "site_url": "https://kreier.github.io/julia-start/",
+      "status_url": "https://kreier.github.io/julia-start/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 127,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "julia-start",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/julia-start",
+        "run_id": 50763750049,
+        "run_url": "https://github.com/kreier/julia-start/actions/runs/50763750049",
+        "created_at": "2026-11-27T02:34:46Z",
+        "last_commit": "2026-12-21T08:50:00Z",
+        "last_built": "2026-12-21T08:51:41Z",
+        "commit_sha": "da460b19677034587d0afe2dfefdf63af7189ed3",
+        "commit_count": 6,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 122958,
+          "file_count": 9,
+          "html_count": 1,
+          "image_count": 1,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "keyboard",
       "site_url": "https://kreier.github.io/keyboard/",
       "status_url": "https://kreier.github.io/keyboard/api/v1/status.json",
@@ -2013,7 +2853,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 544,
+      "latency_ms": 543,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2048,7 +2888,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 500,
+      "latency_ms": 451,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2083,7 +2923,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 491,
+      "latency_ms": 426,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2118,7 +2958,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 458,
+      "latency_ms": 418,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2153,7 +2993,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 456,
+      "latency_ms": 386,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2188,7 +3028,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 467,
+      "latency_ms": 775,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2223,7 +3063,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 437,
+      "latency_ms": 499,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2258,7 +3098,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 739,
+      "latency_ms": 525,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2286,6 +3126,41 @@
       }
     },
     {
+      "repo": "littleCV",
+      "site_url": "https://kreier.github.io/littleCV/",
+      "status_url": "https://kreier.github.io/littleCV/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 235,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "littleCV",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/littleCV",
+        "run_id": 50763756120,
+        "run_url": "https://github.com/kreier/littleCV/actions/runs/50763756120",
+        "created_at": "2022-09-21T17:32:06Z",
+        "last_commit": "2026-12-21T08:50:02Z",
+        "last_built": "2026-12-21T08:50:47Z",
+        "commit_sha": "602035dd08ffe84a8cdb70ef13fd923fc7c09d2d",
+        "commit_count": 9,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 118795,
+          "file_count": 25,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "llama.cpp-jetson",
       "site_url": "https://kreier.github.io/llama.cpp-jetson/",
       "status_url": "https://kreier.github.io/llama.cpp-jetson/api/v1/status.json",
@@ -2293,7 +3168,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 453,
+      "latency_ms": 518,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2328,7 +3203,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 582,
+      "latency_ms": 382,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2363,7 +3238,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 534,
+      "latency_ms": 515,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2398,7 +3273,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1178,
+      "latency_ms": 514,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2433,7 +3308,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 673,
+      "latency_ms": 516,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2468,7 +3343,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 180,
+      "latency_ms": 466,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2496,6 +3371,76 @@
       }
     },
     {
+      "repo": "mandelbrot-basic",
+      "site_url": "https://kreier.github.io/mandelbrot-basic/",
+      "status_url": "https://kreier.github.io/mandelbrot-basic/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 143,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "mandelbrot-basic",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/mandelbrot-basic",
+        "run_id": 50763755175,
+        "run_url": "https://github.com/kreier/mandelbrot-basic/actions/runs/50763755175",
+        "created_at": "2022-10-28T15:14:25Z",
+        "last_commit": "2026-12-21T08:50:02Z",
+        "last_built": "2026-12-21T08:51:20Z",
+        "commit_sha": "7d54dac53b38e17e82a4750c6e698ddd2f640b19",
+        "commit_count": 10,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 361348,
+          "file_count": 11,
+          "html_count": 1,
+          "image_count": 1,
+          "largest_file_bytes": 272026
+        }
+      }
+    },
+    {
+      "repo": "mandelbrot-ios",
+      "site_url": "https://kreier.github.io/mandelbrot-ios/",
+      "status_url": "https://kreier.github.io/mandelbrot-ios/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 108,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "mandelbrot-ios",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/mandelbrot-ios",
+        "run_id": 50763756674,
+        "run_url": "https://github.com/kreier/mandelbrot-ios/actions/runs/50763756674",
+        "created_at": "2022-11-06T15:28:30Z",
+        "last_commit": "2026-12-21T08:50:02Z",
+        "last_built": "2026-12-21T08:51:13Z",
+        "commit_sha": "1316247ec63867b126d4b1235ac235445d229e37",
+        "commit_count": 13,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 513010,
+          "file_count": 22,
+          "html_count": 1,
+          "image_count": 2,
+          "largest_file_bytes": 367190
+        }
+      }
+    },
+    {
       "repo": "me2arm",
       "site_url": "https://kreier.github.io/me2arm/",
       "status_url": "https://kreier.github.io/me2arm/api/v1/status.json",
@@ -2503,7 +3448,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 568,
+      "latency_ms": 444,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2538,7 +3483,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 488,
+      "latency_ms": 380,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2573,7 +3518,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 372,
+      "latency_ms": 500,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2608,7 +3553,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 642,
+      "latency_ms": 425,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2643,7 +3588,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 464,
+      "latency_ms": 488,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2678,7 +3623,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 443,
+      "latency_ms": 521,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2713,7 +3658,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 912,
+      "latency_ms": 521,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2748,7 +3693,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 707,
+      "latency_ms": 514,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2783,7 +3728,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 451,
+      "latency_ms": 405,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2818,7 +3763,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 527,
+      "latency_ms": 386,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2853,7 +3798,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 476,
+      "latency_ms": 415,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2881,6 +3826,41 @@
       }
     },
     {
+      "repo": "p5js",
+      "site_url": "https://kreier.github.io/p5js/",
+      "status_url": "https://kreier.github.io/p5js/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 181,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "p5js",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/p5js",
+        "run_id": 50763757547,
+        "run_url": "https://github.com/kreier/p5js/actions/runs/50763757547",
+        "created_at": "2022-10-07T11:13:43Z",
+        "last_commit": "2026-12-21T08:50:03Z",
+        "last_built": "2026-12-21T08:50:46Z",
+        "commit_sha": "17ad271316d84c0d5d08fc5c36d93c427c1ead7a",
+        "commit_count": 23,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 1628687,
+          "file_count": 45,
+          "html_count": 5,
+          "image_count": 8,
+          "largest_file_bytes": 660056
+        }
+      }
+    },
+    {
       "repo": "penta",
       "site_url": "https://kreier.github.io/penta/",
       "status_url": "https://kreier.github.io/penta/api/v1/status.json",
@@ -2888,7 +3868,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 408,
+      "latency_ms": 500,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2923,7 +3903,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 389,
+      "latency_ms": 387,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2958,7 +3938,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 385,
+      "latency_ms": 482,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2986,6 +3966,41 @@
       }
     },
     {
+      "repo": "physics",
+      "site_url": "https://kreier.github.io/physics/",
+      "status_url": "https://kreier.github.io/physics/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 147,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "physics",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/physics",
+        "run_id": 50763763576,
+        "run_url": "https://github.com/kreier/physics/actions/runs/50763763576",
+        "created_at": "2020-02-17T15:31:56Z",
+        "last_commit": "2026-12-21T08:50:05Z",
+        "last_built": "2026-12-21T08:50:59Z",
+        "commit_sha": "8ca768776fc3df84a30f0a1543c318ae56d1c627",
+        "commit_count": 29,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 1765151,
+          "file_count": 32,
+          "html_count": 3,
+          "image_count": 12,
+          "largest_file_bytes": 632157
+        }
+      }
+    },
+    {
       "repo": "picow",
       "site_url": "https://kreier.github.io/picow/",
       "status_url": "https://kreier.github.io/picow/api/v1/status.json",
@@ -2993,7 +4008,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1040,
+      "latency_ms": 2161,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3028,7 +4043,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 486,
+      "latency_ms": 620,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3063,7 +4078,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 442,
+      "latency_ms": 534,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3098,7 +4113,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 437,
+      "latency_ms": 479,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3133,7 +4148,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 360,
+      "latency_ms": 539,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3161,6 +4176,41 @@
       }
     },
     {
+      "repo": "projects",
+      "site_url": "https://kreier.github.io/projects/",
+      "status_url": "https://kreier.github.io/projects/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 229,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "projects",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/projects",
+        "run_id": 50763763670,
+        "run_url": "https://github.com/kreier/projects/actions/runs/50763763670",
+        "created_at": "2026-12-18T02:10:01Z",
+        "last_commit": "2026-12-21T08:50:05Z",
+        "last_built": "2026-12-21T08:51:10Z",
+        "commit_sha": "56e8585f88a0ff08c7113997c720166db0b7e8dc6970ed7d4d394a7413426d40",
+        "commit_count": 2,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 80266,
+          "file_count": 4,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "promised-offspring",
       "site_url": "https://kreier.github.io/promised-offspring/",
       "status_url": "https://kreier.github.io/promised-offspring/api/v1/status.json",
@@ -3168,7 +4218,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 404,
+      "latency_ms": 483,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3203,7 +4253,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 518,
+      "latency_ms": 455,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3231,6 +4281,41 @@
       }
     },
     {
+      "repo": "qtpy-oled",
+      "site_url": "https://kreier.github.io/qtpy-oled/",
+      "status_url": "https://kreier.github.io/qtpy-oled/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 238,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "qtpy-oled",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/qtpy-oled",
+        "run_id": 50763761543,
+        "run_url": "https://github.com/kreier/qtpy-oled/actions/runs/50763761543",
+        "created_at": "2023-12-26T10:39:21Z",
+        "last_commit": "2026-12-21T08:50:04Z",
+        "last_built": "2026-12-21T08:50:53Z",
+        "commit_sha": "65240080546a00b0a307f2ee134bb4c7587e2538",
+        "commit_count": 10,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 1571692,
+          "file_count": 27,
+          "html_count": 2,
+          "image_count": 0,
+          "largest_file_bytes": 1454432
+        }
+      }
+    },
+    {
       "repo": "quartz",
       "site_url": "https://kreier.github.io/quartz/",
       "status_url": "https://kreier.github.io/quartz/api/v1/status.json",
@@ -3238,7 +4323,7 @@
       "source_branch_or_path": "v4:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 523,
+      "latency_ms": 455,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3266,6 +4351,41 @@
       }
     },
     {
+      "repo": "rc",
+      "site_url": "https://kreier.github.io/rc/",
+      "status_url": "https://kreier.github.io/rc/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 204,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "rc",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/rc",
+        "run_id": 50763766041,
+        "run_url": "https://github.com/kreier/rc/actions/runs/50763766041",
+        "created_at": "2022-01-24T15:13:05Z",
+        "last_commit": "2026-12-21T08:50:05Z",
+        "last_built": "2026-12-21T08:51:19Z",
+        "commit_sha": "799bfe0b547560771101c330ec5ee8e0666feaee",
+        "commit_count": 13,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 2300648,
+          "file_count": 15,
+          "html_count": 3,
+          "image_count": 5,
+          "largest_file_bytes": 659609
+        }
+      }
+    },
+    {
       "repo": "reactivate23",
       "site_url": "https://kreier.github.io/reactivate23/",
       "status_url": "https://kreier.github.io/reactivate23/api/v1/status.json",
@@ -3273,7 +4393,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 485,
+      "latency_ms": 445,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3308,7 +4428,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 488,
+      "latency_ms": 444,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3343,7 +4463,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 505,
+      "latency_ms": 443,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3378,7 +4498,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 385,
+      "latency_ms": 525,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3413,7 +4533,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 371,
+      "latency_ms": 425,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3448,7 +4568,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 381,
+      "latency_ms": 421,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3483,7 +4603,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 379,
+      "latency_ms": 409,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3518,7 +4638,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 124,
+      "latency_ms": 548,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3553,7 +4673,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 418,
+      "latency_ms": 507,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3588,7 +4708,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 393,
+      "latency_ms": 515,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3616,6 +4736,76 @@
       }
     },
     {
+      "repo": "rvr",
+      "site_url": "https://kreier.github.io/rvr/",
+      "status_url": "https://kreier.github.io/rvr/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 221,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "rvr",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/rvr",
+        "run_id": 50763769527,
+        "run_url": "https://github.com/kreier/rvr/actions/runs/50763769527",
+        "created_at": "2022-02-23T11:09:18Z",
+        "last_commit": "2026-12-21T08:50:07Z",
+        "last_built": "2026-12-21T08:50:53Z",
+        "commit_sha": "77bacfaa12c25566105aa5f1f27351e3216b0cff",
+        "commit_count": 17,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 2778969,
+          "file_count": 35,
+          "html_count": 4,
+          "image_count": 3,
+          "largest_file_bytes": 1518883
+        }
+      }
+    },
+    {
+      "repo": "S-26",
+      "site_url": "https://kreier.github.io/S-26/",
+      "status_url": "https://kreier.github.io/S-26/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 220,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "S-26",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/S-26",
+        "run_id": 50763771438,
+        "run_url": "https://github.com/kreier/S-26/actions/runs/50763771438",
+        "created_at": "2026-04-24T10:53:03Z",
+        "last_commit": "2026-12-21T08:50:07Z",
+        "last_built": "2026-12-21T08:50:54Z",
+        "commit_sha": "6aa7bcaf7a19555445897214509dfa966ae21c33",
+        "commit_count": 4,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 95413,
+          "file_count": 4,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
       "repo": "saiht-parser",
       "site_url": "https://kreier.github.io/saiht-parser/",
       "status_url": "https://kreier.github.io/saiht-parser/api/v1/status.json",
@@ -3623,7 +4813,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 505,
+      "latency_ms": 477,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3651,6 +4841,41 @@
       }
     },
     {
+      "repo": "sandwich",
+      "site_url": "https://kreier.github.io/sandwich/",
+      "status_url": "https://kreier.github.io/sandwich/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 214,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "sandwich",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/sandwich",
+        "run_id": 50763771435,
+        "run_url": "https://github.com/kreier/sandwich/actions/runs/50763771435",
+        "created_at": "2022-10-17T05:18:27Z",
+        "last_commit": "2026-12-21T08:50:07Z",
+        "last_built": "2026-12-21T08:51:29Z",
+        "commit_sha": "69c9200992946c226145ee6390e52a796d157cbb",
+        "commit_count": 15,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 24093591,
+          "file_count": 100,
+          "html_count": 1,
+          "image_count": 48,
+          "largest_file_bytes": 4619122
+        }
+      }
+    },
+    {
       "repo": "second-brain",
       "site_url": "https://kreier.github.io/second-brain/",
       "status_url": "https://kreier.github.io/second-brain/api/v1/status.json",
@@ -3658,7 +4883,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 482,
+      "latency_ms": 464,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3693,7 +4918,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 398,
+      "latency_ms": 469,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3728,7 +4953,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 475,
+      "latency_ms": 519,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3763,7 +4988,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 485,
+      "latency_ms": 414,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3798,7 +5023,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 467,
+      "latency_ms": 522,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3833,7 +5058,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 497,
+      "latency_ms": 412,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3868,7 +5093,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 447,
+      "latency_ms": 787,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3903,7 +5128,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 669,
+      "latency_ms": 535,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3938,7 +5163,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 663,
+      "latency_ms": 476,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3948,20 +5173,20 @@
         "branch": "main",
         "source_path": "docs",
         "repo_url": "https://github.com/kreier/status-api",
-        "run_id": 50761252510,
-        "run_url": "https://github.com/kreier/status-api/actions/runs/50761252510",
+        "run_id": 50762961114,
+        "run_url": "https://github.com/kreier/status-api/actions/runs/50762961114",
         "created_at": "2026-12-21T03:08:33Z",
-        "last_commit": "2026-12-21T08:34:05Z",
-        "last_built": "2026-12-21T08:34:26Z",
-        "commit_sha": "6b864190afd4c54a16efbfc5a3495ca941a861758c97a65b0e6f52d87ddbe23c",
-        "commit_count": 22,
+        "last_commit": "2026-12-21T08:45:03Z",
+        "last_built": "2026-12-21T08:45:25Z",
+        "commit_sha": "e2d62158ba2c4a07939d9eab7fc60dd13d0353a3a3de4cda78a5cf7970084a16",
+        "commit_count": 23,
         "version": "v1.0.0",
         "stats": {
-          "total_size_bytes": 208572,
+          "total_size_bytes": 210157,
           "file_count": 7,
           "html_count": 1,
           "image_count": 0,
-          "largest_file_bytes": 184569
+          "largest_file_bytes": 186154
         }
       }
     },
@@ -3973,7 +5198,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 670,
+      "latency_ms": 427,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4008,7 +5233,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 494,
+      "latency_ms": 548,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4043,7 +5268,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1181,
+      "latency_ms": 1258,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4071,6 +5296,76 @@
       }
     },
     {
+      "repo": "swift2021",
+      "site_url": "https://kreier.github.io/swift2021/",
+      "status_url": "https://kreier.github.io/swift2021/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 209,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "swift2021",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/swift2021",
+        "run_id": 50763773168,
+        "run_url": "https://github.com/kreier/swift2021/actions/runs/50763773168",
+        "created_at": "2021-03-04T14:09:50Z",
+        "last_commit": "2026-12-21T08:50:08Z",
+        "last_built": "2026-12-21T08:51:02Z",
+        "commit_sha": "36a5435b52e62c46095d57c81fb4b3417bd5c27d",
+        "commit_count": 8,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 88281,
+          "file_count": 8,
+          "html_count": 2,
+          "image_count": 0,
+          "largest_file_bytes": 76559
+        }
+      }
+    },
+    {
+      "repo": "SwiftUI_Landmarks",
+      "site_url": "https://kreier.github.io/SwiftUI_Landmarks/",
+      "status_url": "https://kreier.github.io/SwiftUI_Landmarks/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 269,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "SwiftUI_Landmarks",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/SwiftUI_Landmarks",
+        "run_id": 50763774944,
+        "run_url": "https://github.com/kreier/SwiftUI_Landmarks/actions/runs/50763774944",
+        "created_at": "2022-11-13T01:46:37Z",
+        "last_commit": "2026-12-21T08:50:09Z",
+        "last_built": "2026-12-21T08:50:47Z",
+        "commit_sha": "ab51045c04548d74f83c4bfea693185f6631b4a9",
+        "commit_count": 14,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 3451917,
+          "file_count": 52,
+          "html_count": 2,
+          "image_count": 13,
+          "largest_file_bytes": 578120
+        }
+      }
+    },
+    {
       "repo": "synchronator",
       "site_url": "https://kreier.github.io/synchronator/",
       "status_url": "https://kreier.github.io/synchronator/api/v1/status.json",
@@ -4078,7 +5373,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 630,
+      "latency_ms": 550,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4113,7 +5408,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 596,
+      "latency_ms": 666,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4148,7 +5443,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 366,
+      "latency_ms": 637,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4176,6 +5471,41 @@
       }
     },
     {
+      "repo": "T-Display_S3",
+      "site_url": "https://kreier.github.io/T-Display_S3/",
+      "status_url": "https://kreier.github.io/T-Display_S3/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 211,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "T-Display_S3",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/T-Display_S3",
+        "run_id": 50763776669,
+        "run_url": "https://github.com/kreier/T-Display_S3/actions/runs/50763776669",
+        "created_at": "2023-12-29T16:04:03Z",
+        "last_commit": "2026-12-21T08:50:10Z",
+        "last_built": "2026-12-21T08:50:48Z",
+        "commit_sha": "70516da3ae360c5abdbc7380bdabbd2cdb08b623",
+        "commit_count": 9,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 898554,
+          "file_count": 9,
+          "html_count": 3,
+          "image_count": 1,
+          "largest_file_bytes": 793329
+        }
+      }
+    },
+    {
       "repo": "T-HMI",
       "site_url": "https://kreier.github.io/T-HMI/",
       "status_url": "https://kreier.github.io/T-HMI/api/v1/status.json",
@@ -4183,7 +5513,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 388,
+      "latency_ms": 413,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4211,6 +5541,41 @@
       }
     },
     {
+      "repo": "t-picoc3",
+      "site_url": "https://kreier.github.io/t-picoc3/",
+      "status_url": "https://kreier.github.io/t-picoc3/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 181,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "t-picoc3",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/t-picoc3",
+        "run_id": 50763778060,
+        "run_url": "https://github.com/kreier/t-picoc3/actions/runs/50763778060",
+        "created_at": "2023-03-10T01:19:23Z",
+        "last_commit": "2026-12-21T08:50:10Z",
+        "last_built": "2026-12-21T08:51:03Z",
+        "commit_sha": "fc6602ad5484f9919085032ed5f4767725618f78",
+        "commit_count": 19,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 1183449,
+          "file_count": 22,
+          "html_count": 4,
+          "image_count": 6,
+          "largest_file_bytes": 847886
+        }
+      }
+    },
+    {
       "repo": "T100",
       "site_url": "https://kreier.github.io/T100/",
       "status_url": "https://kreier.github.io/T100/api/v1/status.json",
@@ -4218,7 +5583,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 391,
+      "latency_ms": 524,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4253,7 +5618,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 453,
+      "latency_ms": 422,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4288,7 +5653,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 387,
+      "latency_ms": 526,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4323,7 +5688,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 440,
+      "latency_ms": 665,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4358,7 +5723,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 396,
+      "latency_ms": 468,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4393,7 +5758,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 504,
+      "latency_ms": 467,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4428,7 +5793,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 494,
+      "latency_ms": 428,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4463,7 +5828,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 445,
+      "latency_ms": 415,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4498,7 +5863,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 564,
+      "latency_ms": 383,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4533,7 +5898,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 661,
+      "latency_ms": 521,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4568,7 +5933,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 532,
+      "latency_ms": 455,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4596,6 +5961,41 @@
       }
     },
     {
+      "repo": "text-shaping",
+      "site_url": "https://kreier.github.io/text-shaping/",
+      "status_url": "https://kreier.github.io/text-shaping/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 280,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "text-shaping",
+        "status": "ok",
+        "build_type": "jekyll",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/text-shaping",
+        "run_id": 50763779375,
+        "run_url": "https://github.com/kreier/text-shaping/actions/runs/50763779375",
+        "created_at": "2024-06-06T07:20:54Z",
+        "last_commit": "2026-12-21T08:50:10Z",
+        "last_built": "2026-12-21T08:51:31Z",
+        "commit_sha": "d4f92a9077240c7f624f8d40e07bebb5e592761c",
+        "commit_count": 12,
+        "version": null,
+        "stats": {
+          "total_size_bytes": 2744925,
+          "file_count": 54,
+          "html_count": 4,
+          "image_count": 2,
+          "largest_file_bytes": 243084
+        }
+      }
+    },
+    {
       "repo": "theocracy",
       "site_url": "https://kreier.github.io/theocracy/",
       "status_url": "https://kreier.github.io/theocracy/api/v1/status.json",
@@ -4603,7 +6003,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 400,
+      "latency_ms": 467,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4638,7 +6038,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 528,
+      "latency_ms": 515,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4673,7 +6073,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 394,
+      "latency_ms": 398,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4708,7 +6108,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 525,
+      "latency_ms": 410,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4743,7 +6143,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 458,
+      "latency_ms": 513,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4778,7 +6178,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 422,
+      "latency_ms": 387,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4813,7 +6213,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 439,
+      "latency_ms": 395,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4848,7 +6248,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 377,
+      "latency_ms": 395,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4883,7 +6283,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 531,
+      "latency_ms": 462,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4918,7 +6318,7 @@
       "source_branch_or_path": "gh-pages:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 392,
+      "latency_ms": 401,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4953,7 +6353,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 395,
+      "latency_ms": 403,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4988,7 +6388,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 385,
+      "latency_ms": 369,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5023,7 +6423,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 493,
+      "latency_ms": 405,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5058,7 +6458,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 486,
+      "latency_ms": 376,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5093,7 +6493,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 511,
+      "latency_ms": 428,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5128,7 +6528,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 413,
+      "latency_ms": 455,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5163,7 +6563,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 518,
+      "latency_ms": 476,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5200,7 +6600,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 520,
+      "latency_ms": 404,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5235,7 +6635,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 506,
+      "latency_ms": 485,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5270,7 +6670,7 @@
       "source_branch_or_path": "jetpack32.7.6:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 475,
+      "latency_ms": 468,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5305,7 +6705,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 688,
+      "latency_ms": 418,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5340,7 +6740,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 486,
+      "latency_ms": 444,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5375,7 +6775,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 488,
+      "latency_ms": 418,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5410,7 +6810,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 381,
+      "latency_ms": 418,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5445,7 +6845,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 374,
+      "latency_ms": 511,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5480,7 +6880,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 518,
+      "latency_ms": 414,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5515,7 +6915,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 483,
+      "latency_ms": 636,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5550,7 +6950,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 399,
+      "latency_ms": 611,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5585,7 +6985,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 648,
+      "latency_ms": 460,
       "error": null,
       "data": {
         "schema_version": 1,
