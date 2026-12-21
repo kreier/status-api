@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+import csv
+import json
+import time
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+from pathlib import Path
+
+OWNER = "kreier"
+CSV_PATH = Path("data/pages_workflows.csv")
+OUT_PATH = Path("docs/data/status_cache.json")
+MAX_WORKERS = 16
+TIMEOUT_SECONDS = 10
+
+
+def fetch_repo_status(row: dict[str, str]) -> dict:
+    repo = row["repo"]
+    site_url = f"https://{OWNER}.github.io/{repo}/"
+    status_url = f"{site_url}api/v1/status.json"
+    start = time.monotonic()
+
+    entry = {
+        "repo": repo,
+        "site_url": site_url,
+        "status_url": status_url,
+        "csv_build_type": row.get("build_type", ""),
+        "source_branch_or_path": row.get("source_branch_or_path", ""),
+        "http_status": None,
+        "ok": False,
+        "latency_ms": None,
+        "error": None,
+        "data": None,
+    }
+
+    req = urllib.request.Request(
+        status_url,
+        headers={"User-Agent": f"{OWNER}-status-api-collector/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS) as resp:
+            body = resp.read().decode("utf-8")
+            entry["http_status"] = resp.status
+            entry["latency_ms"] = round((time.monotonic() - start) * 1000)
+            parsed = json.loads(body)
+            entry["data"] = parsed
+            entry["ok"] = True
+    except urllib.error.HTTPError as exc:
+        entry["http_status"] = exc.code
+        entry["latency_ms"] = round((time.monotonic() - start) * 1000)
+        entry["error"] = f"HTTP {exc.code}"
+    except Exception as exc:
+        entry["latency_ms"] = round((time.monotonic() - start) * 1000)
+        entry["error"] = str(exc)
+
+    return entry
+
+
+def main() -> None:
+    if not CSV_PATH.exists():
+        raise FileNotFoundError(f"Missing inventory CSV: {CSV_PATH}")
+
+    with CSV_PATH.open("r", encoding="utf-8", newline="") as f:
+        rows = [
+            row for row in csv.DictReader(f)
+            if row.get("has_pages", "").lower() == "true"
+        ]
+
+    results = []
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+        futures = [pool.submit(fetch_repo_status, row) for row in rows]
+        for fut in as_completed(futures):
+            results.append(fut.result())
+
+    results.sort(key=lambda item: (not item["ok"], item["repo"].lower()))
+
+    ok_items = [r for r in results if r["ok"] and isinstance(r["data"], dict)]
+    total_size_bytes = sum(
+        (r["data"].get("stats") or {}).get("total_size_bytes", 0)
+        for r in ok_items
+    )
+    total_commits = sum(r["data"].get("commit_count", 0) for r in ok_items)
+
+    payload = {
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "owner": OWNER,
+        "summary": {
+            "total_pages_repos": len(results),
+            "active_endpoints": len(ok_items),
+            "missing_or_error": len(results) - len(ok_items),
+            "total_commits_reported": total_commits,
+            "total_size_bytes_reported": total_size_bytes,
+        },
+        "repositories": results,
+    }
+
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    OUT_PATH.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    print(
+        f"Collected {len(ok_items)}/{len(results)} active endpoints -> {OUT_PATH}"
+    )
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kreier.github.io — Status API Dashboard</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-hover: #1f2630;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --ok-bg: rgba(46, 160, 67, 0.15);
+      --ok-fg: #3fb950;
+      --err-bg: rgba(248, 81, 73, 0.15);
+      --err-fg: #f85149;
+      --tag-bg: rgba(88, 166, 255, 0.12);
+      --tag-fg: #79c0ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .meta {
+      text-align: right;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .meta a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .meta a:hover { text-decoration: underline; }
+
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .kpi-value {
+      margin-top: 4px;
+      font-size: 1.45rem;
+      font-weight: 600;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+      align-items: center;
+    }
+
+    input[type="search"], select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+    }
+
+    input[type="search"] {
+      flex: 1 1 240px;
+      min-width: 200px;
+    }
+
+    .count-pill {
+      margin-left: auto;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    th {
+      background: #131820;
+      color: var(--muted);
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    th:hover { color: var(--text); }
+
+    tbody tr:hover { background: var(--surface-hover); }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+
+    .badge-ok { background: var(--ok-bg); color: var(--ok-fg); }
+    .badge-err { background: var(--err-bg); color: var(--err-fg); }
+    .badge-tag { background: var(--tag-bg); color: var(--tag-fg); }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .muted { color: var(--muted); }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+    .btn-json {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 2px 8px;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+
+    .btn-json:hover {
+      border-color: var(--accent);
+      background: rgba(88, 166, 255, 0.08);
+    }
+
+    .json-row td {
+      background: #0b0f14;
+      white-space: normal;
+      padding: 12px 16px;
+    }
+
+    pre {
+      margin: 0;
+      overflow-x: auto;
+      font-size: 0.8rem;
+      color: #c9d1d9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>kreier.github.io — Status API Dashboard</h1>
+        <p class="subtitle">Cached snapshot of <code>/api/v1/status.json</code> endpoints across GitHub Pages repositories.</p>
+      </div>
+      <div class="meta">
+        <div>Last collected: <strong id="generated-at">Loading...</strong></div>
+        <div>
+          <a href="./data/status_cache.json" target="_blank" rel="noopener">Raw cache JSON</a>
+          &middot;
+          <a href="https://github.com/kreier/status-api/actions/workflows/collect-status.yml" target="_blank" rel="noopener">Refresh via Actions</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="kpis">
+      <div class="kpi">
+        <div class="kpi-label">Pages Repositories</div>
+        <div class="kpi-value" id="kpi-total">—</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Active Status APIs</div>
+        <div class="kpi-value" id="kpi-active">—</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Not Migrated / Error</div>
+        <div class="kpi-value" id="kpi-missing">—</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Reported Commits</div>
+        <div class="kpi-value" id="kpi-commits">—</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Reported Site Size</div>
+        <div class="kpi-value" id="kpi-size">—</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <input type="search" id="search" placeholder="Filter by repository name...">
+      <select id="status-filter">
+        <option value="all">All statuses</option>
+        <option value="ok">Active (200 OK)</option>
+        <option value="error">Missing / Error</option>
+      </select>
+      <select id="build-filter">
+        <option value="all">All build types</option>
+        <option value="jekyll">Jekyll</option>
+        <option value="static">Static</option>
+      </select>
+      <span class="count-pill" id="visible-count"></span>
+    </section>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-sort="repo">Repository</th>
+            <th data-sort="ok">Endpoint</th>
+            <th data-sort="build_type">Build</th>
+            <th data-sort="commit_count" class="num">Commits</th>
+            <th data-sort="total_size_bytes" class="num">Size</th>
+            <th data-sort="file_count" class="num">Files / HTML / Img</th>
+            <th data-sort="version">Version</th>
+            <th data-sort="last_built">Last Built (UTC)</th>
+            <th>Inspect</th>
+          </tr>
+        </thead>
+        <tbody id="tbody">
+          <tr><td colspan="9" class="muted">Loading cached status data...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const state = {
+      items: [],
+      sortKey: 'ok',
+      sortAsc: false,
+      expanded: new Set(),
+    };
+
+    function formatBytes(bytes) {
+      if (bytes === null || bytes === undefined) return '—';
+      if (bytes < 1024) return `${bytes} B`;
+      const units = ['KB', 'MB', 'GB'];
+      let val = bytes / 1024;
+      let idx = 0;
+      while (val >= 1024 && idx < units.length - 1) {
+        val /= 1024;
+        idx++;
+      }
+      return `${val.toFixed(1)} ${units[idx]}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;');
+    }
+
+    function getSortValue(item, key) {
+      const d = item.data || {};
+      const s = d.stats || {};
+      switch (key) {
+        case 'repo': return item.repo.toLowerCase();
+        case 'ok': return item.ok ? 1 : 0;
+        case 'build_type': return (d.build_type || item.csv_build_type || '').toLowerCase();
+        case 'commit_count': return d.commit_count ?? -1;
+        case 'total_size_bytes': return s.total_size_bytes ?? -1;
+        case 'file_count': return s.file_count ?? -1;
+        case 'version': return d.version || '';
+        case 'last_built': return d.last_built || '';
+        default: return '';
+      }
+    }
+
+    function render() {
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      const statusFilter = document.getElementById('status-filter').value;
+      const buildFilter = document.getElementById('build-filter').value;
+
+      const filtered = state.items.filter(item => {
+        if (q && !item.repo.toLowerCase().includes(q)) return false;
+        if (statusFilter === 'ok' && !item.ok) return false;
+        if (statusFilter === 'error' && item.ok) return false;
+        const bt = (item.data && item.data.build_type) || '';
+        if (buildFilter !== 'all' && bt !== buildFilter) return false;
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        const va = getSortValue(a, state.sortKey);
+        const vb = getSortValue(b, state.sortKey);
+        if (va < vb) return state.sortAsc ? -1 : 1;
+        if (va > vb) return state.sortAsc ? 1 : -1;
+        return a.repo.localeCompare(b.repo);
+      });
+
+      document.getElementById('visible-count').textContent =
+        `Showing ${filtered.length} of ${state.items.length} repositories`;
+
+      const tbody = document.getElementById('tbody');
+      if (!filtered.length) {
+        tbody.innerHTML = '<tr><td colspan="9" class="muted">No matching repositories.</td></tr>';
+        return;
+      }
+
+      const rows = [];
+      for (const item of filtered) {
+        const d = item.data || {};
+        const s = d.stats || {};
+        const statusBadge = item.ok
+          ? `<span class="badge badge-ok">200 OK</span> <span class="muted">${item.latency_ms}ms</span>`
+          : `<span class="badge badge-err">${escapeHtml(item.error || 'Error')}</span>`;
+
+        const buildInfo = d.build_type
+          ? `<span class="badge badge-tag">${escapeHtml(d.build_type)}</span> <span class="muted">${escapeHtml(d.branch || '')}:${escapeHtml(d.source_path || '')}</span>`
+          : `<span class="muted">${escapeHtml(item.csv_build_type || 'legacy')} (${escapeHtml(item.source_branch_or_path || '')})</span>`;
+
+        const filesSummary = item.ok
+          ? `${s.file_count ?? '—'} / ${s.html_count ?? '—'} / ${s.image_count ?? '—'}`
+          : '—';
+
+        const repoUrl = d.repo_url || `https://github.com/kreier/${encodeURIComponent(item.repo)}`;
+        const runLink = d.run_url ? ` &middot; <a href="${escapeHtml(d.run_url)}" target="_blank" rel="noopener">Run</a>` : '';
+        const jsonBtn = item.ok
+          ? `<button class="btn-json" data-repo="${escapeHtml(item.repo)}">${state.expanded.has(item.repo) ? 'Hide' : 'JSON'}</button> `
+          : '';
+
+        rows.push(`
+          <tr>
+            <td>
+              <a href="${escapeHtml(item.site_url)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>
+              <span class="muted">&middot;</span>
+              <a href="${escapeHtml(repoUrl)}" target="_blank" rel="noopener" class="muted">repo</a>
+            </td>
+            <td>${statusBadge}</td>
+            <td>${buildInfo}</td>
+            <td class="num">${d.commit_count ?? '—'}</td>
+            <td class="num">${formatBytes(s.total_size_bytes)}</td>
+            <td class="num">${filesSummary}</td>
+            <td>${d.version ? `<code>${escapeHtml(d.version)}</code>` : '<span class="muted">—</span>'}</td>
+            <td class="muted">${escapeHtml(d.last_built || '—')}</td>
+            <td>
+              ${jsonBtn}<a href="${escapeHtml(item.status_url)}" target="_blank" rel="noopener">Raw</a>${runLink}
+            </td>
+          </tr>
+        `);
+
+        if (state.expanded.has(item.repo) && item.ok) {
+          rows.push(`
+            <tr class="json-row">
+              <td colspan="9"><pre>${escapeHtml(JSON.stringify(d, null, 2))}</pre></td>
+            </tr>
+          `);
+        }
+      }
+
+      tbody.innerHTML = rows.join('');
+    }
+
+    document.getElementById('tbody').addEventListener('click', e => {
+      const btn = e.target.closest('.btn-json');
+      if (!btn) return;
+      const repo = btn.dataset.repo;
+      if (state.expanded.has(repo)) state.expanded.delete(repo);
+      else state.expanded.add(repo);
+      render();
+    });
+
+    for (const th of document.querySelectorAll('th[data-sort]')) {
+      th.addEventListener('click', () => {
+        const key = th.dataset.sort;
+        if (state.sortKey === key) state.sortAsc = !state.sortAsc;
+        else {
+          state.sortKey = key;
+          state.sortAsc = key === 'repo';
+        }
+        render();
+      });
+    }
+
+    for (const id of ['search', 'status-filter', 'build-filter']) {
+      document.getElementById(id).addEventListener('input', render);
+      document.getElementById(id).addEventListener('change', render);
+    }
+
+    fetch('./data/status_cache.json')
+      .then(r => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
+      .then(cache => {
+        const sum = cache.summary || {};
+        document.getElementById('generated-at').textContent = cache.generated_at || 'Unknown';
+        document.getElementById('kpi-total').textContent = sum.total_pages_repos ?? '—';
+        document.getElementById('kpi-active').textContent = sum.active_endpoints ?? '—';
+        document.getElementById('kpi-missing').textContent = sum.missing_or_error ?? '—';
+        document.getElementById('kpi-commits').textContent = sum.total_commits_reported ?? '—';
+        document.getElementById('kpi-size').textContent = formatBytes(sum.total_size_bytes_reported);
+        state.items = cache.repositories || [];
+        render();
+      })
+      .catch(err => {
+        document.getElementById('tbody').innerHTML =
+          `<tr><td colspan="9" class="muted">Failed to load status_cache.json: ${escapeHtml(err.message)}</td></tr>`;
+      });
+  </script>
+</body>
+</html>

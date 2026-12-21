@@ -1,0 +1,38 @@
+name: Collect Status Endpoints
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Collect /api/v1/status.json from Pages repos
+        run: python3 scripts/collect_status.py
+
+      - name: Commit updated status cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/status_cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update cached Pages status_cache.json"
+            git push
+          else
+            echo "No changes in status_cache.json"
+          fi
+
+  deploy:
+    needs: collect
+    uses: ./.github/workflows/legacy-pages-with-status.yml
+    with:
+      source_path: 'docs'
+      use_jekyll: false
