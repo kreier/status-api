@@ -1,2 +1,73 @@
 # status-api
-Creates and monitors an api for my github projects.
+
+Utilities, inventory data, and schema documentation for exposing static JSON status endpoints (`/api/v1/status.json`) across `kreier.github.io` GitHub Pages repositories.
+
+## Repository Structure
+
+```text
+status-api/
+├── scripts/
+│   └── find_pages_workflows.sh   # Audits Pages-enabled repos and deployment workflows
+├── data/
+│   └── pages_workflows.csv       # Generated inventory of GitHub Pages configurations
+├── .gitattributes                # Enforces LF line endings for .sh and .csv
+└── README.md
+```
+
+## Auditing GitHub Pages Workflows
+
+`scripts/find_pages_workflows.sh` uses the GitHub CLI (`gh`) and REST API to find public repositories under `kreier` with GitHub Pages enabled (`has_pages == true`), inspect their build configuration, and identify any workflow files in `.github/workflows/` that deploy to Pages.
+
+### Usage
+
+Ensure `gh` is authenticated, then run from the repository root:
+
+```bash
+chmod +x scripts/find_pages_workflows.sh
+./scripts/find_pages_workflows.sh > data/pages_workflows.csv
+```
+
+### CSV Columns (`data/pages_workflows.csv`)
+
+| Column | Description |
+| :--- | :--- |
+| `repo` | Repository name under `kreier`. |
+| `build_type` | GitHub Pages build mode (`workflow`, `legacy`, or `unknown`). |
+| `source_branch_or_path` | Configured branch and optional folder for `legacy` builds (e.g., `main:/docs`, `gh-pages:/`). Empty for `workflow` builds. |
+| `pages_workflows` | Semicolon-separated list of `.yml`/`.yaml` filenames referencing Pages deployment actions (`actions/deploy-pages`, `upload-pages-artifact`, `peaceiris/actions-gh-pages`, `github-pages-deploy-action`, or `gh-pages`), or `none`. |
+
+## Static Status Endpoint Schema (`/api/v1/status.json`)
+
+Each participating repository generates a lowercase `api/v1/status.json` file during its existing GitHub Actions build step (right before `actions/upload-pages-artifact`). Once deployed, it is reachable at:
+
+`[https://kreier.github.io/](https://kreier.github.io/)<repo>/api/v1/status.json`
+
+### Example Payload (`v1`)
+
+```json
+{
+  "schema_version": 1,
+  "project": "timeline",
+  "status": "ok",
+  "last_built": "2026-12-21T00:00:00Z",
+  "commit_sha": "a1b2c3d",
+  "commit_count": 142,
+  "stats": {
+    "total_size_bytes": 4829100,
+    "file_count": 142
+  }
+}
+```
+
+### Field Reference
+
+| Field | Type | Description |
+| :--- | :--- | :--- |
+| `schema_version` | integer | Schema version identifier (`1`). |
+| `project` | string | Repository name. |
+| `status` | string | Build/site status indicator (e.g., `"ok"`). |
+| `last_built` | string | UTC ISO 8601 timestamp of the Pages build. |
+| `commit_sha` | string | Git commit SHA that triggered the build. |
+| `commit_count` | integer | Total commit count (`fetch-depth: 0` required on checkout). |
+| `stats.total_size_bytes` | integer | Total size of the published site directory in bytes. |
+| `stats.file_count` | integer | Total number of files in the published site directory. |
