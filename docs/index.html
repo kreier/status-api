@@ -9,6 +9,9 @@
       --bg: #0d1117;
       --surface: #161b22;
       --surface-hover: #1f2630;
+      --th-bg: #131820;
+      --json-bg: #0b0f14;
+      --pre-fg: #c9d1d9;
       --border: #30363d;
       --text: #e6edf3;
       --muted: #8b949e;
@@ -19,6 +22,140 @@
       --err-fg: #f85149;
       --tag-bg: rgba(88, 166, 255, 0.12);
       --tag-fg: #79c0ff;
+    }
+
+    [data-theme="light"] {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --surface-hover: #eef2f6;
+      --th-bg: #eaeef2;
+      --json-bg: #f6f8fa;
+      --pre-fg: #24292f;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #0969da;
+      --ok-bg: rgba(26, 127, 55, 0.12);
+      --ok-fg: #1a7f37;
+      --err-bg: rgba(207, 34, 46, 0.12);
+      --err-fg: #cf222e;
+      --tag-bg: rgba(9, 105, 218, 0.1);
+      --tag-fg: #0969da;
+    }
+
+    .theme-toggle {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 4px;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--accent);
+      background: var(--surface-hover);
+    }
+
+    .lang-chart-card {
+      margin-top: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+
+    .lang-chart-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .lang-chart-head h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .seg-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .seg-toggle button {
+      background: transparent;
+      color: var(--muted);
+      border: 0;
+      padding: 5px 12px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .seg-toggle button.active {
+      background: var(--tag-bg);
+      color: var(--tag-fg);
+    }
+
+    .lang-chart-body {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .donut-wrap {
+      flex: 0 0 240px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .lang-legend {
+      flex: 1 1 280px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 10px 18px;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.86rem;
+    }
+
+    .legend-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .legend-text {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      gap: 10px;
+    }
+
+    .legend-vals {
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
     }
 
     * { box-sizing: border-box; }
@@ -217,7 +354,7 @@
     }
 
     th {
-      background: #131820;
+      background: var(--th-bg);
       color: var(--muted);
       font-weight: 600;
       user-select: none;
@@ -312,7 +449,7 @@
     }
 
     .json-row td {
-      background: #0b0f14;
+      background: var(--json-bg);
       white-space: normal;
       padding: 12px 16px;
     }
@@ -321,7 +458,7 @@
       margin: 0;
       overflow-x: auto;
       font-size: 0.8rem;
-      color: #c9d1d9;
+      color: var(--pre-fg);
     }
 
     .panel { display: none; }
@@ -339,6 +476,9 @@
         <p class="subtitle">Cached snapshot of <code>/api/v1/status.json</code> endpoints across GitHub Pages repositories.</p>
       </div>
       <div class="meta">
+        <div>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme">☀ Light</button>
+        </div>
         <div>Last collected: <strong id="generated-at">Loading...</strong></div>
         <div>
           <a href="./data/status_cache.json" target="_blank" rel="noopener">Raw cache JSON</a>
@@ -442,6 +582,19 @@
           </tbody>
         </table>
       </div>
+      <div class="lang-chart-card">
+        <div class="lang-chart-head">
+          <h2>Aggregate Language Share <span class="muted" id="lang-chart-subtitle" style="font-weight:400; font-size:0.86rem;"></span></h2>
+          <div class="seg-toggle" role="group" aria-label="Chart metric">
+            <button type="button" data-lang-metric="loc" class="active">By LOC</button>
+            <button type="button" data-lang-metric="kb">By KB</button>
+          </div>
+        </div>
+        <div class="lang-chart-body">
+          <div class="donut-wrap" id="lang-donut"></div>
+          <div class="lang-legend" id="lang-legend"></div>
+        </div>
+      </div>
     </section>
 
     <section class="panel" id="panel-details">
@@ -522,7 +675,30 @@
         forks: { key: 'repo', asc: true },
         skipped: { key: 'size_kb', asc: false },
       },
+      langChartMetric: 'loc',
     };
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      const btn = document.getElementById('theme-toggle');
+      if (btn) btn.textContent = theme === 'light' ? '🌙 Dark' : '☀ Light';
+    }
+
+    (function initTheme() {
+      const saved = localStorage.getItem('status-api-theme');
+      if (saved === 'light' || saved === 'dark') {
+        applyTheme(saved);
+      } else {
+        applyTheme(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      }
+    })();
+
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const cur = document.documentElement.getAttribute('data-theme') || 'dark';
+      const next = cur === 'light' ? 'dark' : 'light';
+      localStorage.setItem('status-api-theme', next);
+      applyTheme(next);
+    });
 
     const LANG_COLORS = {
       Python: '#3572A5',
@@ -831,6 +1007,102 @@
       return { shown: sorted.length, total: state.skipped.length };
     }
 
+    function renderLanguageChart(list) {
+      const totals = new Map();
+      let repoCount = 0;
+      for (const item of list) {
+        const langs = (item.data && Array.isArray(item.data.languages)) ? item.data.languages : [];
+        if (!langs.length) continue;
+        repoCount++;
+        for (const l of langs) {
+          const cur = totals.get(l.name) || { name: l.name, loc: 0, kb: 0 };
+          cur.loc += Number(l.loc) || 0;
+          cur.kb += Number(l.kb) || 0;
+          totals.set(l.name, cur);
+        }
+      }
+      const metric = state.langChartMetric;
+      const donut = document.getElementById('lang-donut');
+      const legend = document.getElementById('lang-legend');
+      const subtitle = document.getElementById('lang-chart-subtitle');
+
+      const ranked = [...totals.values()].sort((a, b) => b[metric] - a[metric]);
+      const grand = ranked.reduce((acc, r) => acc + r[metric], 0);
+      if (!grand) {
+        subtitle.textContent = '';
+        donut.innerHTML = '<span class="muted">No language data.</span>';
+        legend.innerHTML = '';
+        return;
+      }
+
+      const top = ranked.slice(0, 8);
+      const rest = ranked.slice(8);
+      if (rest.length) {
+        top.push({
+          name: 'Other',
+          loc: rest.reduce((a, r) => a + r.loc, 0),
+          kb: rest.reduce((a, r) => a + r.kb, 0),
+        });
+      }
+
+      subtitle.textContent = `(${repoCount} repos • ${metric === 'loc' ? `${Math.round(grand).toLocaleString()} LOC` : `${(grand / 1024).toFixed(2)} MB`})`;
+
+      const size = 220;
+      const r = 78;
+      const cx = size / 2;
+      const cy = size / 2;
+      const circ = 2 * Math.PI * r;
+      let offset = 0;
+      const slices = top.map(entry => {
+        const frac = entry[metric] / grand;
+        const dash = frac * circ;
+        const color = entry.name === 'Other' ? '#6e7681' : (LANG_COLORS[entry.name] || '#58a6ff');
+        const slice = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="transparent" stroke="${color}" stroke-width="34" stroke-dasharray="${dash} ${circ - dash}" stroke-dashoffset="${-offset}"><title>${escapeHtml(entry.name)}: ${(frac * 100).toFixed(1)}%</title></circle>`;
+        offset += dash;
+        return slice;
+      });
+
+      const centerLabel = metric === 'loc' ? `${(grand / 1000).toFixed(1)}k` : `${(grand / 1024).toFixed(1)}`;
+      const centerSub = metric === 'loc' ? 'LOC' : 'MB';
+      donut.innerHTML = `
+        <svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" aria-label="Language distribution donut chart">
+          <g transform="rotate(-90 ${cx} ${cy})">${slices.join('')}</g>
+          <text x="${cx}" y="${cy - 4}" text-anchor="middle" fill="var(--text)" font-size="20" font-weight="600">${centerLabel}</text>
+          <text x="${cx}" y="${cy + 14}" text-anchor="middle" fill="var(--muted)" font-size="11">${centerSub}</text>
+        </svg>
+      `;
+
+      legend.innerHTML = top.map(entry => {
+        const pct = (entry[metric] / grand) * 100;
+        const color = entry.name === 'Other' ? '#6e7681' : (LANG_COLORS[entry.name] || '#58a6ff');
+        const primary = metric === 'loc'
+          ? `${Math.round(entry.loc).toLocaleString()} LOC`
+          : `${entry.kb.toFixed(1)} KB`;
+        const secondary = metric === 'loc'
+          ? `${entry.kb.toFixed(1)} KB`
+          : `${Math.round(entry.loc).toLocaleString()} LOC`;
+        return `
+          <div class="legend-item">
+            <span class="legend-dot" style="background:${color};"></span>
+            <div class="legend-text">
+              <div><strong>${escapeHtml(entry.name)}</strong> <span class="muted">${pct.toFixed(1)}%</span></div>
+              <div class="legend-vals">${primary}<br>${secondary}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    for (const btn of document.querySelectorAll('[data-lang-metric]')) {
+      btn.addEventListener('click', () => {
+        state.langChartMetric = btn.dataset.langMetric;
+        for (const b of document.querySelectorAll('[data-lang-metric]')) {
+          b.classList.toggle('active', b.dataset.langMetric === state.langChartMetric);
+        }
+        renderLanguageChart(filterRepos(state.items));
+      });
+    }
+
     function render() {
       updateSortHeaders();
       const statusSel = document.getElementById('status-filter');
@@ -848,6 +1120,7 @@
         countText = `Showing ${filteredMain.length} of ${state.items.length} repositories`;
       } else if (state.activeTab === 'languages') {
         renderLanguages(sortList(filteredMain, state.sorts.languages, getRepoSortValue));
+        renderLanguageChart(filteredMain);
         const withLang = filteredMain.filter(i => i.data && Array.isArray(i.data.languages) && i.data.languages.length).length;
         countText = `Showing ${filteredMain.length} repositories (${withLang} with language stats)`;
       } else if (state.activeTab === 'details') {
