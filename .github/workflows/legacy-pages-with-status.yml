@@ -116,11 +116,12 @@ jobs:
           version = tag_res.stdout.strip() if tag_res.returncode == 0 and tag_res.stdout.strip() else None
 
           def compute_top_languages(limit: int = 3) -> list[dict]:
+              import fnmatch
               ext_map = {
                   ".py": "Python", ".pyw": "Python", ".ipynb": "Jupyter Notebook",
                   ".js": "JavaScript", ".mjs": "JavaScript", ".cjs": "JavaScript", ".jsx": "JavaScript",
                   ".ts": "TypeScript", ".mts": "TypeScript", ".cts": "TypeScript", ".tsx": "TypeScript",
-                  ".html": "HTML", ".htm": "HTML", ".xhtml": "HTML",
+                  ".html": "HTML", ".htm": "HTML",
                   ".css": "CSS", ".scss": "SCSS", ".sass": "Sass", ".less": "Less",
                   ".c": "C", ".h": "C", ".cu": "CUDA", ".cuh": "CUDA",
                   ".cpp": "C++", ".cc": "C++", ".cxx": "C++", ".hpp": "C++", ".hh": "C++",
@@ -135,7 +136,28 @@ jobs:
                   ".makefile": "Makefile", ".mk": "Makefile", ".cmake": "CMake", ".tex": "TeX",
                   ".asm": "Assembly", ".s": "Assembly", ".v": "Verilog", ".sv": "SystemVerilog",
               }
-              skip_names = {"package-lock.json", "yarn.lock", "pnpm-lock.yaml", "poetry.lock", "uv.lock", "gemfile.lock"}
+              skip_names = {
+                  "package-lock.json", "yarn.lock", "pnpm-lock.yaml", "poetry.lock", "uv.lock", "gemfile.lock",
+                  "p5.js", "p5.sound.js", "ml5.js", "three.js", "d3.js", "chart.js",
+              }
+              skip_dir_parts = ("vendor", "vendored", "third_party", "third-party", "node_modules", "bower_components", "external")
+              skip_suffixes = (".min.js", ".min.css", ".bundle.js", ".bundle.css", "-bundle.js", "-bundle-core.js")
+              skip_prefixes = ("swagger-ui", "jquery", "bootstrap", "plotly", "katex", "mathjax")
+
+              ignore_globs: list[str] = []
+              ga = Path(".gitattributes")
+              if ga.is_file():
+                  for line in ga.read_text(encoding="utf-8", errors="ignore").splitlines():
+                      line = line.strip()
+                      if not line or line.startswith("#"):
+                          continue
+                      parts = line.split()
+                      if len(parts) < 2:
+                          continue
+                      pat, attrs = parts[0], parts[1:]
+                      if any(a in ("linguist-vendored", "linguist-vendored=true", "linguist-generated", "linguist-generated=true") for a in attrs):
+                          ignore_globs.append(pat)
+
               totals: dict[str, dict[str, int]] = {}
               grand_bytes = 0
               try:
@@ -146,9 +168,16 @@ jobs:
                   if not raw:
                       continue
                   rel = raw.decode("utf-8", errors="ignore")
+                  rel_low = rel.lower()
+                  if ".obsidian/plugins/" in rel_low:
+                      continue
                   p = Path(rel)
+                  if any(part.lower() in skip_dir_parts for part in p.parts[:-1]):
+                      continue
                   name_low = p.name.lower()
-                  if name_low in skip_names or name_low.endswith(".min.js") or name_low.endswith(".min.css"):
+                  if name_low in skip_names or name_low.endswith(skip_suffixes) or name_low.startswith(skip_prefixes):
+                      continue
+                  if ignore_globs and any(fnmatch.fnmatch(rel, g) or fnmatch.fnmatch(p.name, g) for g in ignore_globs):
                       continue
                   ext = p.suffix.lower()
                   lang = ext_map.get(ext) or ("Makefile" if name_low == "makefile" else "Dockerfile" if name_low == "dockerfile" else None)
@@ -162,6 +191,8 @@ jobs:
                   if bsize == 0 or b"\x00" in data[:2048]:
                       continue
                   loc = sum(1 for ln in data.splitlines() if ln.strip())
+                  if ext in (".js", ".mjs", ".cjs", ".css", ".html", ".htm") and bsize > 10240 and (bsize / max(1, loc)) > 500:
+                      continue
                   entry = totals.setdefault(lang, {"loc": 0, "bytes": 0})
                   entry["loc"] += loc
                   entry["bytes"] += bsize
