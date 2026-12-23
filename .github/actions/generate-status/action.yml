@@ -78,21 +78,23 @@ runs:
 
         def compute_top_languages(limit: int = 3) -> list[dict]:
             ext_map = {
-                ".py": "Python", ".pyw": "Python",
+                ".py": "Python", ".pyw": "Python", ".ipynb": "Jupyter Notebook",
                 ".js": "JavaScript", ".mjs": "JavaScript", ".cjs": "JavaScript", ".jsx": "JavaScript",
                 ".ts": "TypeScript", ".mts": "TypeScript", ".cts": "TypeScript", ".tsx": "TypeScript",
-                ".html": "HTML", ".htm": "HTML",
+                ".html": "HTML", ".htm": "HTML", ".xhtml": "HTML",
                 ".css": "CSS", ".scss": "SCSS", ".sass": "Sass", ".less": "Less",
-                ".c": "C", ".h": "C",
+                ".c": "C", ".h": "C", ".cu": "CUDA", ".cuh": "CUDA",
                 ".cpp": "C++", ".cc": "C++", ".cxx": "C++", ".hpp": "C++", ".hh": "C++",
                 ".ino": "Arduino",
                 ".java": "Java", ".kt": "Kotlin", ".swift": "Swift", ".go": "Go", ".rs": "Rust",
+                ".zig": "Zig", ".mojo": "Mojo", ".🔥": "Mojo",
                 ".rb": "Ruby", ".php": "PHP", ".cs": "C#", ".m": "Objective-C",
                 ".sh": "Shell", ".bash": "Shell", ".zsh": "Shell", ".ps1": "PowerShell",
-                ".sql": "SQL", ".r": "R", ".jl": "Julia", ".lua": "Lua",
+                ".bat": "Batch", ".cmd": "Batch",
+                ".sql": "SQL", ".r": "R", ".jl": "Julia", ".lua": "Lua", ".dart": "Dart",
                 ".vue": "Vue", ".svelte": "Svelte", ".astro": "Astro",
-                ".makefile": "Makefile", ".cmake": "CMake", ".tex": "TeX",
-                ".asm": "Assembly", ".s": "Assembly", ".v": "Verilog",
+                ".makefile": "Makefile", ".mk": "Makefile", ".cmake": "CMake", ".tex": "TeX",
+                ".asm": "Assembly", ".s": "Assembly", ".v": "Verilog", ".sv": "SystemVerilog",
             }
             skip_names = {"package-lock.json", "yarn.lock", "pnpm-lock.yaml", "poetry.lock", "uv.lock", "gemfile.lock"}
             totals: dict[str, dict[str, int]] = {}

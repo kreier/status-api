@@ -708,6 +708,7 @@
 
     const LANG_COLORS = {
       Python: '#3572A5',
+      'Jupyter Notebook': '#DA5B0B',
       JavaScript: '#f1e05a',
       TypeScript: '#3178c6',
       HTML: '#e34c26',
@@ -715,18 +716,34 @@
       SCSS: '#c6538c',
       C: '#8b949e',
       'C++': '#f34b7d',
+      CUDA: '#3A4E3A',
       Arduino: '#00979d',
       Markdown: '#58a6ff',
       Shell: '#89e051',
+      PowerShell: '#012456',
+      Batch: '#C1F12E',
       YAML: '#cb171e',
       JSON: '#d29922',
       Ruby: '#cc342d',
+      PHP: '#4F5D95',
+      'C#': '#178600',
       Kotlin: '#a97bff',
       Swift: '#f05138',
       Java: '#b07219',
       Go: '#00add8',
       Rust: '#dea584',
+      Zig: '#ec915c',
+      Mojo: '#ff4c1f',
       Julia: '#a270ba',
+      Lua: '#000080',
+      R: '#198CE7',
+      SQL: '#e38c00',
+      Dart: '#00B4AB',
+      Makefile: '#427819',
+      Dockerfile: '#384d54',
+      Assembly: '#6E4C13',
+      Verilog: '#b2b7f8',
+      TeX: '#3D6117',
       Vue: '#41b883',
       Svelte: '#ff3e00',
     };
@@ -1041,8 +1058,8 @@
         return;
       }
 
-      const top = ranked.slice(0, 12);
-      const rest = ranked.slice(12);
+      const top = ranked.slice(0, 14);
+      const rest = ranked.slice(14);
       if (rest.length) {
         top.push({
           name: 'Other',
