@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T11:40:27Z",
+  "generated_at": "2026-12-23T14:36:03Z",
   "owner": "kreier",
   "summary": {
     "total_pages_repos": 195,
     "active_endpoints": 195,
     "missing_or_error": 0,
     "excluded_forks": 12,
-    "total_commits_reported": 9175,
-    "total_size_bytes_reported": 1955275528
+    "total_commits_reported": 9181,
+    "total_size_bytes_reported": 1956713392
   },
   "repositories": [
     {
@@ -18,7 +18,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 446,
+      "latency_ms": 161,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -76,7 +76,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 712,
+      "latency_ms": 347,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -120,7 +120,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 424,
+      "latency_ms": 284,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -171,7 +171,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 570,
+      "latency_ms": 342,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -215,7 +215,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 385,
+      "latency_ms": 160,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -266,7 +266,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 472,
+      "latency_ms": 409,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -310,7 +310,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 416,
+      "latency_ms": 351,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -368,7 +368,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 948,
+      "latency_ms": 413,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -412,7 +412,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 449,
+      "latency_ms": 337,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -448,7 +448,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 725,
+      "latency_ms": 160,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -506,7 +506,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 398,
+      "latency_ms": 331,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -564,7 +564,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 554,
+      "latency_ms": 409,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -608,7 +608,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 570,
+      "latency_ms": 344,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -666,7 +666,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 394,
+      "latency_ms": 333,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -724,7 +724,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 416,
+      "latency_ms": 335,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -775,7 +775,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 384,
+      "latency_ms": 149,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -833,7 +833,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 436,
+      "latency_ms": 210,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -877,7 +877,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 372,
+      "latency_ms": 300,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -928,7 +928,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 357,
+      "latency_ms": 285,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -979,7 +979,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 376,
+      "latency_ms": 117,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1023,7 +1023,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 382,
+      "latency_ms": 134,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1081,7 +1081,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 361,
+      "latency_ms": 317,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1139,7 +1139,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 369,
+      "latency_ms": 328,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1183,7 +1183,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 389,
+      "latency_ms": 317,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1227,7 +1227,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 412,
+      "latency_ms": 130,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1271,7 +1271,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 428,
+      "latency_ms": 290,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1329,7 +1329,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 367,
+      "latency_ms": 308,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1373,7 +1373,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 383,
+      "latency_ms": 127,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1424,7 +1424,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 472,
+      "latency_ms": 131,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1468,7 +1468,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 385,
+      "latency_ms": 112,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1526,7 +1526,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 415,
+      "latency_ms": 308,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1570,7 +1570,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 563,
+      "latency_ms": 275,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1614,7 +1614,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 353,
+      "latency_ms": 134,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1658,7 +1658,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 371,
+      "latency_ms": 130,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1702,7 +1702,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 395,
+      "latency_ms": 353,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1760,7 +1760,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 564,
+      "latency_ms": 137,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1804,7 +1804,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 362,
+      "latency_ms": 140,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1848,7 +1848,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 431,
+      "latency_ms": 293,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1892,7 +1892,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 365,
+      "latency_ms": 134,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1936,7 +1936,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 388,
+      "latency_ms": 111,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1980,7 +1980,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 366,
+      "latency_ms": 123,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2031,7 +2031,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 366,
+      "latency_ms": 138,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2075,7 +2075,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 382,
+      "latency_ms": 129,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2126,7 +2126,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 364,
+      "latency_ms": 701,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2170,7 +2170,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 518,
+      "latency_ms": 174,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2214,7 +2214,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 358,
+      "latency_ms": 661,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2265,7 +2265,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 361,
+      "latency_ms": 127,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2309,7 +2309,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 399,
+      "latency_ms": 156,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2353,7 +2353,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 402,
+      "latency_ms": 167,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2363,19 +2363,19 @@
         "branch": "main",
         "source_path": ".",
         "repo_url": "https://github.com/kreier/diary",
-        "run_id": 51319964015,
-        "run_url": "https://github.com/kreier/diary/actions/runs/51319964015",
+        "run_id": 51324345011,
+        "run_url": "https://github.com/kreier/diary/actions/runs/51324345011",
         "created_at": "2024-10-11T05:48:48Z",
-        "last_commit": "2026-12-23T11:22:53Z",
-        "last_built": "2026-12-23T11:23:20Z",
-        "commit_sha": "bca02a457dd1b0647d5b6ea567d0ec597ae1e923",
-        "commit_count": 6,
-        "version": null,
+        "last_commit": "2026-12-23T11:46:20Z",
+        "last_built": "2026-12-23T11:46:53Z",
+        "commit_sha": "70be7b092a75729dfd68117ec1e7eb1af72d934e",
+        "commit_count": 8,
+        "version": "v0.1.0",
         "languages": [],
         "stats": {
-          "total_size_bytes": 157127,
-          "file_count": 12,
-          "html_count": 5,
+          "total_size_bytes": 175951,
+          "file_count": 18,
+          "html_count": 8,
           "image_count": 0,
           "largest_file_bytes": 76559
         }
@@ -2389,7 +2389,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 401,
+      "latency_ms": 128,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2447,7 +2447,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 615,
+      "latency_ms": 108,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2505,7 +2505,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 458,
+      "latency_ms": 136,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2549,7 +2549,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 542,
+      "latency_ms": 336,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2607,7 +2607,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 411,
+      "latency_ms": 152,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2665,7 +2665,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 389,
+      "latency_ms": 163,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2709,7 +2709,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 581,
+      "latency_ms": 142,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2767,7 +2767,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 367,
+      "latency_ms": 293,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2825,7 +2825,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 362,
+      "latency_ms": 135,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2869,7 +2869,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 406,
+      "latency_ms": 316,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2927,7 +2927,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 525,
+      "latency_ms": 284,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2971,7 +2971,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 410,
+      "latency_ms": 118,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3022,7 +3022,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 347,
+      "latency_ms": 119,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3066,7 +3066,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 377,
+      "latency_ms": 295,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3110,7 +3110,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 374,
+      "latency_ms": 285,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3161,7 +3161,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 428,
+      "latency_ms": 311,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3219,7 +3219,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 373,
+      "latency_ms": 126,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3263,7 +3263,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 426,
+      "latency_ms": 329,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3307,7 +3307,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 365,
+      "latency_ms": 320,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3365,7 +3365,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 503,
+      "latency_ms": 214,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3423,7 +3423,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 362,
+      "latency_ms": 279,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3481,7 +3481,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 349,
+      "latency_ms": 356,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3539,7 +3539,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 384,
+      "latency_ms": 314,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3583,7 +3583,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 380,
+      "latency_ms": 121,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3627,7 +3627,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 344,
+      "latency_ms": 123,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3678,7 +3678,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 396,
+      "latency_ms": 289,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3736,31 +3736,53 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 384,
+      "latency_ms": 132,
       "error": null,
       "data": {
         "schema_version": 1,
         "project": "home-hviovn",
         "status": "ok",
-        "build_type": "jekyll",
+        "build_type": "vitepress",
         "branch": "main",
-        "source_path": ".",
+        "source_path": "docs",
         "repo_url": "https://github.com/kreier/home-hviovn",
-        "run_id": 50747907045,
-        "run_url": "https://github.com/kreier/home-hviovn/actions/runs/50747907045",
+        "run_id": 51350044170,
+        "run_url": "https://github.com/kreier/home-hviovn/actions/runs/51350044170",
         "created_at": "2026-09-10T15:04:37Z",
-        "last_commit": "2026-12-21T07:02:57Z",
-        "last_built": "2026-12-21T23:30:47Z",
-        "commit_sha": "2605d164b64b0dfec0c6d06b0130cefc352414da",
-        "commit_count": 2,
+        "last_commit": "2026-12-23T13:59:02Z",
+        "last_built": "2026-12-23T13:59:27Z",
+        "commit_sha": "34db89900cf78bf47e40b6fac0c5a9bc4decb235",
+        "commit_count": 3,
         "version": null,
-        "languages": [],
+        "languages": [
+          {
+            "name": "Python",
+            "loc": 175,
+            "bytes": 7818,
+            "kb": 7.6,
+            "percent": 71.0
+          },
+          {
+            "name": "TypeScript",
+            "loc": 85,
+            "bytes": 2920,
+            "kb": 2.9,
+            "percent": 26.5
+          },
+          {
+            "name": "CSS",
+            "loc": 12,
+            "bytes": 277,
+            "kb": 0.3,
+            "percent": 2.5
+          }
+        ],
         "stats": {
-          "total_size_bytes": 80083,
-          "file_count": 4,
-          "html_count": 1,
+          "total_size_bytes": 1498985,
+          "file_count": 74,
+          "html_count": 18,
           "image_count": 0,
-          "largest_file_bytes": 76559
+          "largest_file_bytes": 120840
         }
       }
     },
@@ -3772,7 +3794,7 @@
       "source_branch_or_path": "gh-pages:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 369,
+      "latency_ms": 106,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3823,7 +3845,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 416,
+      "latency_ms": 284,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3874,7 +3896,7 @@
       "source_branch_or_path": "gh-pages:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 464,
+      "latency_ms": 504,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3925,7 +3947,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 487,
+      "latency_ms": 648,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3983,7 +4005,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 353,
+      "latency_ms": 279,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4041,7 +4063,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 411,
+      "latency_ms": 287,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4085,7 +4107,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 347,
+      "latency_ms": 291,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4143,7 +4165,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 555,
+      "latency_ms": 137,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4194,7 +4216,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 347,
+      "latency_ms": 113,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4238,7 +4260,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 381,
+      "latency_ms": 125,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4289,7 +4311,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 415,
+      "latency_ms": 112,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4333,7 +4355,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 400,
+      "latency_ms": 281,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4391,7 +4413,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 389,
+      "latency_ms": 142,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4449,7 +4471,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 362,
+      "latency_ms": 120,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4493,7 +4515,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 378,
+      "latency_ms": 126,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4544,7 +4566,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 463,
+      "latency_ms": 128,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4602,7 +4624,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 365,
+      "latency_ms": 134,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4646,7 +4668,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 426,
+      "latency_ms": 340,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4690,7 +4712,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 371,
+      "latency_ms": 111,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4748,7 +4770,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 354,
+      "latency_ms": 130,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4792,7 +4814,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 369,
+      "latency_ms": 109,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4836,7 +4858,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 485,
+      "latency_ms": 394,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4887,7 +4909,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 424,
+      "latency_ms": 310,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4931,7 +4953,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 363,
+      "latency_ms": 136,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4989,7 +5011,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 365,
+      "latency_ms": 133,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5033,7 +5055,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 386,
+      "latency_ms": 128,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5077,7 +5099,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 444,
+      "latency_ms": 146,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5121,7 +5143,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 491,
+      "latency_ms": 289,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5172,7 +5194,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 369,
+      "latency_ms": 113,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5230,7 +5252,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 437,
+      "latency_ms": 174,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5274,7 +5296,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 390,
+      "latency_ms": 134,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5332,7 +5354,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 356,
+      "latency_ms": 311,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5376,7 +5398,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 448,
+      "latency_ms": 182,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5420,7 +5442,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 390,
+      "latency_ms": 271,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5464,7 +5486,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 391,
+      "latency_ms": 280,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5522,7 +5544,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 413,
+      "latency_ms": 131,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5580,7 +5602,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 386,
+      "latency_ms": 271,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5624,7 +5646,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 400,
+      "latency_ms": 279,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5682,7 +5704,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 425,
+      "latency_ms": 299,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5740,7 +5762,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 364,
+      "latency_ms": 138,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5798,7 +5820,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 433,
+      "latency_ms": 161,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5808,39 +5830,39 @@
         "branch": "main",
         "source_path": "docs",
         "repo_url": "https://github.com/kreier/photo-gc",
-        "run_id": 51298238614,
-        "run_url": "https://github.com/kreier/photo-gc/actions/runs/51298238614",
+        "run_id": 51351726346,
+        "run_url": "https://github.com/kreier/photo-gc/actions/runs/51351726346",
         "created_at": "2026-12-10T07:25:47Z",
-        "last_commit": "2026-12-23T09:29:10Z",
-        "last_built": "2026-12-23T09:30:00Z",
-        "commit_sha": "37d1606742c8f256dc02164b8b1274fe9bf17c8bd3df743d9a5e6fda10be1971",
-        "commit_count": 18,
-        "version": "v0.7.0",
+        "last_commit": "2026-12-23T14:07:05Z",
+        "last_built": "2026-12-23T14:07:34Z",
+        "commit_sha": "3b1e084b2230756a8c53489c0be473385e2d76781090e24b6e2357d651b5659e",
+        "commit_count": 20,
+        "version": "v0.9.0",
         "languages": [
+          {
+            "name": "JavaScript",
+            "loc": 3988,
+            "bytes": 167086,
+            "kb": 163.2,
+            "percent": 49.6
+          },
           {
             "name": "Python",
             "loc": 3597,
             "bytes": 144309,
             "kb": 140.9,
-            "percent": 52.7
-          },
-          {
-            "name": "JavaScript",
-            "loc": 2350,
-            "bytes": 105398,
-            "kb": 102.9,
-            "percent": 38.5
+            "percent": 42.8
           },
           {
             "name": "CSS",
-            "loc": 745,
-            "bytes": 16854,
-            "kb": 16.5,
-            "percent": 6.2
+            "loc": 770,
+            "bytes": 17439,
+            "kb": 17.0,
+            "percent": 5.2
           }
         ],
         "stats": {
-          "total_size_bytes": 124608,
+          "total_size_bytes": 124904,
           "file_count": 21,
           "html_count": 10,
           "image_count": 0,
@@ -5856,7 +5878,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 471,
+      "latency_ms": 344,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5914,7 +5936,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 352,
+      "latency_ms": 143,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5958,7 +5980,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 543,
+      "latency_ms": 331,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6016,7 +6038,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 413,
+      "latency_ms": 360,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6060,7 +6082,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 377,
+      "latency_ms": 105,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6104,7 +6126,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 390,
+      "latency_ms": 307,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6162,7 +6184,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 434,
+      "latency_ms": 138,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6206,7 +6228,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 399,
+      "latency_ms": 298,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6264,7 +6286,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 389,
+      "latency_ms": 331,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6308,7 +6330,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 429,
+      "latency_ms": 375,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6359,7 +6381,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 400,
+      "latency_ms": 285,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6403,7 +6425,7 @@
       "source_branch_or_path": "v4:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 378,
+      "latency_ms": 234,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6461,7 +6483,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 457,
+      "latency_ms": 122,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6519,7 +6541,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 393,
+      "latency_ms": 288,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6563,7 +6585,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 377,
+      "latency_ms": 137,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6614,7 +6636,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 477,
+      "latency_ms": 117,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6672,7 +6694,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 385,
+      "latency_ms": 106,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6716,7 +6738,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 355,
+      "latency_ms": 285,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6774,7 +6796,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 408,
+      "latency_ms": 286,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6832,7 +6854,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 379,
+      "latency_ms": 295,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6883,7 +6905,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 416,
+      "latency_ms": 280,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6941,7 +6963,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 346,
+      "latency_ms": 274,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6999,7 +7021,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 372,
+      "latency_ms": 140,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7050,7 +7072,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 375,
+      "latency_ms": 287,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7094,7 +7116,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 373,
+      "latency_ms": 274,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7138,7 +7160,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 419,
+      "latency_ms": 359,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7196,7 +7218,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 449,
+      "latency_ms": 292,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7254,7 +7276,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 474,
+      "latency_ms": 128,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7298,7 +7320,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 391,
+      "latency_ms": 133,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7356,7 +7378,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 367,
+      "latency_ms": 108,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7400,7 +7422,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 407,
+      "latency_ms": 134,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7458,7 +7480,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 363,
+      "latency_ms": 416,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7516,7 +7538,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 407,
+      "latency_ms": 368,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7574,7 +7596,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 386,
+      "latency_ms": 288,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7625,7 +7647,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 391,
+      "latency_ms": 304,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7669,7 +7691,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 605,
+      "latency_ms": 141,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7720,7 +7742,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 380,
+      "latency_ms": 105,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7778,7 +7800,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 377,
+      "latency_ms": 342,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7788,13 +7810,13 @@
         "branch": "main",
         "source_path": "docs",
         "repo_url": "https://github.com/kreier/status-api",
-        "run_id": 51322602777,
-        "run_url": "https://github.com/kreier/status-api/actions/runs/51322602777",
+        "run_id": 51323251267,
+        "run_url": "https://github.com/kreier/status-api/actions/runs/51323251267",
         "created_at": "2026-12-21T03:08:33Z",
-        "last_commit": "2026-12-23T11:36:55Z",
-        "last_built": "2026-12-23T11:37:16Z",
-        "commit_sha": "a80ee76d2df7368f760cafe763450a6040d621a5eff8ecab161ba5ebe77c879e",
-        "commit_count": 42,
+        "last_commit": "2026-12-23T11:40:27Z",
+        "last_built": "2026-12-23T11:40:47Z",
+        "commit_sha": "93a4ea46451a06258b48993a82eeade0e278a1fb90e0fbc3c387348a32ff730f",
+        "commit_count": 43,
         "version": "v1.1.1",
         "languages": [
           {
@@ -7820,11 +7842,11 @@
           }
         ],
         "stats": {
-          "total_size_bytes": 393522,
+          "total_size_bytes": 393364,
           "file_count": 11,
           "html_count": 1,
           "image_count": 0,
-          "largest_file_bytes": 313707
+          "largest_file_bytes": 313549
         }
       }
     },
@@ -7836,7 +7858,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 391,
+      "latency_ms": 312,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7894,7 +7916,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 349,
+      "latency_ms": 134,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7945,7 +7967,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 501,
+      "latency_ms": 601,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8003,7 +8025,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 402,
+      "latency_ms": 134,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8047,7 +8069,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 368,
+      "latency_ms": 125,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8091,7 +8113,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 387,
+      "latency_ms": 290,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8149,7 +8171,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 393,
+      "latency_ms": 271,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8207,7 +8229,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 393,
+      "latency_ms": 289,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8265,7 +8287,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 438,
+      "latency_ms": 123,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8309,7 +8331,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 477,
+      "latency_ms": 138,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8353,7 +8375,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 532,
+      "latency_ms": 282,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8397,7 +8419,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 381,
+      "latency_ms": 328,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8455,7 +8477,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 415,
+      "latency_ms": 112,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8513,7 +8535,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 382,
+      "latency_ms": 152,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8571,7 +8593,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 365,
+      "latency_ms": 276,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8629,7 +8651,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 397,
+      "latency_ms": 284,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8687,7 +8709,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 419,
+      "latency_ms": 140,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8745,7 +8767,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 409,
+      "latency_ms": 122,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8803,7 +8825,7 @@
       "source_branch_or_path": "master:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 425,
+      "latency_ms": 312,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8847,7 +8869,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 385,
+      "latency_ms": 143,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8898,7 +8920,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 405,
+      "latency_ms": 123,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8956,7 +8978,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 425,
+      "latency_ms": 125,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9014,7 +9036,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 466,
+      "latency_ms": 129,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9058,7 +9080,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 391,
+      "latency_ms": 281,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9109,7 +9131,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 464,
+      "latency_ms": 122,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9153,7 +9175,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 391,
+      "latency_ms": 132,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9211,7 +9233,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 348,
+      "latency_ms": 115,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9269,7 +9291,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 402,
+      "latency_ms": 308,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9327,7 +9349,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 406,
+      "latency_ms": 130,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9385,7 +9407,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 356,
+      "latency_ms": 170,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9443,7 +9465,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 111,
+      "latency_ms": 148,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9487,7 +9509,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 357,
+      "latency_ms": 391,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9531,7 +9553,7 @@
       "source_branch_or_path": "gh-pages:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 373,
+      "latency_ms": 745,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9589,7 +9611,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 360,
+      "latency_ms": 113,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9633,7 +9655,7 @@
       "source_branch_or_path": "main:/docs",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 399,
+      "latency_ms": 300,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9691,7 +9713,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 346,
+      "latency_ms": 280,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9749,7 +9771,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 369,
+      "latency_ms": 138,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9793,7 +9815,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 383,
+      "latency_ms": 149,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9851,7 +9873,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 353,
+      "latency_ms": 282,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9902,7 +9924,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 383,
+      "latency_ms": 130,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9955,7 +9977,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 411,
+      "latency_ms": 128,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10006,7 +10028,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 352,
+      "latency_ms": 110,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10050,7 +10072,7 @@
       "source_branch_or_path": "jetpack32.7.6:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 911,
+      "latency_ms": 141,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10108,7 +10130,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 394,
+      "latency_ms": 131,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10166,7 +10188,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 439,
+      "latency_ms": 145,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10224,7 +10246,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 347,
+      "latency_ms": 115,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10282,7 +10304,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 892,
+      "latency_ms": 121,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10340,7 +10362,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 440,
+      "latency_ms": 142,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10398,7 +10420,7 @@
       "source_branch_or_path": "master:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 380,
+      "latency_ms": 135,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10456,7 +10478,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 394,
+      "latency_ms": 117,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10500,7 +10522,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 455,
+      "latency_ms": 130,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10544,7 +10566,7 @@
       "source_branch_or_path": "main:/",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 380,
+      "latency_ms": 161,
       "error": null,
       "data": {
         "schema_version": 1,
