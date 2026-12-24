@@ -1,5 +1,8 @@
 # status-api
 
+![GitHub License](https://img.shields.io/github/license/kreier/status-api)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/status-api)
+
 Utilities, inventory data, and schema documentation for exposing static JSON status endpoints (`/api/v1/status.json`) across `kreier.github.io` GitHub Pages repositories.
 
 ## Repository Structure
