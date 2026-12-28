@@ -7,4 +7,5 @@ pages_enabled,210
 pages_workflow_mode,210
 pages_legacy_mode,0
 pages_multiple_workflows,1
+pages_archived,1
 total_public_commits,73668

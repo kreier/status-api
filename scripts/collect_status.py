@@ -49,6 +49,7 @@ def load_excluded_forks() -> set[str]:
 
 def fetch_repo_status(row: dict[str, str]) -> dict:
     repo = row["repo"]
+    archived = row.get("archived", "").strip().lower() == "true"
     if repo in UPSTREAM_OVERRIDES:
         ov = UPSTREAM_OVERRIDES[repo]
         site_url = ov["site_url"]
@@ -60,6 +61,7 @@ def fetch_repo_status(row: dict[str, str]) -> dict:
             "status_url": rel_url or f"https://github.com/{upstream_repo}/releases",
             "csv_build_type": row.get("build_type", ""),
             "source_branch_or_path": row.get("source_branch_or_path", ""),
+            "archived": archived,
             "http_status": None,
             "ok": False,
             "upstream_only": True,
@@ -83,6 +85,7 @@ def fetch_repo_status(row: dict[str, str]) -> dict:
         "status_url": status_url,
         "csv_build_type": row.get("build_type", ""),
         "source_branch_or_path": row.get("source_branch_or_path", ""),
+        "archived": archived,
         "http_status": None,
         "ok": False,
         "latency_ms": None,
@@ -101,6 +104,8 @@ def fetch_repo_status(row: dict[str, str]) -> dict:
             entry["latency_ms"] = round((time.monotonic() - start) * 1000)
             parsed = json.loads(body)
             entry["data"] = parsed
+            if isinstance(parsed, dict) and parsed.get("archived") is True:
+                entry["archived"] = True
             entry["ok"] = True
     except urllib.error.HTTPError as exc:
         entry["http_status"] = exc.code
@@ -136,6 +141,7 @@ def main() -> None:
     excluded_results = [r for r in results if r["repo"] in excluded_names]
 
     ok_items = [r for r in main_results if r["ok"] and isinstance(r["data"], dict)]
+    archived_items = [r for r in main_results if r.get("archived")]
     total_size_bytes = sum(
         (r["data"].get("stats") or {}).get("total_size_bytes", 0)
         for r in ok_items
@@ -149,6 +155,7 @@ def main() -> None:
             "total_pages_repos": len(main_results),
             "active_endpoints": len(ok_items),
             "missing_or_error": len(main_results) - len(ok_items),
+            "archived_repos": len(archived_items),
             "excluded_forks": len(excluded_results),
             "total_commits_reported": total_commits,
             "total_size_bytes_reported": total_size_bytes,

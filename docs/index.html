@@ -22,6 +22,8 @@
       --err-fg: #f85149;
       --tag-bg: rgba(88, 166, 255, 0.12);
       --tag-fg: #79c0ff;
+      --archived-bg: rgba(210, 153, 34, 0.16);
+      --archived-fg: #e3b341;
     }
 
     [data-theme="light"] {
@@ -41,6 +43,8 @@
       --err-fg: #cf222e;
       --tag-bg: rgba(9, 105, 218, 0.1);
       --tag-fg: #0969da;
+      --archived-bg: rgba(154, 103, 0, 0.12);
+      --archived-fg: #9a6700;
     }
 
     .theme-toggle {
@@ -401,6 +405,7 @@
     .badge-ok { background: var(--ok-bg); color: var(--ok-fg); }
     .badge-err { background: var(--err-bg); color: var(--err-fg); }
     .badge-tag { background: var(--tag-bg); color: var(--tag-fg); }
+    .badge-archived { background: var(--archived-bg); color: var(--archived-fg); margin-left: 5px; }
 
     .muted { color: var(--muted); }
     .num { text-align: right; font-variant-numeric: tabular-nums; }
@@ -533,6 +538,8 @@
         <option value="all">All statuses</option>
         <option value="ok">Active (200 OK)</option>
         <option value="error">Missing / Error</option>
+        <option value="archived">Archived</option>
+        <option value="non-archived">Non-archived</option>
       </select>
       <select id="build-filter">
         <option value="all">All build types</option>
@@ -829,8 +836,11 @@
       const buildFilter = document.getElementById('build-filter').value;
       return list.filter(item => {
         if (q && !item.repo.toLowerCase().includes(q)) return false;
+        const isArchived = Boolean(item.archived || (item.data && item.data.archived));
         if (statusFilter === 'ok' && !item.ok) return false;
         if (statusFilter === 'error' && item.ok) return false;
+        if (statusFilter === 'archived' && !isArchived) return false;
+        if (statusFilter === 'non-archived' && isArchived) return false;
         const bt = (item.data && item.data.build_type) || '';
         if (buildFilter !== 'all' && bt !== buildFilter) return false;
         return true;
@@ -884,11 +894,13 @@
           ? `<button class="btn-json" data-expand="${escapeHtml(expandKey)}">${state.expanded.has(expandKey) ? 'Hide' : 'JSON'}</button> `
           : '';
         const rawLabel = item.upstream_only ? 'Releases' : 'Raw';
+        const isArchived = Boolean(item.archived || d.archived);
+        const archivedBadge = isArchived ? ` <span class="badge badge-archived">archived</span>` : '';
 
         rows.push(`
           <tr>
             <td>
-              <a href="${escapeHtml(item.site_url)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>
+              <a href="${escapeHtml(item.site_url)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>${archivedBadge}
               <span class="muted">&middot;</span>
               <a href="${escapeHtml(repoUrl)}" target="_blank" rel="noopener" class="muted">repo</a>
             </td>
@@ -976,10 +988,12 @@
         const jsonBtn = item.ok
           ? `<button class="btn-json" data-expand="${escapeHtml(expandKey)}">${state.expanded.has(expandKey) ? 'Hide' : 'JSON'}</button> `
           : '';
+        const isArchived = Boolean(item.archived || d.archived);
+        const archivedBadge = isArchived ? ` <span class="badge badge-archived">archived</span>` : '';
         rows.push(`
           <tr>
             <td>
-              <a href="${escapeHtml(item.site_url)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>
+              <a href="${escapeHtml(item.site_url)}" target="_blank" rel="noopener"><strong>${escapeHtml(item.repo)}</strong></a>${archivedBadge}
               <span class="muted">&middot;</span>
               <a href="${escapeHtml(repoUrl)}" target="_blank" rel="noopener" class="muted">repo</a>
             </td>

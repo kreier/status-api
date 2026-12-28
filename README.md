@@ -38,6 +38,7 @@ chmod +x scripts/find_pages_workflows.sh
 | `build_type` | GitHub Pages build mode (`workflow`, `legacy`, or `unknown`). |
 | `source_branch_or_path` | Configured branch and optional folder for `legacy` builds (e.g., `main:/docs`, `gh-pages:/`). Empty for `workflow` builds. |
 | `pages_workflows` | Semicolon-separated list of `.yml`/`.yaml` filenames referencing Pages deployment actions (`actions/deploy-pages`, `upload-pages-artifact`, `peaceiris/actions-gh-pages`, `github-pages-deploy-action`, or `gh-pages`), or `none`. |
+| `archived` | Whether the public GitHub repository is archived (`true` or `false`). |
 
 ## Static Status Endpoint Schema (`/api/v1/status.json`)
 
@@ -74,3 +75,20 @@ Each participating repository generates a lowercase `api/v1/status.json` file du
 | `commit_count` | integer | Total commit count (`fetch-depth: 0` required on checkout). |
 | `stats.total_size_bytes` | integer | Total size of the published site directory in bytes. |
 | `stats.file_count` | integer | Total number of files in the published site directory. |
+
+## Archived Repositories
+
+When a repository is archived on GitHub it becomes read-only, so GitHub Actions can no longer rebuild `/api/v1/status.json`. The existing GitHub Pages site and its last deployed `status.json` remain live.
+
+- `scripts/find_pages_workflows.py` records `archived` (`true`/`false`) per public repository in `data/pages_workflows.csv` and counts public Pages-enabled archived repositories in `data/statistics.csv` (`pages_archived`).
+- `scripts/collect_status.py` copies `archived` onto each entry in `docs/data/status_cache.json` (also honoring an optional `"archived": true` field inside a site's `status.json` if present) and reports `summary.archived_repos`.
+- `docs/index.html` displays an `archived` badge in the Overview, Build Details, and External Forks tables and adds `Archived` / `Non-archived` status filter options.
+
+See [ADR 0007: Support for Archived Repositories](docs/adr/0007-archived-repositories.md) for the full design and archiving checklist.
+
+### Checklist Before Archiving a Repository
+
+1. Tag and publish any final release on the repository.
+2. Trigger/wait for a final GitHub Pages build so `/api/v1/status.json` captures the final `version` and metadata.
+3. Archive the repository on GitHub (Settings → Archive this repository, or `gh repo archive kreier/<repo>`).
+4. Refresh `data/pages_workflows.csv` (`python3 scripts/find_pages_workflows.py`) and `docs/data/status_cache.json` (`python3 scripts/collect_status.py`).
