@@ -39,6 +39,8 @@ chmod +x scripts/find_pages_workflows.sh
 | `source_branch_or_path` | Configured branch and optional folder for `legacy` builds (e.g., `main:/docs`, `gh-pages:/`). Empty for `workflow` builds. |
 | `pages_workflows` | Semicolon-separated list of `.yml`/`.yaml` filenames referencing Pages deployment actions (`actions/deploy-pages`, `upload-pages-artifact`, `peaceiris/actions-gh-pages`, `github-pages-deploy-action`, or `gh-pages`), or `none`. |
 | `archived` | Whether the public GitHub repository is archived (`true` or `false`). |
+| `fork` | Whether the public GitHub repository is a fork (`true` or `false`). |
+| `license` | SPDX license identifier from the GitHub API (e.g., `MIT`, `Apache-2.0`), or empty if none. |
 
 ## Static Status Endpoint Schema (`/api/v1/status.json`)
 
@@ -85,6 +87,17 @@ When a repository is archived on GitHub it becomes read-only, so GitHub Actions 
 - `docs/index.html` displays an `archived` badge in the Overview, Build Details, and External Forks tables and adds `Archived` / `Non-archived` status filter options.
 
 See [ADR 0007: Support for Archived Repositories](docs/adr/0007-archived-repositories.md) for the full design and archiving checklist.
+
+## Dashboard Diagrams
+
+The dashboard (`docs/index.html`) includes a **Diagrams** tab with interactive SVG donut charts (filtered by the search, status, and build controls) showing:
+
+- **Releases / Versions** (`No release`, `< 1 (0.x)`, `1.x`, `2.x`, `3.x+`, `Year / date tag`, `Other tag`)
+- **Licenses** (SPDX IDs sourced from the GitHub REST API via `data/pages_workflows.csv`)
+- **Commits** (`1–5`, `6–10`, `11–25`, `26–50`, `51–100`, `101+`)
+- **Forked Status** (`Original`, `Active fork (main list)`, `External fork (excluded)`)
+
+None of these require updating individual repositories or un-archiving archived ones. See [ADR 0008](docs/adr/0008-metadata-enrichment-and-diagrams.md).
 
 ### Checklist Before Archiving a Repository
 

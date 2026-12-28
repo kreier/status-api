@@ -50,6 +50,8 @@ def load_excluded_forks() -> set[str]:
 def fetch_repo_status(row: dict[str, str]) -> dict:
     repo = row["repo"]
     archived = row.get("archived", "").strip().lower() == "true"
+    is_fork = row.get("fork", "").strip().lower() == "true"
+    license_id = row.get("license", "").strip() or None
     if repo in UPSTREAM_OVERRIDES:
         ov = UPSTREAM_OVERRIDES[repo]
         site_url = ov["site_url"]
@@ -62,6 +64,8 @@ def fetch_repo_status(row: dict[str, str]) -> dict:
             "csv_build_type": row.get("build_type", ""),
             "source_branch_or_path": row.get("source_branch_or_path", ""),
             "archived": archived,
+            "fork": is_fork,
+            "license": license_id,
             "http_status": None,
             "ok": False,
             "upstream_only": True,
@@ -86,6 +90,8 @@ def fetch_repo_status(row: dict[str, str]) -> dict:
         "csv_build_type": row.get("build_type", ""),
         "source_branch_or_path": row.get("source_branch_or_path", ""),
         "archived": archived,
+        "fork": is_fork,
+        "license": license_id,
         "http_status": None,
         "ok": False,
         "latency_ms": None,

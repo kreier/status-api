@@ -474,6 +474,30 @@
 
     .panel { display: none; }
     .panel.active { display: block; }
+
+    .diagrams-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(520px, 1fr));
+      gap: 18px;
+    }
+
+    .diagrams-grid .lang-chart-card {
+      margin-top: 0;
+    }
+
+    .diagrams-grid .donut-wrap {
+      flex: 0 0 200px;
+    }
+
+    .diagrams-grid .lang-legend {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (max-width: 640px) {
+      .diagrams-grid {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
@@ -527,6 +551,7 @@
     <nav class="tabs" role="tablist" aria-label="Dashboard categories">
       <button class="tab-btn active" data-tab="overview">Overview <span class="tab-count" id="tab-count-overview">0</span></button>
       <button class="tab-btn" data-tab="languages">Languages <span class="tab-count" id="tab-count-languages">0</span></button>
+      <button class="tab-btn" data-tab="diagrams">Diagrams <span class="tab-count" id="tab-count-diagrams">4</span></button>
       <button class="tab-btn" data-tab="details">Build Details <span class="tab-count" id="tab-count-details">0</span></button>
       <button class="tab-btn" data-tab="forks">External Forks <span class="tab-count" id="tab-count-forks">0</span></button>
       <button class="tab-btn" data-tab="skipped">Skipped Forks <span class="tab-count" id="tab-count-skipped">0</span></button>
@@ -606,6 +631,48 @@
         <div class="lang-chart-body">
           <div class="donut-wrap" id="lang-donut"></div>
           <div class="lang-legend" id="lang-legend"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-diagrams">
+      <p class="subtitle" style="margin: 0 0 14px;">Distribution of releases, licenses, commit counts, and forked status across the filtered repositories. Licenses and fork status are sourced from the GitHub REST API (no un-archiving required).</p>
+      <div class="diagrams-grid">
+        <div class="lang-chart-card">
+          <div class="lang-chart-head">
+            <h2>Releases / Versions <span class="muted" id="diag-releases-sub" style="font-weight:400; font-size:0.86rem;"></span></h2>
+          </div>
+          <div class="lang-chart-body">
+            <div class="donut-wrap" id="diag-releases-donut"></div>
+            <div class="lang-legend" id="diag-releases-legend"></div>
+          </div>
+        </div>
+        <div class="lang-chart-card">
+          <div class="lang-chart-head">
+            <h2>Licenses <span class="muted" id="diag-licenses-sub" style="font-weight:400; font-size:0.86rem;"></span></h2>
+          </div>
+          <div class="lang-chart-body">
+            <div class="donut-wrap" id="diag-licenses-donut"></div>
+            <div class="lang-legend" id="diag-licenses-legend"></div>
+          </div>
+        </div>
+        <div class="lang-chart-card">
+          <div class="lang-chart-head">
+            <h2>Commits <span class="muted" id="diag-commits-sub" style="font-weight:400; font-size:0.86rem;"></span></h2>
+          </div>
+          <div class="lang-chart-body">
+            <div class="donut-wrap" id="diag-commits-donut"></div>
+            <div class="lang-legend" id="diag-commits-legend"></div>
+          </div>
+        </div>
+        <div class="lang-chart-card">
+          <div class="lang-chart-head">
+            <h2>Forked Status <span class="muted" id="diag-forks-sub" style="font-weight:400; font-size:0.86rem;"></span></h2>
+          </div>
+          <div class="lang-chart-body">
+            <div class="donut-wrap" id="diag-forks-donut"></div>
+            <div class="lang-legend" id="diag-forks-legend"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -1140,6 +1207,162 @@
       });
     }
 
+    function renderGenericDonut(donutId, legendId, subId, entries, subText, centerLabel, centerSub, size = 190) {
+      const donut = document.getElementById(donutId);
+      const legend = document.getElementById(legendId);
+      const subtitle = document.getElementById(subId);
+      const grand = entries.reduce((acc, e) => acc + e.value, 0);
+      if (!grand) {
+        subtitle.textContent = '';
+        donut.innerHTML = '<span class="muted">No matching data.</span>';
+        legend.innerHTML = '';
+        return;
+      }
+      subtitle.textContent = subText;
+      const r = Math.round(size * 0.355);
+      const stroke = Math.round(size * 0.155);
+      const cx = size / 2;
+      const cy = size / 2;
+      const circ = 2 * Math.PI * r;
+      let offset = 0;
+      const slices = entries.map(e => {
+        const frac = e.value / grand;
+        const dash = frac * circ;
+        const slice = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="transparent" stroke="${e.color}" stroke-width="${stroke}" stroke-dasharray="${dash} ${circ - dash}" stroke-dashoffset="${-offset}"><title>${escapeHtml(e.label)}: ${e.value} (${(frac * 100).toFixed(1)}%)</title></circle>`;
+        offset += dash;
+        return slice;
+      });
+      donut.innerHTML = `
+        <svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" aria-label="Distribution donut chart">
+          <g transform="rotate(-90 ${cx} ${cy})">${slices.join('')}</g>
+          <text x="${cx}" y="${cy - 3}" text-anchor="middle" fill="var(--text)" font-size="18" font-weight="600">${escapeHtml(centerLabel)}</text>
+          <text x="${cx}" y="${cy + 14}" text-anchor="middle" fill="var(--muted)" font-size="11">${escapeHtml(centerSub)}</text>
+        </svg>
+      `;
+      legend.innerHTML = entries.map(e => {
+        const pct = (e.value / grand) * 100;
+        return `
+          <div class="legend-item">
+            <span class="legend-dot" style="background:${e.color};"></span>
+            <div class="legend-text">
+              <div><strong>${escapeHtml(e.label)}</strong> <span class="muted">${pct.toFixed(1)}%</span></div>
+              <div class="legend-vals">${e.value.toLocaleString()} repos</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderDiagrams(filteredMain, filteredForks) {
+      const palette = ['#58a6ff', '#3fb950', '#d29922', '#f78166', '#a371f7', '#39c5cf', '#8b949e', '#ec6cb9'];
+
+      // 1. Releases / Versions
+      const relOrder = [
+        ['No release', '#6e7681'],
+        ['< 1 (0.x)', '#d29922'],
+        ['1.x', '#3fb950'],
+        ['2.x', '#58a6ff'],
+        ['3.x+', '#a371f7'],
+        ['Year / date tag', '#39c5cf'],
+        ['Other tag', '#f78166'],
+      ];
+      const relCounts = new Map(relOrder.map(([k]) => [k, 0]));
+      let withRelease = 0;
+      for (const item of filteredMain) {
+        const v = (item.data && item.data.version) || '';
+        if (!v) {
+          relCounts.set('No release', relCounts.get('No release') + 1);
+          continue;
+        }
+        withRelease++;
+        const m = String(v).match(/^v?(\d+)(?:\.(\d+))?/);
+        if (!m) relCounts.set('Other tag', relCounts.get('Other tag') + 1);
+        else {
+          const maj = Number(m[1]);
+          if (maj === 0) relCounts.set('< 1 (0.x)', relCounts.get('< 1 (0.x)') + 1);
+          else if (maj === 1) relCounts.set('1.x', relCounts.get('1.x') + 1);
+          else if (maj === 2) relCounts.set('2.x', relCounts.get('2.x') + 1);
+          else if (maj >= 1900) relCounts.set('Year / date tag', relCounts.get('Year / date tag') + 1);
+          else relCounts.set('3.x+', relCounts.get('3.x+') + 1);
+        }
+      }
+      const relEntries = relOrder
+        .map(([label, color]) => ({ label, value: relCounts.get(label), color }))
+        .filter(e => e.value > 0);
+      renderGenericDonut(
+        'diag-releases-donut', 'diag-releases-legend', 'diag-releases-sub',
+        relEntries, `(${withRelease} with release / ${filteredMain.length})`,
+        String(withRelease), 'released'
+      );
+
+      // 2. Licenses
+      const licTotals = new Map();
+      for (const item of filteredMain) {
+        const lic = item.license || 'None';
+        licTotals.set(lic, (licTotals.get(lic) || 0) + 1);
+      }
+      const licEntries = [...licTotals.entries()]
+        .sort((a, b) => b[1] - a[1])
+        .map(([label, value], i) => ({
+          label,
+          value,
+          color: label === 'None' ? '#6e7681' : palette[i % palette.length],
+        }));
+      const licensed = filteredMain.filter(i => Boolean(i.license)).length;
+      renderGenericDonut(
+        'diag-licenses-donut', 'diag-licenses-legend', 'diag-licenses-sub',
+        licEntries, `(${licensed} licensed / ${filteredMain.length})`,
+        String(licEntries.length), 'types'
+      );
+
+      // 3. Commits
+      const comOrder = [
+        ['1–5', '#8b949e'],
+        ['6–10', '#58a6ff'],
+        ['11–25', '#3fb950'],
+        ['26–50', '#d29922'],
+        ['51–100', '#f78166'],
+        ['101+', '#a371f7'],
+      ];
+      const comCounts = new Map(comOrder.map(([k]) => [k, 0]));
+      let totalCommits = 0;
+      for (const item of filteredMain) {
+        const c = (item.data && Number(item.data.commit_count)) || 0;
+        totalCommits += c;
+        if (c <= 5) comCounts.set('1–5', comCounts.get('1–5') + 1);
+        else if (c <= 10) comCounts.set('6–10', comCounts.get('6–10') + 1);
+        else if (c <= 25) comCounts.set('11–25', comCounts.get('11–25') + 1);
+        else if (c <= 50) comCounts.set('26–50', comCounts.get('26–50') + 1);
+        else if (c <= 100) comCounts.set('51–100', comCounts.get('51–100') + 1);
+        else comCounts.set('101+', comCounts.get('101+') + 1);
+      }
+      const comEntries = comOrder
+        .map(([label, color]) => ({ label, value: comCounts.get(label), color }))
+        .filter(e => e.value > 0);
+      renderGenericDonut(
+        'diag-commits-donut', 'diag-commits-legend', 'diag-commits-sub',
+        comEntries, `(${totalCommits.toLocaleString()} total commits)`,
+        totalCommits >= 1000 ? `${(totalCommits / 1000).toFixed(1)}k` : String(totalCommits),
+        'commits'
+      );
+
+      // 4. Forked status (main original vs active fork vs excluded external fork)
+      const mainOriginal = filteredMain.filter(i => !i.fork).length;
+      const mainActiveFork = filteredMain.filter(i => Boolean(i.fork)).length;
+      const extFork = filteredForks.length;
+      const forkEntries = [
+        { label: 'Original', value: mainOriginal, color: '#3fb950' },
+        { label: 'Active fork (main list)', value: mainActiveFork, color: '#58a6ff' },
+        { label: 'External fork (excluded)', value: extFork, color: '#d29922' },
+      ].filter(e => e.value > 0);
+      const totalAll = mainOriginal + mainActiveFork + extFork;
+      renderGenericDonut(
+        'diag-forks-donut', 'diag-forks-legend', 'diag-forks-sub',
+        forkEntries, `(${mainActiveFork + extFork} forked / ${totalAll} Pages repos)`,
+        String(mainActiveFork + extFork), 'forked'
+      );
+    }
+
     function render() {
       updateSortHeaders();
       const statusSel = document.getElementById('status-filter');
@@ -1160,6 +1383,9 @@
         renderLanguageChart(filteredMain);
         const withLang = filteredMain.filter(i => i.data && Array.isArray(i.data.languages) && i.data.languages.length).length;
         countText = `Showing ${filteredMain.length} repositories (${withLang} with language stats)`;
+      } else if (state.activeTab === 'diagrams') {
+        renderDiagrams(filteredMain, filteredForks);
+        countText = `Showing ${filteredMain.length} main + ${filteredForks.length} external fork repositories`;
       } else if (state.activeTab === 'details') {
         renderDetails(sortList(filteredMain, state.sorts.details, getRepoSortValue));
         countText = `Showing ${filteredMain.length} of ${state.items.length} repositories`;

@@ -78,6 +78,7 @@ def main() -> None:
         "pages_legacy_mode": 0,
         "pages_multiple_workflows": 0,
         "pages_archived": 0,
+        "pages_forks": 0,
         "total_public_commits": 0,
     }
 
@@ -85,7 +86,8 @@ def main() -> None:
         writer = csv.writer(f)
         writer.writerow([
             "repo", "created_at", "commits", "has_pages",
-            "build_type", "source_branch_or_path", "pages_workflows", "archived"
+            "build_type", "source_branch_or_path", "pages_workflows",
+            "archived", "fork", "license"
         ])
 
         for i, r in enumerate(repos, start=1):
@@ -102,6 +104,9 @@ def main() -> None:
             created_at = r.get("created_at", "")
             has_pages = bool(r.get("has_pages", False))
             archived = bool(r.get("archived", False))
+            is_fork = bool(r.get("fork", False))
+            lic_obj = r.get("license") or {}
+            license_id = lic_obj.get("spdx_id") or ""
             default_branch = r.get("default_branch") or "main"
 
             print(f"[{i}/{total}] Currently examining {repo}...", flush=True)
@@ -117,6 +122,8 @@ def main() -> None:
                 stats["pages_enabled"] += 1
                 if archived:
                     stats["pages_archived"] += 1
+                if is_fork:
+                    stats["pages_forks"] += 1
                 pages_raw = gh_api(f"repos/{OWNER}/{repo}/pages")
                 if pages_raw:
                     try:
@@ -161,6 +168,8 @@ def main() -> None:
                 source_info,
                 ";".join(matched_wfs) if matched_wfs else "none",
                 str(archived).lower(),
+                str(is_fork).lower(),
+                license_id,
             ])
 
     with STATS_CSV.open("w", newline="", encoding="utf-8") as f:
