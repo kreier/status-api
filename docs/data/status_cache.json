@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T10:31:20Z",
+  "generated_at": "2026-12-31T07:22:30Z",
   "owner": "kreier",
   "summary": {
-    "total_pages_repos": 200,
-    "active_endpoints": 199,
-    "missing_or_error": 1,
+    "total_pages_repos": 202,
+    "active_endpoints": 202,
+    "missing_or_error": 0,
     "archived_repos": 6,
     "excluded_forks": 12,
-    "total_commits_reported": 9462,
-    "total_size_bytes_reported": 1988911955
+    "total_commits_reported": 9513,
+    "total_size_bytes_reported": 1991211596
   },
   "repositories": [
     {
@@ -22,7 +22,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1869,
+      "latency_ms": 439,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -83,7 +83,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 727,
+      "latency_ms": 403,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -130,7 +130,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 743,
+      "latency_ms": 416,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -184,7 +184,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 880,
+      "latency_ms": 495,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -231,7 +231,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 974,
+      "latency_ms": 494,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -285,7 +285,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 835,
+      "latency_ms": 471,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -332,7 +332,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 880,
+      "latency_ms": 530,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -393,7 +393,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 861,
+      "latency_ms": 533,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -440,7 +440,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 825,
+      "latency_ms": 419,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -479,7 +479,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 764,
+      "latency_ms": 401,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -540,7 +540,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 855,
+      "latency_ms": 617,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -601,7 +601,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 835,
+      "latency_ms": 425,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -648,7 +648,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 855,
+      "latency_ms": 646,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -709,7 +709,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 852,
+      "latency_ms": 417,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -770,7 +770,7 @@
       "license": "GPL-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 835,
+      "latency_ms": 535,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -824,7 +824,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1866,
+      "latency_ms": 509,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -885,7 +885,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 525,
+      "latency_ms": 407,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -932,7 +932,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 644,
+      "latency_ms": 444,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -986,7 +986,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 581,
+      "latency_ms": 405,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1040,7 +1040,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 521,
+      "latency_ms": 403,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1087,7 +1087,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 663,
+      "latency_ms": 451,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1148,7 +1148,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 499,
+      "latency_ms": 412,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1209,7 +1209,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 510,
+      "latency_ms": 437,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1256,7 +1256,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 634,
+      "latency_ms": 420,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1303,7 +1303,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 490,
+      "latency_ms": 382,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1350,7 +1350,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1187,
+      "latency_ms": 375,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1360,28 +1360,28 @@
         "branch": "main",
         "source_path": ".",
         "repo_url": "https://github.com/kreier/bilder",
-        "run_id": 52144858375,
-        "run_url": "https://github.com/kreier/bilder/actions/runs/52144858375",
+        "run_id": 52409325295,
+        "run_url": "https://github.com/kreier/bilder/actions/runs/52409325295",
         "created_at": "2024-10-11T05:55:25Z",
-        "last_commit": "2026-12-27T17:26:03Z",
-        "last_built": "2026-12-27T17:26:28Z",
-        "commit_sha": "6c85f7932822c9ca9153392f1f1c3f6a96c0b715",
-        "commit_count": 74,
-        "version": "v1.0.0",
+        "last_commit": "2026-12-28T23:33:49Z",
+        "last_built": "2026-12-28T23:34:34Z",
+        "commit_sha": "424a61935e333d7ddf9dfe2db234e0c34d1a761b",
+        "commit_count": 76,
+        "version": "v1.0.1",
         "languages": [
           {
             "name": "TypeScript",
             "loc": 23023,
             "bytes": 1027286,
             "kb": 1003.2,
-            "percent": 53.4
+            "percent": 52.6
           },
           {
             "name": "Python",
-            "loc": 22142,
-            "bytes": 877675,
-            "kb": 857.1,
-            "percent": 45.6
+            "loc": 22853,
+            "bytes": 906241,
+            "kb": 885.0,
+            "percent": 46.4
           },
           {
             "name": "CSS",
@@ -1411,7 +1411,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 580,
+      "latency_ms": 390,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1458,7 +1458,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 606,
+      "latency_ms": 371,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1512,7 +1512,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 605,
+      "latency_ms": 376,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1559,7 +1559,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 775,
+      "latency_ms": 402,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1606,7 +1606,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 615,
+      "latency_ms": 518,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1667,7 +1667,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 454,
+      "latency_ms": 622,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1714,7 +1714,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 524,
+      "latency_ms": 463,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1761,7 +1761,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 404,
+      "latency_ms": 515,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1808,7 +1808,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 643,
+      "latency_ms": 450,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1855,7 +1855,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 521,
+      "latency_ms": 433,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1916,7 +1916,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 579,
+      "latency_ms": 424,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -1963,7 +1963,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1453,
+      "latency_ms": 430,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2017,7 +2017,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 636,
+      "latency_ms": 403,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2064,7 +2064,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 557,
+      "latency_ms": 463,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2111,7 +2111,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 507,
+      "latency_ms": 398,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2158,7 +2158,7 @@
       "license": "GPL-3.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 764,
+      "latency_ms": 414,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2212,7 +2212,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 746,
+      "latency_ms": 383,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2259,7 +2259,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 490,
+      "latency_ms": 478,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2320,7 +2320,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1072,
+      "latency_ms": 415,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2367,7 +2367,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 527,
+      "latency_ms": 517,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2414,7 +2414,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 626,
+      "latency_ms": 539,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2468,7 +2468,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 937,
+      "latency_ms": 538,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2515,7 +2515,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 493,
+      "latency_ms": 537,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2562,7 +2562,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 530,
+      "latency_ms": 381,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2609,7 +2609,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 509,
+      "latency_ms": 409,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2619,11 +2619,11 @@
         "branch": "main",
         "source_path": ".",
         "repo_url": "https://github.com/kreier/dictionary",
-        "run_id": 52190144641,
-        "run_url": "https://github.com/kreier/dictionary/actions/runs/52190144641",
+        "run_id": 52874988634,
+        "run_url": "https://github.com/kreier/dictionary/actions/runs/52874988634",
         "created_at": "2026-03-01T03:05:39Z",
         "last_commit": "2026-12-22T02:05:10Z",
-        "last_built": "2026-12-27T23:46:09Z",
+        "last_built": "2026-12-31T01:00:31Z",
         "commit_sha": "816fdaa00bae91cbf8106419a7b52bbdd416a63c",
         "commit_count": 186,
         "version": "v1.2",
@@ -2670,7 +2670,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 504,
+      "latency_ms": 534,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2731,7 +2731,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 769,
+      "latency_ms": 534,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2778,7 +2778,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 637,
+      "latency_ms": 520,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2839,7 +2839,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 644,
+      "latency_ms": 507,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2900,7 +2900,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1534,
+      "latency_ms": 497,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -2947,7 +2947,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 569,
+      "latency_ms": 489,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3008,7 +3008,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 576,
+      "latency_ms": 470,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3069,7 +3069,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1043,
+      "latency_ms": 466,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3116,7 +3116,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 573,
+      "latency_ms": 454,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3177,7 +3177,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 620,
+      "latency_ms": 419,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3224,7 +3224,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 573,
+      "latency_ms": 561,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3278,7 +3278,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 572,
+      "latency_ms": 486,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3325,7 +3325,7 @@
       "license": "BSD-2-Clause",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 557,
+      "latency_ms": 424,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3379,7 +3379,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1683,
+      "latency_ms": 414,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3433,7 +3433,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 655,
+      "latency_ms": 522,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3494,7 +3494,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 538,
+      "latency_ms": 408,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3541,7 +3541,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1744,
+      "latency_ms": 518,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3595,7 +3595,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 519,
+      "latency_ms": 414,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3656,7 +3656,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 541,
+      "latency_ms": 520,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3666,11 +3666,11 @@
         "branch": "main",
         "source_path": ".",
         "repo_url": "https://github.com/kreier/googletrans-test",
-        "run_id": 52240296222,
-        "run_url": "https://github.com/kreier/googletrans-test/actions/runs/52240296222",
+        "run_id": 52915135896,
+        "run_url": "https://github.com/kreier/googletrans-test/actions/runs/52915135896",
         "created_at": "2026-10-07T16:04:44Z",
         "last_commit": "2026-12-27T17:26:32Z",
-        "last_built": "2026-12-28T06:33:12Z",
+        "last_built": "2026-12-31T06:21:44Z",
         "commit_sha": "d8d63021e0b92cbb565a248a34eb805bfc071966",
         "commit_count": 39,
         "version": "v1.1.0",
@@ -3698,11 +3698,11 @@
           }
         ],
         "stats": {
-          "total_size_bytes": 1370097,
+          "total_size_bytes": 1383877,
           "file_count": 1,
           "html_count": 1,
           "image_count": 0,
-          "largest_file_bytes": 1370097
+          "largest_file_bytes": 1383877
         }
       }
     },
@@ -3717,7 +3717,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 449,
+      "latency_ms": 382,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3778,7 +3778,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 483,
+      "latency_ms": 520,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3839,7 +3839,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 440,
+      "latency_ms": 410,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3886,7 +3886,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 663,
+      "latency_ms": 517,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3933,7 +3933,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 452,
+      "latency_ms": 411,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -3987,7 +3987,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 453,
+      "latency_ms": 412,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4048,7 +4048,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 453,
+      "latency_ms": 528,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4109,7 +4109,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 540,
+      "latency_ms": 493,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4163,7 +4163,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 553,
+      "latency_ms": 510,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4217,7 +4217,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1112,
+      "latency_ms": 1017,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4271,7 +4271,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1622,
+      "latency_ms": 1212,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4332,7 +4332,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 487,
+      "latency_ms": 473,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4393,7 +4393,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 581,
+      "latency_ms": 515,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4440,7 +4440,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 546,
+      "latency_ms": 453,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4501,7 +4501,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 587,
+      "latency_ms": 632,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4555,7 +4555,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 461,
+      "latency_ms": 464,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4602,7 +4602,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 474,
+      "latency_ms": 420,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4656,7 +4656,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 607,
+      "latency_ms": 391,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4703,7 +4703,7 @@
       "license": "CC0-1.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 606,
+      "latency_ms": 414,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4764,7 +4764,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 634,
+      "latency_ms": 530,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4825,7 +4825,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 490,
+      "latency_ms": 352,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4872,7 +4872,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 514,
+      "latency_ms": 489,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4926,7 +4926,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 471,
+      "latency_ms": 560,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -4987,7 +4987,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 522,
+      "latency_ms": 482,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5034,7 +5034,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 547,
+      "latency_ms": 504,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5081,7 +5081,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 558,
+      "latency_ms": 460,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5142,7 +5142,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 552,
+      "latency_ms": 464,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5189,7 +5189,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 506,
+      "latency_ms": 499,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5236,7 +5236,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 593,
+      "latency_ms": 513,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5290,7 +5290,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 727,
+      "latency_ms": 627,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5351,7 +5351,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 729,
+      "latency_ms": 520,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5412,7 +5412,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 626,
+      "latency_ms": 392,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5459,7 +5459,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1578,
+      "latency_ms": 401,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5506,7 +5506,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 624,
+      "latency_ms": 850,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5553,7 +5553,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 580,
+      "latency_ms": 504,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5614,7 +5614,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 504,
+      "latency_ms": 378,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5675,7 +5675,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 898,
+      "latency_ms": 379,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5722,7 +5722,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 898,
+      "latency_ms": 539,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5783,7 +5783,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 748,
+      "latency_ms": 524,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5844,7 +5844,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 913,
+      "latency_ms": 486,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5891,7 +5891,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 983,
+      "latency_ms": 491,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5938,7 +5938,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 811,
+      "latency_ms": 525,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -5992,7 +5992,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1117,
+      "latency_ms": 1035,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6046,7 +6046,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 480,
+      "latency_ms": 523,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6107,7 +6107,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 479,
+      "latency_ms": 432,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6168,7 +6168,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 476,
+      "latency_ms": 471,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6215,7 +6215,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 548,
+      "latency_ms": 661,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6276,7 +6276,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 494,
+      "latency_ms": 462,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6337,7 +6337,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 634,
+      "latency_ms": 382,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6388,6 +6388,60 @@
       }
     },
     {
+      "repo": "photo-diff",
+      "site_url": "https://kreier.github.io/photo-diff/",
+      "status_url": "https://kreier.github.io/photo-diff/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "archived": false,
+      "fork": false,
+      "license": "MIT",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 396,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "photo-diff",
+        "status": "ok",
+        "build_type": "static",
+        "branch": "main",
+        "source_path": "site",
+        "repo_url": "https://github.com/kreier/photo-diff",
+        "run_id": 52909767091,
+        "run_url": "https://github.com/kreier/photo-diff/actions/runs/52909767091",
+        "created_at": "2026-12-28T03:40:55Z",
+        "last_commit": "2026-12-31T05:36:50Z",
+        "last_built": "2026-12-31T05:37:17Z",
+        "commit_sha": "3dd70f73d911ceea78e77b93a6ccaadf55c7851233c526a234b722e42770d4ad",
+        "commit_count": 7,
+        "version": "v1.0.0",
+        "languages": [
+          {
+            "name": "Python",
+            "loc": 565,
+            "bytes": 24283,
+            "kb": 23.7,
+            "percent": 62.2
+          },
+          {
+            "name": "HTML",
+            "loc": 415,
+            "bytes": 14771,
+            "kb": 14.4,
+            "percent": 37.8
+          }
+        ],
+        "stats": {
+          "total_size_bytes": 15846,
+          "file_count": 3,
+          "html_count": 2,
+          "image_count": 0,
+          "largest_file_bytes": 11919
+        }
+      }
+    },
+    {
       "repo": "photo-gc",
       "site_url": "https://kreier.github.io/photo-gc/",
       "status_url": "https://kreier.github.io/photo-gc/api/v1/status.json",
@@ -6398,7 +6452,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 676,
+      "latency_ms": 481,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6408,41 +6462,41 @@
         "branch": "main",
         "source_path": "docs",
         "repo_url": "https://github.com/kreier/photo-gc",
-        "run_id": 52198737359,
-        "run_url": "https://github.com/kreier/photo-gc/actions/runs/52198737359",
+        "run_id": 52808062819,
+        "run_url": "https://github.com/kreier/photo-gc/actions/runs/52808062819",
         "created_at": "2026-12-10T07:25:47Z",
-        "last_commit": "2026-12-28T00:58:05Z",
-        "last_built": "2026-12-28T00:58:38Z",
-        "commit_sha": "dac58d90b39874219f9e4cca206a48fa6c72af545a7d70811f977f79c3a36092",
-        "commit_count": 29,
-        "version": "v1.0.17",
+        "last_commit": "2026-12-30T17:59:26Z",
+        "last_built": "2026-12-30T17:59:53Z",
+        "commit_sha": "74177d6e84c863c5e3700f47045b58c047610a986a56b1ba3a7452095c66d8da",
+        "commit_count": 52,
+        "version": "v1.5.12",
         "languages": [
           {
             "name": "JavaScript",
-            "loc": 8207,
-            "bytes": 344546,
-            "kb": 336.5,
-            "percent": 59.0
+            "loc": 19535,
+            "bytes": 861985,
+            "kb": 841.8,
+            "percent": 76.7
           },
           {
             "name": "Python",
-            "loc": 4947,
-            "bytes": 201351,
-            "kb": 196.6,
-            "percent": 34.5
+            "loc": 5027,
+            "bytes": 204576,
+            "kb": 199.8,
+            "percent": 18.2
           },
           {
             "name": "CSS",
-            "loc": 1309,
-            "bytes": 28870,
-            "kb": 28.2,
-            "percent": 4.9
+            "loc": 2202,
+            "bytes": 48241,
+            "kb": 47.1,
+            "percent": 4.3
           }
         ],
         "stats": {
-          "total_size_bytes": 184523,
-          "file_count": 25,
-          "html_count": 12,
+          "total_size_bytes": 205375,
+          "file_count": 27,
+          "html_count": 13,
           "image_count": 0,
           "largest_file_bytes": 23654
         }
@@ -6459,7 +6513,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 517,
+      "latency_ms": 545,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6520,7 +6574,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 476,
+      "latency_ms": 477,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6567,7 +6621,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1764,
+      "latency_ms": 1086,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6628,7 +6682,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 475,
+      "latency_ms": 447,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6665,6 +6719,67 @@
       }
     },
     {
+      "repo": "pnt-env",
+      "site_url": "https://kreier.github.io/pnt-env/",
+      "status_url": "https://kreier.github.io/pnt-env/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "archived": false,
+      "fork": false,
+      "license": "Apache-2.0",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 447,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "pnt-env",
+        "status": "ok",
+        "build_type": "static",
+        "branch": "main",
+        "source_path": "public",
+        "repo_url": "https://github.com/kreier/pnt-env",
+        "run_id": 52920729445,
+        "run_url": "https://github.com/kreier/pnt-env/actions/runs/52920729445",
+        "created_at": "2026-12-30T03:21:50Z",
+        "last_commit": "2026-12-31T07:05:47Z",
+        "last_built": "2026-12-31T07:06:14Z",
+        "commit_sha": "9601c94c30278028e4dd3274b674f9f3cf7b35949c736980457677ba0ecf571f",
+        "commit_count": 4,
+        "version": null,
+        "languages": [
+          {
+            "name": "JavaScript",
+            "loc": 1096,
+            "bytes": 39438,
+            "kb": 38.5,
+            "percent": 68.7
+          },
+          {
+            "name": "CSS",
+            "loc": 472,
+            "bytes": 9590,
+            "kb": 9.4,
+            "percent": 16.7
+          },
+          {
+            "name": "HTML",
+            "loc": 174,
+            "bytes": 7695,
+            "kb": 7.5,
+            "percent": 13.4
+          }
+        ],
+        "stats": {
+          "total_size_bytes": 32905,
+          "file_count": 3,
+          "html_count": 1,
+          "image_count": 0,
+          "largest_file_bytes": 15620
+        }
+      }
+    },
+    {
       "repo": "pnt-thd",
       "site_url": "https://kreier.github.io/pnt-thd/",
       "status_url": "https://kreier.github.io/pnt-thd/api/v1/status.json",
@@ -6675,7 +6790,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 473,
+      "latency_ms": 475,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6722,7 +6837,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 473,
+      "latency_ms": 528,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6783,7 +6898,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 487,
+      "latency_ms": 527,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6830,7 +6945,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 449,
+      "latency_ms": 471,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6891,7 +7006,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 418,
+      "latency_ms": 435,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6952,7 +7067,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 561,
+      "latency_ms": 472,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -6999,7 +7114,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 539,
+      "latency_ms": 848,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7053,7 +7168,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 532,
+      "latency_ms": 436,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7100,7 +7215,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 525,
+      "latency_ms": 379,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7161,7 +7276,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 534,
+      "latency_ms": 508,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7222,7 +7337,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 533,
+      "latency_ms": 473,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7269,7 +7384,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 531,
+      "latency_ms": 370,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7323,7 +7438,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 606,
+      "latency_ms": 501,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7384,7 +7499,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 407,
+      "latency_ms": 438,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7431,7 +7546,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 491,
+      "latency_ms": 468,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7492,7 +7607,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 487,
+      "latency_ms": 427,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7553,7 +7668,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 460,
+      "latency_ms": 385,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7607,7 +7722,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 459,
+      "latency_ms": 387,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7668,7 +7783,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1533,
+      "latency_ms": 379,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7729,7 +7844,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 429,
+      "latency_ms": 457,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7783,7 +7898,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1581,
+      "latency_ms": 453,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7830,7 +7945,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 901,
+      "latency_ms": 657,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7877,7 +7992,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 895,
+      "latency_ms": 431,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7938,7 +8053,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 744,
+      "latency_ms": 487,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -7999,7 +8114,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 516,
+      "latency_ms": 559,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8046,7 +8161,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 663,
+      "latency_ms": 538,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8107,7 +8222,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 892,
+      "latency_ms": 507,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8154,7 +8269,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 891,
+      "latency_ms": 495,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8215,7 +8330,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1082,
+      "latency_ms": 492,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8276,7 +8391,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 507,
+      "latency_ms": 449,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8337,7 +8452,7 @@
       "license": "NOASSERTION",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 510,
+      "latency_ms": 478,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8391,7 +8506,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 509,
+      "latency_ms": 640,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8438,7 +8553,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 451,
+      "latency_ms": 622,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8492,7 +8607,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 522,
+      "latency_ms": 419,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8553,7 +8668,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 522,
+      "latency_ms": 381,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8563,13 +8678,13 @@
         "branch": "main",
         "source_path": "docs",
         "repo_url": "https://github.com/kreier/status-api",
-        "run_id": 52239202243,
-        "run_url": "https://github.com/kreier/status-api/actions/runs/52239202243",
+        "run_id": 52280162295,
+        "run_url": "https://github.com/kreier/status-api/actions/runs/52280162295",
         "created_at": "2026-12-21T03:08:33Z",
-        "last_commit": "2026-12-28T06:25:07Z",
-        "last_built": "2026-12-28T06:25:26Z",
-        "commit_sha": "725ce1de68fb628a1af9509228409fcc1e877a88cf66da9bd5f33c375d6e40fe",
-        "commit_count": 52,
+        "last_commit": "2026-12-28T10:55:17Z",
+        "last_built": "2026-12-28T10:55:41Z",
+        "commit_sha": "7648fa0ec6284153f3fcd3a0ce0ce1f5ba9508a80221ad4a0792975716fc042c",
+        "commit_count": 53,
         "version": "v1.1.2",
         "languages": [
           {
@@ -8595,11 +8710,11 @@
           }
         ],
         "stats": {
-          "total_size_bytes": 431529,
+          "total_size_bytes": 433575,
           "file_count": 13,
           "html_count": 1,
           "image_count": 0,
-          "largest_file_bytes": 335370
+          "largest_file_bytes": 337416
         }
       }
     },
@@ -8614,7 +8729,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 465,
+      "latency_ms": 401,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8675,7 +8790,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 486,
+      "latency_ms": 490,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8729,7 +8844,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1505,
+      "latency_ms": 988,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8790,7 +8905,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 571,
+      "latency_ms": 397,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8837,7 +8952,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 621,
+      "latency_ms": 439,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8884,7 +8999,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 722,
+      "latency_ms": 384,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -8945,7 +9060,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 708,
+      "latency_ms": 451,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9006,7 +9121,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 576,
+      "latency_ms": 393,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9067,7 +9182,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 576,
+      "latency_ms": 389,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9114,7 +9229,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 575,
+      "latency_ms": 458,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9161,7 +9276,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 574,
+      "latency_ms": 437,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9208,7 +9323,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 616,
+      "latency_ms": 479,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9269,7 +9384,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 616,
+      "latency_ms": 499,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9330,7 +9445,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 638,
+      "latency_ms": 472,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9391,7 +9506,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 615,
+      "latency_ms": 486,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9452,7 +9567,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 571,
+      "latency_ms": 409,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9513,7 +9628,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 711,
+      "latency_ms": 527,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9574,7 +9689,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 646,
+      "latency_ms": 383,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9635,7 +9750,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 806,
+      "latency_ms": 476,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9682,7 +9797,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 627,
+      "latency_ms": 450,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9736,7 +9851,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 626,
+      "latency_ms": 388,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9797,7 +9912,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 622,
+      "latency_ms": 395,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9858,7 +9973,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 624,
+      "latency_ms": 433,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9905,7 +10020,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 623,
+      "latency_ms": 444,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -9959,7 +10074,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 675,
+      "latency_ms": 439,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10006,7 +10121,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 621,
+      "latency_ms": 383,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10067,7 +10182,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 451,
+      "latency_ms": 381,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10128,7 +10243,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 609,
+      "latency_ms": 542,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10189,7 +10304,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 438,
+      "latency_ms": 500,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10250,7 +10365,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 535,
+      "latency_ms": 463,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10311,7 +10426,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 535,
+      "latency_ms": 461,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10358,7 +10473,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 523,
+      "latency_ms": 511,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10405,7 +10520,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 519,
+      "latency_ms": 377,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10466,7 +10581,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 522,
+      "latency_ms": 492,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10513,7 +10628,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 521,
+      "latency_ms": 490,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10564,6 +10679,67 @@
       }
     },
     {
+      "repo": "vn-core",
+      "site_url": "https://kreier.github.io/vn-core/",
+      "status_url": "https://kreier.github.io/vn-core/api/v1/status.json",
+      "csv_build_type": "workflow",
+      "source_branch_or_path": "main:/",
+      "archived": false,
+      "fork": false,
+      "license": "Apache-2.0",
+      "http_status": 200,
+      "ok": true,
+      "latency_ms": 481,
+      "error": null,
+      "data": {
+        "schema_version": 1,
+        "project": "vn-core",
+        "status": "ok",
+        "build_type": "vite",
+        "branch": "main",
+        "source_path": ".",
+        "repo_url": "https://github.com/kreier/vn-core",
+        "run_id": 52918487012,
+        "run_url": "https://github.com/kreier/vn-core/actions/runs/52918487012",
+        "created_at": "2026-12-31T05:25:05Z",
+        "last_commit": "2026-12-31T06:48:05Z",
+        "last_built": "2026-12-31T06:48:34Z",
+        "commit_sha": "ad8a9030dd5735b9d5bf4e21657172a7c697dd0d8d12ad4205d7252b81d86c5e",
+        "commit_count": 4,
+        "version": "v1.0.0",
+        "languages": [
+          {
+            "name": "TypeScript",
+            "loc": 3699,
+            "bytes": 146079,
+            "kb": 142.7,
+            "percent": 76.5
+          },
+          {
+            "name": "Python",
+            "loc": 809,
+            "bytes": 41052,
+            "kb": 40.1,
+            "percent": 21.5
+          },
+          {
+            "name": "CSS",
+            "loc": 127,
+            "bytes": 2845,
+            "kb": 2.8,
+            "percent": 1.5
+          }
+        ],
+        "stats": {
+          "total_size_bytes": 1989700,
+          "file_count": 43,
+          "html_count": 1,
+          "image_count": 5,
+          "largest_file_bytes": 1077508
+        }
+      }
+    },
+    {
       "repo": "wifi",
       "site_url": "https://kreier.github.io/wifi/",
       "status_url": "https://kreier.github.io/wifi/api/v1/status.json",
@@ -10574,7 +10750,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 743,
+      "latency_ms": 463,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10584,43 +10760,43 @@
         "branch": "main",
         "source_path": "docs",
         "repo_url": "https://github.com/kreier/wifi",
-        "run_id": 52145093006,
-        "run_url": "https://github.com/kreier/wifi/actions/runs/52145093006",
+        "run_id": 52915744484,
+        "run_url": "https://github.com/kreier/wifi/actions/runs/52915744484",
         "created_at": "2026-11-13T11:23:10Z",
-        "last_commit": "2026-12-27T17:28:04Z",
-        "last_built": "2026-12-27T17:29:03Z",
-        "commit_sha": "81d3cf6dcf1e0f14b96ac20663fbe3f4ed4a513f",
-        "commit_count": 82,
-        "version": "v1.3.2",
+        "last_commit": "2026-12-31T06:26:06Z",
+        "last_built": "2026-12-31T06:26:23Z",
+        "commit_sha": "c08375e3fcf1a0f0035a9635219ae9001688fef1",
+        "commit_count": 92,
+        "version": "v1.4.0",
         "languages": [
           {
             "name": "HTML",
-            "loc": 16456,
-            "bytes": 840314,
-            "kb": 820.6,
-            "percent": 46.1
+            "loc": 18936,
+            "bytes": 988112,
+            "kb": 965.0,
+            "percent": 45.0
           },
           {
             "name": "TypeScript",
-            "loc": 14153,
-            "bytes": 669816,
-            "kb": 654.1,
-            "percent": 36.7
+            "loc": 17653,
+            "bytes": 845873,
+            "kb": 826.0,
+            "percent": 38.5
           },
           {
             "name": "C",
-            "loc": 6001,
-            "bytes": 281817,
-            "kb": 275.2,
-            "percent": 15.4
+            "loc": 6636,
+            "bytes": 314528,
+            "kb": 307.2,
+            "percent": 14.3
           }
         ],
         "stats": {
-          "total_size_bytes": 18554165,
-          "file_count": 45,
+          "total_size_bytes": 18778677,
+          "file_count": 47,
           "html_count": 2,
           "image_count": 0,
-          "largest_file_bytes": 2031056
+          "largest_file_bytes": 2027824
         }
       }
     },
@@ -10635,7 +10811,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 520,
+      "latency_ms": 451,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10689,7 +10865,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 518,
+      "latency_ms": 422,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10750,7 +10926,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 1048,
+      "latency_ms": 423,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10804,7 +10980,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 519,
+      "latency_ms": 394,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10846,21 +11022,6 @@
           "largest_file_bytes": 76559
         }
       }
-    },
-    {
-      "repo": "photo-diff",
-      "site_url": "https://kreier.github.io/photo-diff/",
-      "status_url": "https://kreier.github.io/photo-diff/api/v1/status.json",
-      "csv_build_type": "workflow",
-      "source_branch_or_path": "main:/",
-      "archived": false,
-      "fork": false,
-      "license": "MIT",
-      "http_status": 404,
-      "ok": false,
-      "latency_ms": 1046,
-      "error": "HTTP 404",
-      "data": null
     }
   ],
   "excluded_forks": [
@@ -10875,7 +11036,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 545,
+      "latency_ms": 417,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10929,7 +11090,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 498,
+      "latency_ms": 465,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -10976,7 +11137,7 @@
       "license": "GPL-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 504,
+      "latency_ms": 630,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -11037,7 +11198,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 540,
+      "latency_ms": 533,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -11098,7 +11259,7 @@
       "license": "Apache-2.0",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 579,
+      "latency_ms": 412,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -11159,7 +11320,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 663,
+      "latency_ms": 402,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -11220,7 +11381,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 479,
+      "latency_ms": 486,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -11281,7 +11442,7 @@
       "license": null,
       "http_status": 200,
       "ok": true,
-      "latency_ms": 477,
+      "latency_ms": 526,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -11342,7 +11503,7 @@
       "license": "NOASSERTION",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 771,
+      "latency_ms": 423,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -11403,7 +11564,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 478,
+      "latency_ms": 410,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -11450,7 +11611,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 516,
+      "latency_ms": 459,
       "error": null,
       "data": {
         "schema_version": 1,
@@ -11497,7 +11658,7 @@
       "license": "MIT",
       "http_status": 200,
       "ok": true,
-      "latency_ms": 519,
+      "latency_ms": 410,
       "error": null,
       "data": {
         "schema_version": 1,
